@@ -1,6 +1,8 @@
 ---
 title: Customization
 description: Customize behavior and appearance without forking the library.
+seoDescription: 'Customize base-ui-svelte behavior and appearance without forking: controlled state, event handlers, data attributes, and wrapper components in Svelte 5.'
+seoTitle: 'Customizing Headless Svelte Components'
 ---
 
 ## Appearance

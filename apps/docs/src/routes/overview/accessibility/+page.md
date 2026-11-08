@@ -1,6 +1,8 @@
 ---
 title: Accessibility
 description: Accessible compound components for Svelte 5, matching Base UI behavior where possible.
+seoDescription: 'How base-ui-svelte handles accessibility: WAI-ARIA roles, keyboard navigation, focus management, and screen reader support in Svelte 5 components.'
+seoTitle: 'Accessibility in Svelte 5 Components'
 ---
 
 `base-ui-svelte` aims for the same accessibility model as Base UI: correct roles, keyboard support, focus management, and `aria-*` relationships on compound parts.

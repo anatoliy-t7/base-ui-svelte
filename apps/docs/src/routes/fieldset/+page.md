@@ -1,6 +1,7 @@
 ---
 title: Fieldset
 description: 'A group of related form fields with a legend.'
+seoDescription: 'Headless Svelte 5 fieldset that groups related form fields under an accessible legend, with shared disabled state. Unstyled; pairs with Field and Form.'
 ---
 
 <script>

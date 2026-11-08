@@ -1,6 +1,7 @@
 ---
 title: Select
 description: 'Displays a list of options for the user to pick from.'
+seoDescription: 'Accessible Svelte 5 select: a custom dropdown listbox for picking options, with keyboard navigation, typeahead, groups, and form integration. Unstyled.'
 ---
 
 <script>

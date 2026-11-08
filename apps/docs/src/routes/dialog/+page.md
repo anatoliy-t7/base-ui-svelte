@@ -1,6 +1,7 @@
 ---
 title: Dialog
 description: 'A window overlaid on the primary content for focused tasks.'
+seoDescription: 'Accessible Svelte 5 modal dialog with focus trap, scroll lock, Escape and outside-click dismissal, portal rendering, and bind:open. Unstyled and composable.'
 ---
 
 <script>

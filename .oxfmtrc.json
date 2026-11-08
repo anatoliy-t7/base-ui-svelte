@@ -8,5 +8,11 @@
 	"sortTailwindcss": {
 		"stylesheet": "./packages/styles/index.css"
 	},
-	"ignorePatterns": ["**/.svelte-kit/**", "**/build/**", "**/dist/**", "**/coverage/**"]
+	"ignorePatterns": [
+		"**/.svelte-kit/**",
+		"**/build/**",
+		"**/dist/**",
+		"**/coverage/**",
+		"apps/docs/src/lib/api/registry.ts"
+	]
 }

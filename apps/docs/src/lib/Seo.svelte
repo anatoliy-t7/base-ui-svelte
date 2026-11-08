@@ -8,6 +8,7 @@
 		NPM_URL,
 		OG_IMAGE_HEIGHT,
 		OG_IMAGE_PATH,
+		OG_IMAGE_TYPE,
 		OG_IMAGE_WIDTH,
 		SITE_NAME,
 		SITE_TAGLINE,
@@ -21,9 +22,15 @@
 		title,
 		description,
 		lead,
+		seoTitle,
+		noindex = false,
 		type = 'website'
 	}: {
 		title?: string;
+		/** Overrides the `<title>` / og:title text (brand suffix is still appended). */
+		seoTitle?: string;
+		/** Emit `noindex` (e.g. the 404 page). */
+		noindex?: boolean;
 		description?: string;
 		/** @deprecated Prefer `description`. */
 		lead?: string;
@@ -38,7 +45,9 @@
 	);
 	const canonical = $derived(absoluteUrl(page.url.origin, page.url.pathname));
 	const ogImage = $derived(absoluteUrl(page.url.origin, OG_IMAGE_PATH));
-	const pageTitle = $derived(isHome ? HOME_DOCUMENT_TITLE : formatPageTitle(title));
+	const pageTitle = $derived(
+		isHome ? HOME_DOCUMENT_TITLE : formatPageTitle(title, page.url.pathname, seoTitle)
+	);
 	const ogType = $derived(isHome ? 'website' : type);
 
 	const jsonLd = $derived.by(() => {
@@ -161,8 +170,13 @@
 	<meta name="description" content={metaDescription} />
 	<meta name="application-name" content={SITE_NAME} />
 	<meta name="author" content={SITE_NAME} />
-	<meta name="robots" content="index,follow,max-image-preview:large" />
-	<link rel="canonical" href={canonical} />
+	<meta
+		name="robots"
+		content={noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large'}
+	/>
+	{#if !noindex}
+		<link rel="canonical" href={canonical} />
+	{/if}
 	<link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
 	{#if isHome}
 		<link rel="alternate" type="text/plain" title="llms-full.txt" href="/llms-full.txt" />
@@ -173,12 +187,14 @@
 	<meta property="og:type" content={ogType} />
 	<meta property="og:title" content={pageTitle} />
 	<meta property="og:description" content={metaDescription} />
-	<meta property="og:url" content={canonical} />
+	{#if !noindex}
+		<meta property="og:url" content={canonical} />
+	{/if}
 	<meta property="og:image" content={ogImage} />
 	<meta property="og:image:alt" content={`${SITE_NAME} — ${SITE_TAGLINE}`} />
 	<meta property="og:image:width" content={String(OG_IMAGE_WIDTH)} />
 	<meta property="og:image:height" content={String(OG_IMAGE_HEIGHT)} />
-	<meta property="og:image:type" content="image/png" />
+	<meta property="og:image:type" content={OG_IMAGE_TYPE} />
 
 	<meta name="twitter:card" content="summary_large_image" />
 	<meta name="twitter:title" content={pageTitle} />
@@ -186,5 +202,7 @@
 	<meta name="twitter:image" content={ogImage} />
 	<meta name="twitter:image:alt" content={`${SITE_NAME} — ${SITE_TAGLINE}`} />
 
-	{@html `<script type="application/ld+json">${jsonLdScript}</script>`}
+	{#if !noindex}
+		{@html `<script type="application/ld+json">${jsonLdScript}</script>`}
+	{/if}
 </svelte:head>

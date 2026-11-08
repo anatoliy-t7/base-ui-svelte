@@ -1,6 +1,7 @@
 ---
 title: CSP Provider
 description: Nonce / CSP helpers for environments that require Content-Security-Policy.
+seoDescription: 'CSP Provider for base-ui-svelte: pass a nonce so inline styles and scripts keep working under a strict Content-Security-Policy in your Svelte 5 app.'
 ---
 
 Import from `base-ui-svelte/csp-provider` when your app injects styles or scripts under a strict CSP.

@@ -27,7 +27,9 @@
 	let triggers = $state<MenubarTriggerEntry[]>([]);
 	let openMenuId = $state<string | null>(null);
 
-	const openOnHover = $derived(openOnHoverProp !== undefined ? openOnHoverProp : openMenuId != null);
+	const openOnHover = $derived(
+		openOnHoverProp !== undefined ? openOnHoverProp : openMenuId != null,
+	);
 	const hover = createHoverDelay(
 		() => 0,
 		() => closeDelay,

@@ -1,6 +1,7 @@
 ---
 title: Accordion
 description: 'A vertically stacked set of interactive headings that each reveal a section of content.'
+seoDescription: 'Headless Svelte 5 accordion: stacked headings that expand and collapse content panels, with full keyboard support, ARIA wiring, and controlled bind:value.'
 ---
 
 <script>

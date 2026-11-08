@@ -181,8 +181,7 @@
 			}
 		}
 
-		const delta =
-			scrubDirection === 'vertical' ? scrubStartY - clientY : clientX - scrubStartX;
+		const delta = scrubDirection === 'vertical' ? scrubStartY - clientY : clientX - scrubStartX;
 		const steps = Math.trunc(delta / scrubPixelSensitivity);
 		const base = scrubStartValue ?? (min !== undefined ? min : 0);
 		writeValue(clamp(base + steps * step), event, true);

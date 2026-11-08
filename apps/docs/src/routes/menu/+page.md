@@ -1,6 +1,7 @@
 ---
 title: Menu
 description: 'A menu of actions or links triggered by a button.'
+seoDescription: 'Accessible Svelte 5 dropdown menu of actions or links, triggered by a button. Submenus, checkbox and radio items, keyboard navigation, and typeahead. Headless.'
 ---
 
 <script>

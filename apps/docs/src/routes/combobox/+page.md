@@ -1,6 +1,7 @@
 ---
 title: Combobox
 description: 'An input combined with a listbox of selectable options.'
+seoDescription: 'Accessible Svelte 5 combobox: a text input combined with a filterable listbox. Single or multiple selection, keyboard navigation, unstyled composable parts.'
 ---
 
 <script>

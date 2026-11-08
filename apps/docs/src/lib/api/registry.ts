@@ -148,7 +148,7 @@ export const apiRegistry: Record<string, ComponentApi> = {
 					},
 					{
 						"name": "onOpenChange",
-						"type": "((open: boolean, eventDetails: { reason: 'trigger-press' | 'imperative' }) => void) | undefined",
+						"type": "| ((open: boolean, eventDetails: { reason: 'trigger-press' | 'imperative' }) => void) | undefined",
 						"optional": true,
 						"description": "Event handler called when the open state changes.",
 						"defaultValue": "—"
@@ -766,7 +766,7 @@ export const apiRegistry: Record<string, ComponentApi> = {
 					},
 					{
 						"name": "onItemHighlighted",
-						"type": "| ((value: string | null, eventDetails: { reason: 'none' | 'keyboard' | 'pointer' | 'filter' }) => void) | undefined",
+						"type": "| (( value: string | null, eventDetails: { reason: 'none' | 'keyboard' | 'pointer' | 'filter' }, ) => void) | undefined",
 						"optional": true,
 						"description": "Callback fired when an item is highlighted or unhighlighted.\nReceives the highlighted item value (or `undefined` if no item is highlighted) and event details with a `reason` property describing why the highlight changed.\nThe `reason` can be: `'keyboard'`: the highlight changed due to keyboard navigation.\n- `'pointer'`: the highlight changed due to pointer hovering.\n- `'none'`: the highlight changed programmatically.",
 						"defaultValue": "—"
@@ -2148,7 +2148,7 @@ export const apiRegistry: Record<string, ComponentApi> = {
 					},
 					{
 						"name": "onItemHighlighted",
-						"type": "| ((value: string | null, eventDetails: { reason: 'none' | 'keyboard' | 'pointer' | 'filter' }) => void) | undefined",
+						"type": "| (( value: string | null, eventDetails: { reason: 'none' | 'keyboard' | 'pointer' | 'filter' }, ) => void) | undefined",
 						"optional": true,
 						"description": "Callback fired when an item is highlighted or unhighlighted.\nReceives the highlighted item value (or `undefined` if no item is highlighted) and event details with a `reason` property describing why the highlight changed.\nThe `reason` can be: `'keyboard'`: the highlight changed due to keyboard navigation.\n- `'pointer'`: the highlight changed due to pointer hovering.\n- `'none'`: the highlight changed programmatically.",
 						"defaultValue": "—"
@@ -2770,91 +2770,91 @@ export const apiRegistry: Record<string, ComponentApi> = {
 				"props": [
 					{
 						"name": "side",
-						"type": "type",
+						"type": "ort",
 						"optional": true,
 						"description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
 						"defaultValue": "'bottom'"
 					},
 					{
 						"name": "align",
-						"type": "lter",
+						"type": "oxFil",
 						"optional": true,
 						"description": "How to align the popup relative to the specified side.",
 						"defaultValue": "'center'"
 					},
 					{
 						"name": "sideOffset",
-						"type": "((item",
+						"type": "| ((",
 						"optional": true,
 						"description": "Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
 						"defaultValue": "0"
 					},
 					{
 						"name": "alignOffset",
-						"type": "ery: s",
+						"type": ", quer",
 						"optional": true,
 						"description": "Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
 						"defaultValue": "0"
 					},
 					{
 						"name": "collisionPadding",
-						"type": "ng) => boolean); export type Combobox",
+						"type": "string) => boolean); export type Comb",
 						"optional": true,
 						"description": "Additional space to maintain from the edge of the collision boundary.",
 						"defaultValue": "5"
 					},
 					{
 						"name": "collisionBoundary",
-						"type": "Array<{ read",
+						"type": "onlyArray<{",
 						"optional": true,
 						"description": "An element or a rectangle that delimits the area that the popup is confined to.",
 						"defaultValue": "'clipping-ancestors'"
 					},
 					{
 						"name": "collisionAvoidance",
-						"type": "eadonly label?: st",
+						"type": "readonly label?",
 						"optional": true,
 						"description": "Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
 						"defaultValue": "—"
 					},
 					{
 						"name": "arrowPadding",
-						"type": "boboxI",
+						"type": "Combo",
 						"optional": true,
 						"description": "Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.",
 						"defaultValue": "5"
 					},
 					{
 						"name": "sticky",
-						"type": "n; exp",
+						"type": "ction;",
 						"optional": true,
 						"description": "Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.",
 						"defaultValue": "false"
 					},
 					{
 						"name": "positionMethod",
-						"type": "bel: string; read",
+						"type": "label: string;",
 						"optional": true,
 						"description": "Maps to Floating UI strategy (`absolute` | `fixed`).",
 						"defaultValue": "'absolute'"
 					},
 					{
 						"name": "strategy",
-						"type": "HTMLElement | null",
+						"type": "er: HTMLElement |",
 						"optional": true,
 						"description": "",
 						"defaultValue": "—"
 					},
 					{
 						"name": "anchor",
-						"type": "| null; arrow: HTMLElement | n",
+						"type": "ent | null; arrow: HTMLElement",
 						"optional": true,
 						"description": "Override the positioning anchor (element or virtual element).",
 						"defaultValue": "—"
 					},
 					{
 						"name": "disableAnchorTracking",
-						"type": "Event,",
+						"type": "nt?: Ev",
 						"optional": true,
 						"description": "When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).",
 						"defaultValue": "false"
@@ -4224,7 +4224,7 @@ export const apiRegistry: Record<string, ComponentApi> = {
 					},
 					{
 						"name": "onSnapPointChange",
-						"type": "| (( snapPoint: DrawerSnapPoint | null, eventDetails: DrawerSnapPointChangeEventDetails, ) => void) | undefined",
+						"type": "| ((snapPoint: DrawerSnapPoint | null, eventDetails: DrawerSnapPointChangeEventDetails) => void) | undefined",
 						"optional": true,
 						"description": "Callback fired when the active snap point changes. Call `eventDetails.cancel()` to reject a snap (including swipe-to-dismiss).",
 						"defaultValue": "—"
@@ -7418,7 +7418,7 @@ export const apiRegistry: Record<string, ComponentApi> = {
 					},
 					{
 						"name": "onValueInvalid",
-						"type": "((details: { value: string; reason: 'pattern' | 'validation-type' }) => void) | undefined",
+						"type": "| ((details: { value: string; reason: 'pattern' | 'validation-type' }) => void) | undefined",
 						"optional": true,
 						"description": "Callback fired when entered text contains characters that are rejected by validation or normalization before the OTP value updates. The `value` argument is the attempted user-entered string before normalization.",
 						"defaultValue": "—"
@@ -9516,91 +9516,91 @@ export const apiRegistry: Record<string, ComponentApi> = {
 				"props": [
 					{
 						"name": "side",
-						"type": "{ t",
+						"type": "fs =",
 						"optional": true,
 						"description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
 						"defaultValue": "'bottom'"
 					},
 					{
 						"name": "align",
-						"type": "LElem",
+						"type": ": HTM",
 						"optional": true,
 						"description": "How to align the popup relative to the specified side.",
 						"defaultValue": "'center'"
 					},
 					{
 						"name": "sideOffset",
-						"type": "up: HT",
+						"type": "popu",
 						"optional": true,
 						"description": "Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
 						"defaultValue": "0"
 					},
 					{
 						"name": "alignOffset",
-						"type": "posi",
+						"type": "null;",
 						"optional": true,
 						"description": "Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
 						"defaultValue": "0"
 					},
 					{
 						"name": "collisionPadding",
-						"type": "null; list: HTMLElement | null; arro",
+						"type": "nt | null; list: HTMLElement | null;",
 						"optional": true,
 						"description": "Additional space to maintain from the edge of the collision boundary.",
 						"defaultValue": "5"
 					},
 					{
 						"name": "collisionBoundary",
-						"type": "}; export type",
+						"type": "ull; }; export",
 						"optional": true,
 						"description": "An element or a rectangle that delimits the area that the popup is confined to.",
 						"defaultValue": "'clipping-ancestors'"
 					},
 					{
 						"name": "collisionAvoidance",
-						"type": "only value: Select",
+						"type": "readonly value: S",
 						"optional": true,
 						"description": "Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
 						"defaultValue": "—"
 					},
 					{
 						"name": "arrowPadding",
-						"type": "alue:",
+						"type": "lue(va",
 						"optional": true,
 						"description": "Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.",
 						"defaultValue": "5"
 					},
 					{
 						"name": "sticky",
-						"type": "event:",
+						"type": "alue, e",
 						"optional": true,
 						"description": "Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.",
 						"defaultValue": "false"
 					},
 					{
 						"name": "positionMethod",
-						"type": "eReason): void; r",
+						"type": "ChangeReason): voi",
 						"optional": true,
 						"description": "Maps to Floating UI strategy (`absolute` | `fixed`).",
 						"defaultValue": "'absolute'"
 					},
 					{
 						"name": "strategy",
-						"type": "ing, label: string",
+						"type": ": string, label: s",
 						"optional": true,
 						"description": "",
 						"defaultValue": "—"
 					},
 					{
 						"name": "anchor",
-						"type": "l): void; readonly items: Sele",
+						"type": "| null): void; readonly items:",
 						"optional": true,
 						"description": "Override the positioning anchor (element or virtual element).",
 						"defaultValue": "—"
 					},
 					{
 						"name": "disableAnchorTracking",
-						"type": "string",
+						"type": "d(id: s",
 						"optional": true,
 						"description": "When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).",
 						"defaultValue": "false"

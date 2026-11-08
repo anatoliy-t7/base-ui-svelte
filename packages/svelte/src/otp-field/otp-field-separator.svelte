@@ -2,7 +2,13 @@
 	import { mergeProps } from '../internal/merge-props.js';
 	import type { OtpFieldSeparatorProps } from './types.js';
 
-	let { orientation = 'horizontal', class: className, style, children, ...rest }: OtpFieldSeparatorProps = $props();
+	let {
+		orientation = 'horizontal',
+		class: className,
+		style,
+		children,
+		...rest
+	}: OtpFieldSeparatorProps = $props();
 
 	const mergedProps: Record<string, unknown> = $derived(
 		mergeProps(rest, {

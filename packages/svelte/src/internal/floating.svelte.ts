@@ -87,7 +87,10 @@ function placedSideOf(placement: Placement): Side {
 	return placement.split('-')[0] as Side;
 }
 
-function toPadding(value: number | Partial<Record<Side, number>> | undefined, fallback: number): Padding {
+function toPadding(
+	value: number | Partial<Record<Side, number>> | undefined,
+	fallback: number,
+): Padding {
 	if (value == null) return fallback;
 	if (typeof value === 'number') return value;
 	return {
@@ -122,8 +125,7 @@ function transformOriginMiddleware(sideOffset: number): Middleware {
 			if (hasArrowCoords) {
 				const x = arrowData.x ?? 0;
 				const y = arrowData.y ?? 0;
-				crossAxis =
-					side === 'left' || side === 'right' ? `${y}px` : `${x}px`;
+				crossAxis = side === 'left' || side === 'right' ? `${y}px` : `${x}px`;
 			} else if (align === 'start') {
 				crossAxis = '0%';
 			} else if (align === 'end') {
@@ -166,9 +168,7 @@ function buildMiddleware(options: {
 		arrowPadding,
 	} = options;
 
-	const middleware: Middleware[] = [
-		offset({ mainAxis: sideOffset, crossAxis: alignOffset }),
-	];
+	const middleware: Middleware[] = [offset({ mainAxis: sideOffset, crossAxis: alignOffset })];
 
 	const sideMode = collisionAvoidance.side ?? 'flip';
 	const alignMode = collisionAvoidance.align ?? 'flip';

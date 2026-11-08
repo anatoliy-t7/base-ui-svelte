@@ -11,7 +11,16 @@ export type NumberFieldContext = {
 	decrement(event: Event): void;
 	setInputFocused(focused: boolean): void;
 	readonly scrubbing: boolean;
-	startScrub(clientX: number, clientY: number, event: PointerEvent, options?: { pixelSensitivity?: number; direction?: 'horizontal' | 'vertical'; teleportDistance?: number }): void;
+	startScrub(
+		clientX: number,
+		clientY: number,
+		event: PointerEvent,
+		options?: {
+			pixelSensitivity?: number;
+			direction?: 'horizontal' | 'vertical';
+			teleportDistance?: number;
+		},
+	): void;
 	moveScrub(clientX: number, clientY: number, event: PointerEvent): void;
 	endScrub(event?: Event): void;
 	readonly scrubPointer: { x: number; y: number } | null;

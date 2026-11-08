@@ -1,6 +1,7 @@
 ---
 title: Switch
 description: 'A control that allows the user to toggle between checked and not checked.'
+seoDescription: 'Accessible Svelte 5 switch for on and off settings, with role=switch, bind:checked, native form integration, and data-checked hooks. Headless and unstyled.'
 ---
 
 <script>

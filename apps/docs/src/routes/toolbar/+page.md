@@ -1,6 +1,7 @@
 ---
 title: Toolbar
 description: 'A container for grouping a set of controls.'
+seoDescription: 'Headless Svelte 5 toolbar that groups buttons, toggles, and inputs with roving focus and arrow-key navigation, following the WAI-ARIA toolbar pattern.'
 ---
 
 <script>

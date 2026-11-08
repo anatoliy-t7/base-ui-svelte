@@ -111,7 +111,7 @@
 				<a href="/" class="brand-link" onclick={closeMenu}>
 					<span style="color: #ff3e00;">b</span>ase-ui-svelte
 				</a>
-				<a href="/overview/releases" class="sidebar-version" onclick={closeMenu}>
+				<a href="/overview/releases/" class="sidebar-version" onclick={closeMenu}>
 					v{version}
 				</a>
 			</div>

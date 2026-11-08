@@ -1,6 +1,7 @@
 ---
 title: Context Menu
 description: 'Displays a menu located at the pointer, triggered by a right-click or long-press.'
+seoDescription: 'Headless Svelte 5 context menu opened by right-click or long-press at the pointer, with accessible menu roles, submenus, keyboard navigation, and data-* hooks.'
 ---
 
 <script>

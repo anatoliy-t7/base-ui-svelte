@@ -132,8 +132,8 @@ export type MenuBackdropProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'>
 
 export type MenuPositionerProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> &
 	SharedPositionerProps & {
-	children?: Snippet;
-};
+		children?: Snippet;
+	};
 
 export type MenuPopupProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> & {
 	render?: string;

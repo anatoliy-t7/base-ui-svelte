@@ -103,6 +103,11 @@ function parseFrontmatter(source: string): { title: string; description: string;
 	};
 }
 
+/** Nav hrefs carry a trailing slash; page keys do not. */
+function pageForHref(href: string): PageMeta | undefined {
+	return pagesByPath.get(href === '/' ? '/' : href.replace(/\/$/, ''));
+}
+
 export function pageMarkdownPath(pathname: string): string {
 	if (pathname === '/') return '/index.md';
 	return `${pathname.replace(/\/$/, '')}.md`;
@@ -263,7 +268,7 @@ export function buildLlmsTxt(origin: string): string {
 	for (const section of navSections) {
 		const pages = section.items
 			.filter((item) => !item.external)
-			.map((item) => pagesByPath.get(item.href))
+			.map((item) => pageForHref(item.href))
 			.filter((page): page is PageMeta => page !== undefined);
 
 		if (pages.length === 0) continue;
@@ -290,7 +295,7 @@ export function buildLlmsFullTxt(): string {
 	for (const section of navSections) {
 		const pages = section.items
 			.filter((item) => !item.external)
-			.map((item) => pagesByPath.get(item.href))
+			.map((item) => pageForHref(item.href))
 			.filter((page): page is PageMeta => page !== undefined);
 
 		if (pages.length === 0) continue;

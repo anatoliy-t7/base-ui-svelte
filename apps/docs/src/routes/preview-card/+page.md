@@ -1,6 +1,7 @@
 ---
 title: Preview Card
 description: 'A popup that appears when a link or element is hovered or focused.'
+seoDescription: 'Headless Svelte 5 preview card: a popup that previews linked content on hover or focus, with open and close delays and Floating UI positioning. Accessible.'
 ---
 
 <script>

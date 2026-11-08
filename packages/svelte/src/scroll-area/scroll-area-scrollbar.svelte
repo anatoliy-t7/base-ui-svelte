@@ -85,9 +85,13 @@
 </script>
 
 {#if hasOverflow || keepMounted}
-<div bind:this={trackEl} {...scrollbarProps} hidden={!hasOverflow && keepMounted ? true : undefined}>
-	{#if children}
-		{@render children()}
-	{/if}
-</div>
+	<div
+		bind:this={trackEl}
+		{...scrollbarProps}
+		hidden={!hasOverflow && keepMounted ? true : undefined}
+	>
+		{#if children}
+			{@render children()}
+		{/if}
+	</div>
 {/if}

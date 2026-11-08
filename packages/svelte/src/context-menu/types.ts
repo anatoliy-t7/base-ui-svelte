@@ -102,8 +102,8 @@ export type ContextMenuBackdropProps = Omit<HTMLAttributes<HTMLDivElement>, 'chi
 
 export type ContextMenuPositionerProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> &
 	SharedPositionerProps & {
-	children?: Snippet;
-};
+		children?: Snippet;
+	};
 
 export type ContextMenuPopupProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> & {
 	render?: string;

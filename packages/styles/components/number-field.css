@@ -15,7 +15,7 @@
 }
 .number-field-increment,
 .number-field-decrement {
-	@apply text-base relative isolate inline-flex size-9 items-center justify-center rounded-lg outline-none;
+	@apply relative isolate inline-flex size-9 items-center justify-center rounded-lg text-base outline-none;
 	cursor: var(--cursor-interactive);
 	background-color: var(--default);
 	color: var(--default-foreground);

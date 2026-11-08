@@ -38,7 +38,9 @@ export type OtpFieldRootProps = Omit<
 	/** Built-in character validation. Overrides default digit-only when set. */
 	validationType?: 'numeric' | 'alphanumeric' | 'none';
 	normalizeValue?: ((value: string) => string) | undefined;
-	onValueInvalid?: ((details: { value: string; reason: 'pattern' | 'validation-type' }) => void) | undefined;
+	onValueInvalid?:
+		| ((details: { value: string; reason: 'pattern' | 'validation-type' }) => void)
+		| undefined;
 	readOnly?: boolean;
 	required?: boolean;
 	form?: string | undefined;

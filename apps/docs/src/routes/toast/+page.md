@@ -1,6 +1,7 @@
 ---
 title: Toast
 description: 'A succinct message that is displayed temporarily.'
+seoDescription: 'Svelte 5 toast notifications: brief messages announced to screen readers, with stacking, timeouts, actions, and swipe to dismiss. Headless and accessible.'
 ---
 
 <script>

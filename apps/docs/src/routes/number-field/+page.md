@@ -1,6 +1,7 @@
 ---
 title: Number Field
 description: 'An input for numeric values with increment and decrement controls.'
+seoDescription: 'Svelte 5 number field: numeric input with increment and decrement buttons, min, max, step, a scrub area, and locale formatting. Accessible and unstyled.'
 ---
 
 <script>

@@ -1,6 +1,8 @@
 ---
 title: Composition
 description: Compose parts with Svelte snippets and optional render tag strings.
+seoDescription: 'Compose base-ui-svelte parts with Svelte 5 snippets and render props to swap the rendered element, wrap your own components, and keep accessibility intact.'
+seoTitle: 'Composing Svelte Components with Snippets'
 ---
 
 Base UI React leans on a `render` prop and `useRender` for element polymorphism. In Svelte:

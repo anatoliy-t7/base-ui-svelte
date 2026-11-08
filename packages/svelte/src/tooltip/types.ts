@@ -84,8 +84,8 @@ export type TooltipPortalProps = {
 
 export type TooltipPositionerProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> &
 	SharedPositionerProps & {
-	children?: Snippet;
-};
+		children?: Snippet;
+	};
 
 export type TooltipPopupProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> & {
 	render?: string;

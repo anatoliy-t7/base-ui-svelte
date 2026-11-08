@@ -1,6 +1,8 @@
 ---
 title: Animation
 description: Animate open and close with CSS transitions driven by data attributes and presence.
+seoDescription: 'Animate base-ui-svelte components with CSS transitions and keyframes driven by data-starting-style, data-ending-style, and presence in Svelte 5.'
+seoTitle: 'Animating Headless Svelte Components'
 ---
 
 Overlays and disclosures use presence so exit animations can finish before unmount. Style enter/exit with the same `data-open` / `data-closed` (and related) attributes Base UI documents.

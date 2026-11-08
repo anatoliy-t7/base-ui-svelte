@@ -106,7 +106,6 @@
 		}
 	});
 
-
 	const refs: SelectRefs = {
 		trigger: null,
 		popup: null,
@@ -334,7 +333,11 @@
 				{required}
 				autocomplete={autoComplete}
 				{name}
-				value={currentValue == null ? '' : Array.isArray(currentValue) ? currentValue.map(getFormValue).join(',') : getFormValue(currentValue)}
+				value={currentValue == null
+					? ''
+					: Array.isArray(currentValue)
+						? currentValue.map(getFormValue).join(',')
+						: getFormValue(currentValue)}
 			/>
 		{/if}
 	{/if}

@@ -107,7 +107,6 @@
 		}
 	});
 
-
 	const refs: AutocompleteRefs = {
 		input: null,
 		trigger: null,
@@ -193,9 +192,7 @@
 		if (typeof filter === 'function') {
 			return filter(itemValue, query, label);
 		}
-		const normalizedQuery = locale
-			? query.toLocaleLowerCase(locale)
-			: query.toLowerCase();
+		const normalizedQuery = locale ? query.toLocaleLowerCase(locale) : query.toLowerCase();
 		const normalizedLabel = locale ? label.toLocaleLowerCase(locale) : label.toLowerCase();
 		return normalizedLabel.includes(normalizedQuery);
 	}
@@ -218,7 +215,6 @@
 		}
 		return visible;
 	}
-
 
 	$effect(() => {
 		if (!autoHighlight || !openState.open) return;

@@ -1,6 +1,6 @@
 ---
 title: Quick start
-description: base-ui-svelte is an unofficial Svelte 5 port of Base UI: unstyled, accessible headless components. Use class, snippets, and bind: — not affiliated with MUI.
+description: 'base-ui-svelte is an unofficial Svelte 5 port of Base UI: unstyled, accessible headless components. Use class, snippets, and bind: — not affiliated with MUI.'
 ---
 
 <script>

@@ -1,6 +1,7 @@
 ---
 title: Avatar
 description: 'An image element with a fallback for representing the user.'
+seoDescription: 'Unstyled Svelte 5 avatar that shows a user image with an automatic fallback such as initials or an icon while loading or on error. Styled via data attributes.'
 ---
 
 <script>

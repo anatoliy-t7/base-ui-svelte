@@ -5,7 +5,11 @@
 	import { createFocusTrap } from '../internal/focus-trap.svelte.js';
 	import { mergeProps } from '../internal/merge-props.js';
 	import { createScrollLock } from '../internal/scroll-lock.svelte.js';
-	import { dismissSize, resolveSnapFractions, shouldIgnoreSwipeFromScroller } from './swipe-utils.js';
+	import {
+		dismissSize,
+		resolveSnapFractions,
+		shouldIgnoreSwipeFromScroller,
+	} from './swipe-utils.js';
 	import type { DrawerContext, DrawerPopupProps, DrawerVirtualKeyboardContext } from './types.js';
 
 	let {

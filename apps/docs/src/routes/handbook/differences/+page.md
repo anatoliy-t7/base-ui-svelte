@@ -1,6 +1,8 @@
 ---
 title: Differences
 description: Where base-ui-svelte deliberately diverges from Base UI React because of Svelte.
+seoDescription: 'How base-ui-svelte deliberately differs from Base UI React: class vs className, snippets vs children, bind: for state, and other Svelte 5 adaptations.'
+seoTitle: 'Base UI React vs Svelte: Differences'
 ---
 
 Match Base UI part names, props, and `data-*` attributes unless Svelte requires a different shape. Prefer upstream docs for behavior; use this page for the Svelte mapping.

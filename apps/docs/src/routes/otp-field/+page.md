@@ -1,6 +1,7 @@
 ---
 title: OTP Field
 description: 'A segmented input for one-time passcodes.'
+seoDescription: 'Headless Svelte 5 OTP field: a segmented input for one-time passcodes and verification codes, with paste support, autofill, and accessible labelling.'
 ---
 
 <script>

@@ -90,8 +90,8 @@ export type PopoverViewportProps = Omit<HTMLAttributes<HTMLDivElement>, 'childre
 
 export type PopoverPositionerProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> &
 	SharedPositionerProps & {
-	children?: Snippet;
-};
+		children?: Snippet;
+	};
 
 export type PopoverPopupProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> & {
 	render?: string;

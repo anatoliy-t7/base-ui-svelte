@@ -53,9 +53,7 @@ describe('Dialog', () => {
 
 		// Trailing click without a pointerdown while open (press began before open).
 		const backdrop = screen.getByTestId('backdrop');
-		backdrop.dispatchEvent(
-			new MouseEvent('click', { bubbles: true, cancelable: true, detail: 1 }),
-		);
+		backdrop.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, detail: 1 }));
 
 		expect(screen.getByTestId('popup')).toBeInTheDocument();
 	});

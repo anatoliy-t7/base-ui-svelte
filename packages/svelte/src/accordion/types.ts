@@ -40,7 +40,9 @@ export type AccordionRootProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'
 export type AccordionItemProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> & {
 	value?: string;
 	disabled?: boolean;
-	onOpenChange?: ((open: boolean, eventDetails: { reason: 'trigger-press' | 'imperative' }) => void) | undefined;
+	onOpenChange?:
+		| ((open: boolean, eventDetails: { reason: 'trigger-press' | 'imperative' }) => void)
+		| undefined;
 	children?: Snippet<[{ open: boolean; disabled: boolean }]>;
 };
 

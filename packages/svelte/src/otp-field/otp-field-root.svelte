@@ -31,9 +31,7 @@
 		...rest
 	}: OtpFieldRootProps = $props();
 
-	const resolvedType = $derived(
-		mask === true || typeof mask === 'string' ? 'password' : typeProp,
-	);
+	const resolvedType = $derived(mask === true || typeof mask === 'string' ? 'password' : typeProp);
 
 	let rootEl: HTMLDivElement | undefined = $state();
 
@@ -206,7 +204,11 @@
 	);
 </script>
 
-<div bind:this={rootEl} {...rootProps} style={typeof rootProps.style === 'string' ? rootProps.style : undefined}>
+<div
+	bind:this={rootEl}
+	{...rootProps}
+	style={typeof rootProps.style === 'string' ? rootProps.style : undefined}
+>
 	{#if children}
 		{@render children({ value: currentValue, disabled })}
 	{/if}

@@ -1,6 +1,7 @@
 ---
 title: Collapsible
 description: 'An interactive component which expands/collapses a panel.'
+seoDescription: 'Headless Svelte 5 collapsible that shows and hides a panel, with an aria-expanded trigger, animatable open and close via data attributes, and bind:open.'
 ---
 
 <script>

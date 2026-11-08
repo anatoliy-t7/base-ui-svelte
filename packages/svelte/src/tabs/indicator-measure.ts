@@ -107,10 +107,7 @@ export type IndicatorMetrics = {
  * Measure the active tab relative to the tab list, choosing rect vs layout
  * offsets based on transform agreement.
  */
-export function measureTabIndicator(
-	list: HTMLElement,
-	tab: HTMLElement,
-): IndicatorMetrics {
+export function measureTabIndicator(list: HTMLElement, tab: HTMLElement): IndicatorMetrics {
 	const layoutOffset = getLayoutOffset(tab, list);
 	let left = layoutOffset.left;
 	let top = layoutOffset.top;
@@ -122,10 +119,8 @@ export function measureTabIndicator(
 	const scaleX = listWidth > 0 ? listRect.width / listWidth : 1;
 	const scaleY = listHeight > 0 ? listRect.height / listHeight : 1;
 
-	const rectLeft =
-		(tabRect.left - listRect.left) / scaleX + list.scrollLeft - list.clientLeft;
-	const rectTop =
-		(tabRect.top - listRect.top) / scaleY + list.scrollTop - list.clientTop;
+	const rectLeft = (tabRect.left - listRect.left) / scaleX + list.scrollLeft - list.clientLeft;
+	const rectTop = (tabRect.top - listRect.top) / scaleY + list.scrollTop - list.clientTop;
 
 	const tabTranslation = getActiveTabTranslation(tab);
 	if (

@@ -65,8 +65,8 @@ export type PreviewCardBackdropProps = Omit<HTMLAttributes<HTMLDivElement>, 'chi
 
 export type PreviewCardPositionerProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> &
 	SharedPositionerProps & {
-	children?: Snippet;
-};
+		children?: Snippet;
+	};
 
 export type PreviewCardPopupProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> & {
 	render?: string;

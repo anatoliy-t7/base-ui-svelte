@@ -58,8 +58,8 @@ export type ToastActionProps = Omit<HTMLButtonAttributes, 'children'> & {
 
 export type ToastPositionerProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> &
 	SharedPositionerProps & {
-	children?: Snippet;
-};
+		children?: Snippet;
+	};
 
 export type ToastArrowProps = Omit<HTMLAttributes<HTMLSpanElement>, 'children'> & {
 	children?: Snippet;

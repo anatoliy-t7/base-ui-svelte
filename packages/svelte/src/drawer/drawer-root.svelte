@@ -101,7 +101,6 @@
 		}
 	});
 
-
 	const refs: DrawerRefs = {
 		trigger: null,
 		popup: null,
@@ -431,7 +430,9 @@
 
 		if (!hasInitializedSnap) {
 			hasInitializedSnap = true;
-			activeSnapPointIndex = findSnapPointIndex(defaultSnapPoint ?? points[points.length - 1] ?? null);
+			activeSnapPointIndex = findSnapPointIndex(
+				defaultSnapPoint ?? points[points.length - 1] ?? null,
+			);
 			return;
 		}
 

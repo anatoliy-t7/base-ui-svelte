@@ -1,6 +1,7 @@
 ---
 title: Navigation Menu
 description: 'A collection of links for site navigation.'
+seoDescription: 'Headless Svelte 5 navigation menu for site headers: links and flyout content panels with keyboard navigation and an animatable viewport. Accessible, unstyled.'
 ---
 
 <script>

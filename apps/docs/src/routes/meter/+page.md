@@ -1,6 +1,7 @@
 ---
 title: Meter
 description: 'A graphical display of a numeric value within a range.'
+seoDescription: 'Accessible Svelte 5 meter that shows a numeric value within a known range, such as storage or battery level. Unstyled parts with role=meter and ARIA values.'
 ---
 
 <script>

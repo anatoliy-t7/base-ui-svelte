@@ -158,8 +158,7 @@ export function isSwipeDirectionAttributed(
 	dy: number,
 ): boolean {
 	const along = Math.abs(axisDelta(direction, dx, dy));
-	const cross =
-		direction === 'up' || direction === 'down' ? Math.abs(dx) : Math.abs(dy);
+	const cross = direction === 'up' || direction === 'down' ? Math.abs(dx) : Math.abs(dy);
 	return along >= DIRECTION_ATTRIBUTION_PX && along >= cross;
 }
 
@@ -207,9 +206,7 @@ export function shouldIgnoreSwipeFromScroller(
 	const scrollingElement = document.scrollingElement;
 	if (
 		scrollingElement instanceof HTMLElement &&
-		(target === scrollingElement ||
-			target === document.documentElement ||
-			target === document.body)
+		(target === scrollingElement || target === document.documentElement || target === document.body)
 	) {
 		return true;
 	}

@@ -1,6 +1,7 @@
 ---
 title: Field
 description: 'A form control with label, description, and validation messaging.'
+seoDescription: 'Svelte 5 Field component that wires a form control to its label, description, and validation error with correct ARIA. Headless; works with Input and Checkbox.'
 ---
 
 <script>

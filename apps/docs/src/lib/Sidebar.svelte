@@ -8,7 +8,7 @@
 		const path = page.url.pathname;
 		if (href === '/') return path === '/';
 		const base = href.split('#')[0] ?? href;
-		return path === base || path.startsWith(`${base}/`);
+		return path.startsWith(base);
 	}
 </script>
 

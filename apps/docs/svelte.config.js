@@ -32,10 +32,15 @@ const config = {
 		adapter: adapter({
 			pages: 'build',
 			assets: 'build',
-			fallback: undefined,
+			// SPA shell for unknown URLs: nginx serves it with status 404 (`error_page`),
+			// and the client router renders `+error.svelte` with `page.status === 404`.
+			fallback: '404.html',
 			precompress: false,
 			strict: true
 		}),
+		// Absolute asset URLs so 404.html renders correctly when nginx serves it
+		// for an arbitrary missing path (relative `../_app/` would resolve wrongly).
+		paths: { relative: false },
 		prerender: {
 			origin: prerenderOrigin,
 			entries: ['*', '/robots.txt', '/sitemap.xml', '/llms.txt', '/llms-full.txt'],

@@ -179,9 +179,7 @@
 		}
 	}
 
-	function normalizeValidateResult(
-		result: string | string[] | null | undefined,
-	): string[] {
+	function normalizeValidateResult(result: string | string[] | null | undefined): string[] {
 		if (result === null || result === undefined) return [];
 		return Array.isArray(result) ? result.filter(Boolean) : result ? [result] : [];
 	}

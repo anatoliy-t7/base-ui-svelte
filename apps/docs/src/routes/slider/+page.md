@@ -1,6 +1,7 @@
 ---
 title: Slider
 description: 'An input where the user selects a value from a range.'
+seoDescription: 'Headless Svelte 5 slider for picking a value or range by dragging thumbs, with keyboard steps, min and max, orientation, and accessible ARIA. Unstyled.'
 ---
 
 <script>

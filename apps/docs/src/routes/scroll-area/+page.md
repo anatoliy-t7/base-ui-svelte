@@ -1,6 +1,7 @@
 ---
 title: Scroll Area
 description: 'Augments native scroll functionality for custom styling.'
+seoDescription: 'Headless Svelte 5 scroll area that keeps native scrolling while letting you style custom scrollbars and thumbs. Accessible, unstyled, and lightweight.'
 ---
 
 <script>

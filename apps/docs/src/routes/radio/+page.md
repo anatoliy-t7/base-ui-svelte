@@ -1,6 +1,7 @@
 ---
 title: Radio
 description: 'A set of checkable buttons where only one can be checked at a time.'
+seoDescription: 'Accessible Svelte 5 radio group: a set of options where only one can be checked, with arrow-key navigation, bind:value, and form support. Headless and unstyled.'
 ---
 
 <script>

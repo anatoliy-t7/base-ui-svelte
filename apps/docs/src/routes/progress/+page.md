@@ -1,6 +1,7 @@
 ---
 title: Progress
 description: 'Displays an indicator showing the completion progress of a task.'
+seoDescription: 'Unstyled Svelte 5 progress bar that shows task completion, with an indeterminate state, role=progressbar, and ARIA values. Style the track and indicator freely.'
 ---
 
 <script>

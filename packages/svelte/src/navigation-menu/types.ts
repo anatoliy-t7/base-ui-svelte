@@ -88,8 +88,8 @@ export type NavigationMenuBackdropProps = Omit<HTMLAttributes<HTMLDivElement>, '
 
 export type NavigationMenuPositionerProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> &
 	SharedPositionerProps & {
-	children?: Snippet;
-};
+		children?: Snippet;
+	};
 
 export type NavigationMenuPopupProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> & {
 	children?: Snippet;

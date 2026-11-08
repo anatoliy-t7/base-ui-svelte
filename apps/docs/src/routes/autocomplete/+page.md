@@ -1,6 +1,7 @@
 ---
 title: Autocomplete
 description: 'An input that suggests values as the user types.'
+seoDescription: 'Headless Svelte 5 autocomplete input that suggests values as users type, with combobox ARIA, keyboard navigation, filtering, and data-* styling hooks.'
 ---
 
 <script>

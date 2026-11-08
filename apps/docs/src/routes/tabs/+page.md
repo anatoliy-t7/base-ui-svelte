@@ -1,6 +1,7 @@
 ---
 title: Tabs
 description: 'A set of layered sections of content that display one panel at a time.'
+seoDescription: 'Headless Svelte 5 tabs: layered panels shown one at a time, with arrow-key navigation, automatic or manual activation, and an animatable active indicator.'
 ---
 
 <script>

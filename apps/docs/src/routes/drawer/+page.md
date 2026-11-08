@@ -1,6 +1,7 @@
 ---
 title: Drawer
 description: 'A panel that slides in from the edge of the screen.'
+seoDescription: 'Headless Svelte 5 drawer: a panel that slides in from the screen edge, with swipe to dismiss, dialog semantics, and focus management. Unstyled and accessible.'
 ---
 
 <script>

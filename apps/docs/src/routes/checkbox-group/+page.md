@@ -1,6 +1,7 @@
 ---
 title: Checkbox Group
 description: 'A set of checkboxes for selecting multiple options.'
+seoDescription: 'Headless Svelte 5 checkbox group for selecting multiple options, with a parent select-all checkbox, shared bind:value, and accessible labelling via Field.'
 ---
 
 <script>

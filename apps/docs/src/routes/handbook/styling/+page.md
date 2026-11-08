@@ -1,6 +1,8 @@
 ---
 title: Styling
 description: Style headless parts with data attributes, class names, and the optional @base-ui-svelte/styles package — including how to rewrite theme CSS variables. Base UI React has no official styles package.
+seoDescription: 'Style headless base-ui-svelte components with data attributes, class names, Tailwind CSS, or the optional @base-ui-svelte/styles package and theme variables.'
+seoTitle: 'Styling Headless Svelte Components'
 ---
 
 <script>

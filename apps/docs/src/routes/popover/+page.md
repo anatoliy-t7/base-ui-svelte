@@ -1,6 +1,7 @@
 ---
 title: Popover
 description: 'Displays rich content in a portal, triggered by a button.'
+seoDescription: 'Accessible Svelte 5 popover that shows rich content in a portal, anchored to a trigger with Floating UI positioning, focus management, and dismissal. Unstyled.'
 ---
 
 <script>

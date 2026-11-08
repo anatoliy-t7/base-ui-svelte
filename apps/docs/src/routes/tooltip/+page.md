@@ -1,6 +1,7 @@
 ---
 title: Tooltip
 description: 'A popup that displays information related to an element when hovered or focused.'
+seoDescription: 'Accessible Svelte 5 tooltip that shows a short label on hover or focus, with shared delay groups, Floating UI positioning, and portal rendering. Unstyled.'
 ---
 
 <script>
