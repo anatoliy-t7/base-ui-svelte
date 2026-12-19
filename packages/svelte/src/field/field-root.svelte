@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { getContext, hasContext, setContext } from 'svelte';
+	import { getContext, hasContext, setContext, untrack } from 'svelte';
 	import { useId } from '../internal/controllable.svelte.js';
 	import { FIELD_CONTEXT, FORM_CONTEXT } from '../internal/context-keys.js';
 	import { mergeProps } from '../internal/merge-props.js';
@@ -41,8 +41,8 @@
 	let value = $state('');
 	let initialValue = $state<unknown>('');
 	let initialized = $state(false);
-	let touchedUncontrolled = $state(defaultTouched);
-	let dirtyUncontrolled = $state(defaultDirty);
+	let touchedUncontrolled = $state(untrack(() => defaultTouched));
+	let dirtyUncontrolled = $state(untrack(() => defaultDirty));
 	const touched = $derived(touchedProp !== undefined ? touchedProp : touchedUncontrolled);
 	const dirty = $derived(dirtyProp !== undefined ? dirtyProp : dirtyUncontrolled);
 	let focused = $state(false);
