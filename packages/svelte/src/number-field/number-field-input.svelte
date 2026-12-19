@@ -59,6 +59,8 @@
 			readonly: isReadOnly || undefined,
 			value: ctx.inputValue,
 			required: ctx.required || undefined,
+			// Associate the visible input with the same form as the hidden input.
+			form: ctx.form,
 			autocomplete: 'off',
 			'aria-valuemin': ctx.min,
 			'aria-valuemax': ctx.max,

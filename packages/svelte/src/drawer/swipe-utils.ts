@@ -185,18 +185,23 @@ export function shouldIgnoreSwipeFromScroller(
 				(overflowX === 'auto' || overflowX === 'scroll' || overflowX === 'overlay') &&
 				node.scrollWidth > node.clientWidth + 1;
 
+			// Scroll positions can be fractional (zoom, high-DPI), so edges allow 1px.
 			if (direction === 'down' || direction === 'up') {
 				if (canScrollY) {
-					const atTop = node.scrollTop <= 0;
-					const atBottom = node.scrollTop + node.clientHeight >= node.scrollHeight - 1;
+					const maxTop = node.scrollHeight - node.clientHeight;
+					const atTop = node.scrollTop < 1;
+					const atBottom = node.scrollTop > maxTop - 1;
 					if (direction === 'down' && !atTop) return true;
 					if (direction === 'up' && !atBottom) return true;
 				}
 			} else if (canScrollX) {
-				const atStart = node.scrollLeft <= 0;
-				const atEnd = node.scrollLeft + node.clientWidth >= node.scrollWidth - 1;
-				if (direction === 'right' && !atStart) return true;
-				if (direction === 'left' && !atEnd) return true;
+				const maxLeft = node.scrollWidth - node.clientWidth;
+				// RTL scrollers report `scrollLeft` from 0 (right edge) down to `-maxLeft`.
+				const fromLeft = style.direction === 'rtl' ? maxLeft + node.scrollLeft : node.scrollLeft;
+				const atLeft = fromLeft < 1;
+				const atRight = fromLeft > maxLeft - 1;
+				if (direction === 'right' && !atLeft) return true;
+				if (direction === 'left' && !atRight) return true;
 			}
 		}
 		node = node.parentElement;

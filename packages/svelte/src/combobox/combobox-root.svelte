@@ -247,9 +247,22 @@
 		return itemValue;
 	}
 
+	/**
+	 * The query used for filtering. In single-select mode, an input that still
+	 * shows the selected item's label (ignoring surrounding whitespace) is not a
+	 * query, so opening shows every option.
+	 */
+	function getFilterQuery(): string {
+		const query = currentInputValue.trim();
+		if (!query || multiple) return query;
+		const selected = getSelectedValues()[0];
+		if (selected != null && getLabelForValue(selected).trim() === query) return '';
+		return query;
+	}
+
 	function matchesFilter(itemValue: string, label: string): boolean {
 		if (filter === false) return true;
-		const query = currentInputValue.trim();
+		const query = getFilterQuery();
 		if (!query) return true;
 		if (typeof filter === 'function') {
 			return filter(itemValue, query, label);
@@ -280,7 +293,7 @@
 
 	$effect(() => {
 		if (!autoHighlight || !openState.open) return;
-		const query = currentInputValue.trim();
+		const query = getFilterQuery();
 		if (!query) return;
 		const next = getVisibleItems()[0]?.value ?? null;
 		if (highlighted !== next) {

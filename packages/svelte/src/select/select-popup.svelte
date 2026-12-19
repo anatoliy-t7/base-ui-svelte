@@ -40,7 +40,9 @@
 
 	const mergedProps: Record<string, unknown> = $derived(
 		mergeProps(rest, {
-			role: 'presentation',
+			// With filtering, the popup is a dialog holding the searchbox and the listbox.
+			role: ctx.filter ? 'dialog' : 'presentation',
+			'aria-labelledby': ctx.filter ? (ctx.labelId ?? ctx.triggerId) : undefined,
 			class: className,
 			style,
 			'data-open': ctx.open ? '' : undefined,

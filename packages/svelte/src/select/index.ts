@@ -17,6 +17,13 @@ import Group from './select-group.svelte';
 import GroupLabel from './select-group-label.svelte';
 import ScrollUpArrow from './select-scroll-up-arrow.svelte';
 import ScrollDownArrow from './select-scroll-down-arrow.svelte';
+import FilterProvider from './select-filter-provider.svelte';
+import Input from './select-input.svelte';
+import Clear from './select-clear.svelte';
+import Empty from './select-empty.svelte';
+import { useFilter } from '../internal/filter.js';
+
+export { useFilter };
 
 export const Select = {
 	Root,
@@ -38,6 +45,12 @@ export const Select = {
 	GroupLabel,
 	ScrollUpArrow,
 	ScrollDownArrow,
+	// Filtering (preview)
+	FilterProvider,
+	Input,
+	Clear,
+	Empty,
+	useFilter,
 };
 
 export type {
@@ -66,4 +79,12 @@ export type {
 	SelectValue,
 	SelectItemsProp,
 	SelectCollectionItem,
+	SelectFilterProviderProps,
+	SelectInputProps,
+	SelectClearProps,
+	SelectEmptyProps,
+	SelectFilterContext,
+	SelectFilterChangeReason,
+	SelectFilterChangeEventDetails,
+	SelectHighlightReason,
 } from './types.js';

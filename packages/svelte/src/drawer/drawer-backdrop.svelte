@@ -20,7 +20,12 @@
 	const mergedProps: Record<string, unknown> = $derived(
 		mergeProps(rest, {
 			class: className,
-			style: ['position:fixed;inset:0;', typeof style === 'string' ? style : undefined]
+			style: [
+				'position:fixed;inset:0;',
+				// Backdrops can fade with the swipe, like the popup.
+				`--drawer-swipe-progress:${ctx.swipeProgress};--drawer-swipe-strength:${ctx.swipeStrength};`,
+				typeof style === 'string' ? style : undefined,
+			]
 				.filter(Boolean)
 				.join(';'),
 			hidden: forceRender && !ctx.presence.isPresent ? true : undefined,

@@ -75,6 +75,15 @@
 				}
 				break;
 			}
+			case ' ': {
+				// Space types into a non-empty input; in an empty input it activates the
+				// highlighted item (and types nothing special when none is highlighted).
+				if (ctx.open && ctx.highlighted != null && ctx.inputValue === '') {
+					event.preventDefault();
+					selectHighlighted(event);
+				}
+				break;
+			}
 			case 'Escape': {
 				if (ctx.open) {
 					event.preventDefault();

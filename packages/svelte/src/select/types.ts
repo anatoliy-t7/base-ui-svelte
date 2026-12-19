@@ -6,7 +6,7 @@ import type {
 	HTMLLabelAttributes,
 } from 'svelte/elements';
 import type { OpenChangeReason } from '../internal/controllable.svelte.js';
-import type { Align, SharedPositionerProps, Side } from '../internal/floating.svelte.js';
+import type { SharedPositionerProps } from '../internal/floating.svelte.js';
 import type { createPresence } from '../internal/presence.svelte.js';
 
 export type SelectValue = string | string[] | null;
@@ -40,13 +40,21 @@ export type SelectContext = {
 	readonly value: SelectValue;
 	setValue(value: SelectValue, event: Event): void;
 	readonly open: boolean;
-	setOpen(open: boolean, reason: OpenChangeReason): void;
+	/**
+	 * Opens or closes the popup. `highlight` picks the item highlighted on open
+	 * when nothing is selected (`'last'` for ArrowUp).
+	 */
+	setOpen(open: boolean, reason: OpenChangeReason, highlight?: 'first' | 'last'): void;
 	registerItem(id: string, value: string, element: HTMLElement): () => void;
 	setItemLabel(value: string, label: string): void;
 	readonly highlighted: string | null;
-	setHighlighted(value: string | null): void;
+	setHighlighted(value: string | null, reason?: SelectHighlightReason): void;
 	readonly items: SelectItemEntry[];
 	getVisibleItems(): SelectItemEntry[];
+	/** Whether an item is shown under the current filter query. */
+	isItemVisible(value: string): boolean;
+	/** Filtering state when wrapped in `Select.FilterProvider`, otherwise `undefined`. */
+	readonly filter: SelectFilterContext | undefined;
 	getItemId(value: string): string;
 	readonly triggerId: string;
 	readonly listId: string;
@@ -68,6 +76,35 @@ export type SelectContext = {
 	getLabelForValue(value: string): string;
 	readonly collectionItems: ReadonlyArray<SelectCollectionItem>;
 	selectItem(value: string, event: Event): void;
+};
+
+export type SelectHighlightReason = 'none' | 'keyboard' | 'pointer' | 'filter';
+
+export type SelectFilterChangeReason =
+	| 'input-change'
+	| 'input-clear'
+	| 'clear-press'
+	| 'popup-close';
+
+export type SelectFilterChangeEventDetails = {
+	readonly reason: SelectFilterChangeReason;
+	/** In multiple mode with `input-clear`, whether an item press caused the clear. */
+	readonly isItemPress?: boolean | undefined;
+	readonly event?: Event | undefined;
+};
+
+export type SelectFilterContext = {
+	/** The current filter query. */
+	readonly query: string;
+	setQuery(query: string, details: SelectFilterChangeEventDetails): void;
+	/** Whether an item label matches the current query. */
+	matches(label: string): boolean;
+	readonly autoHighlight: boolean | 'always';
+	/** Whether the consumer filters items itself (`filter={null}`). */
+	readonly external: boolean;
+	readonly inputId: string;
+	/** The `Select.Input` element, registered while mounted. */
+	input: HTMLInputElement | null;
 };
 
 export type SelectItemContext = {
@@ -114,6 +151,10 @@ export type SelectRootProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> &
 	itemToStringValue?: ((itemValue: string) => string) | undefined;
 	isItemEqualToValue?: ((itemValue: string, value: string) => boolean) | undefined;
 	items?: SelectItemsProp | undefined;
+	/** Called when the highlighted item changes. */
+	onItemHighlighted?:
+		| ((value: string | null, eventDetails: { reason: SelectHighlightReason }) => void)
+		| undefined;
 	children?: Snippet<[{ value: SelectValue; open: boolean; disabled: boolean }]>;
 };
 
@@ -195,5 +236,43 @@ export type SelectScrollUpArrowProps = Omit<HTMLButtonAttributes, 'children'> & 
 };
 
 export type SelectScrollDownArrowProps = Omit<HTMLButtonAttributes, 'children'> & {
+	children?: Snippet;
+};
+
+export type SelectFilterProviderProps = {
+	/**
+	 * Matches items against the query. Receives each item's label and the trimmed query.
+	 * Defaults to a case-, accent- and punctuation-insensitive `contains`.
+	 * Pass `null` when rendering filtered items yourself.
+	 */
+	filter?: ((text: string, query: string) => boolean) | null | undefined;
+	/**
+	 * Whether filtering highlights the first matching item automatically.
+	 * - `true`: while the query is not empty.
+	 * - `'always'`: even when the query is empty.
+	 * @default false
+	 */
+	autoHighlight?: boolean | 'always' | undefined;
+	/** Locale the default `filter` uses. Defaults to the runtime locale. */
+	locale?: Intl.LocalesArgument | undefined;
+	/** The filter query (not the selected value). Use when controlled. */
+	value?: string | undefined;
+	/** The initial filter query. Use when uncontrolled. @default '' */
+	defaultValue?: string | undefined;
+	/** Called when the filter query changes. */
+	onValueChange?:
+		| ((value: string, eventDetails: SelectFilterChangeEventDetails) => void)
+		| undefined;
+	/** The `Select.Root` to make filterable. */
+	children?: Snippet;
+};
+
+export type SelectInputProps = Omit<HTMLInputAttributes, 'children' | 'value' | 'type'>;
+
+export type SelectClearProps = Omit<HTMLButtonAttributes, 'children'> & {
+	children?: Snippet;
+};
+
+export type SelectEmptyProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> & {
 	children?: Snippet;
 };

@@ -6,6 +6,7 @@
 
 	let {
 		index: indexProp,
+		disabled = false,
 		getAriaLabel,
 		getAriaValueText,
 		class: className,
@@ -17,9 +18,10 @@
 	const ctx = getContext<SliderContext>(SLIDER_CONTEXT);
 	// Claim once for the thumb lifetime; explicit `index` supports SSR for range sliders.
 	const index = untrack(() => ctx.claimThumbIndex(indexProp));
+	const isDisabled = $derived(disabled || ctx.disabled);
 
 	function onKeyDown(event: KeyboardEvent): void {
-		if (ctx.disabled) return;
+		if (isDisabled) return;
 
 		const rtl = ctx.direction === 'rtl' && ctx.orientation === 'horizontal';
 		const increaseKeys = rtl
@@ -54,7 +56,7 @@
 	}
 
 	function onKeyUp(event: KeyboardEvent): void {
-		if (ctx.disabled) return;
+		if (isDisabled) return;
 		const commitKeys = new Set([
 			'ArrowLeft',
 			'ArrowRight',
@@ -98,7 +100,7 @@
 		mergeProps(rest, {
 			id: ctx.getThumbId(index),
 			role: 'slider',
-			tabindex: ctx.disabled ? undefined : 0,
+			tabindex: isDisabled ? undefined : 0,
 			class: className,
 			style: thumbStyle,
 			'aria-valuemin': ctx.min,
@@ -114,8 +116,8 @@
 			'aria-label': getAriaLabel ? getAriaLabel(index) : undefined,
 			'aria-orientation': ctx.orientation,
 			'aria-labelledby': getAriaLabel ? undefined : ctx.labelId,
-			'aria-disabled': ctx.disabled ? true : undefined,
-			'data-disabled': ctx.disabled ? '' : undefined,
+			'aria-disabled': isDisabled ? true : undefined,
+			'data-disabled': isDisabled ? '' : undefined,
 			'data-orientation': ctx.orientation,
 			'data-index': index,
 			onfocus: () => {

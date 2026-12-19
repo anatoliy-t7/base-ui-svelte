@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { getContext } from 'svelte';
-	import { TOAST_CONTEXT } from '../internal/context-keys.js';
+	import { getContext, setContext } from 'svelte';
+	import { TOAST_CONTEXT, TOAST_VIEWPORT_CONTEXT } from '../internal/context-keys.js';
 	import { mergeProps } from '../internal/merge-props.js';
-	import type { ToastContext, ToastViewportProps } from './types.js';
+	import type { ToastContext, ToastViewportContext, ToastViewportProps } from './types.js';
 
 	let { class: className, style, children, ...rest }: ToastViewportProps = $props();
 
@@ -25,6 +25,38 @@
 		hasEndingToasts;
 		flushMouseLeave();
 	});
+
+	// When the hovered toast is removed (e.g. closed with the pointer), the browser
+	// may not send `mouseleave` from the viewport. Collapse on the next pointer move
+	// outside it.
+	let pointerInside = false;
+	$effect(() => {
+		if (!viewportEl) return;
+		const el = viewportEl;
+		function handlePointerMove(event: PointerEvent): void {
+			if (!pointerInside) return;
+			const target = event.target;
+			if (target instanceof Node && el.contains(target)) return;
+			pointerInside = false;
+			markedReadyForMouseLeave = true;
+			flushMouseLeave();
+		}
+		document.addEventListener('pointermove', handlePointerMove);
+		return () => document.removeEventListener('pointermove', handlePointerMove);
+	});
+
+	// Element focused before focus entered the viewport, so closing a toast that
+	// holds focus (e.g. via its close button) doesn't drop focus to `<body>`.
+	let focusReturnTarget: HTMLElement | null = null;
+
+	function restoreFocus(): void {
+		const target = focusReturnTarget;
+		focusReturnTarget = null;
+		if (!target || !target.isConnected || target.closest('[hidden],[inert]')) return;
+		target.focus({ preventScroll: true });
+	}
+
+	setContext(TOAST_VIEWPORT_CONTEXT, { restoreFocus } satisfies ToastViewportContext);
 
 	$effect(() => {
 		if (!viewportEl || ctx.toasts.length === 0) return;
@@ -76,18 +108,25 @@
 			style: mergedStyle,
 			'data-expanded': expanded ? '' : undefined,
 			onmouseenter: () => {
+				pointerInside = true;
 				markedReadyForMouseLeave = false;
 				ctx.setHovering(true);
 			},
 			onmousemove: () => {
+				pointerInside = true;
 				markedReadyForMouseLeave = false;
 				ctx.setHovering(true);
 			},
 			onmouseleave: () => {
+				pointerInside = false;
 				markedReadyForMouseLeave = true;
 				flushMouseLeave();
 			},
-			onfocusin: () => {
+			onfocusin: (event: FocusEvent) => {
+				const from = event.relatedTarget;
+				if (from instanceof HTMLElement && !viewportEl?.contains(from)) {
+					focusReturnTarget = from;
+				}
 				ctx.setFocused(true);
 			},
 			onfocusout: (event: FocusEvent) => {

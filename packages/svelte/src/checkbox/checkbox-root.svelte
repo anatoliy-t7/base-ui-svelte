@@ -47,6 +47,12 @@
 	const isDisabled = $derived(Boolean(disabled || group?.disabled));
 	const isReadOnly = $derived(Boolean(readOnly));
 
+	// Let the group know which children are disabled so a parent press skips them.
+	$effect(() => {
+		if (!group || parent || value === undefined) return;
+		return group.registerChildDisabled(value, Boolean(disabled));
+	});
+
 	const parentAllValues = $derived(group?.allValues ?? []);
 	const parentChecked = $derived(
 		parent && group
@@ -82,7 +88,7 @@
 	function toggle(event: Event): void {
 		if (isDisabled || isReadOnly) return;
 		if (parent && group) {
-			group.setAll(!parentChecked, event);
+			group.setAll(!group.allEnabledChecked(), event);
 			return;
 		}
 		if (group && value !== undefined) {

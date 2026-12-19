@@ -47,9 +47,6 @@ export type ToastUpdateInput = {
 	anchor?: HTMLElement | null | undefined;
 	onClose?: (() => void) | undefined;
 	onRemove?: (() => void) | undefined;
-	height?: number | undefined;
-	transitionStatus?: ToastTransitionStatus | undefined;
-	limited?: boolean | undefined;
 };
 
 /** Object partial or updater derived from the current toast. */
@@ -61,7 +58,8 @@ export type ToastManagerOptions = {
 };
 
 export type ToastPromiseOptions<Value> = {
-	loading: string | ToastUpdateInput;
+	/** Options for the loading toast. Pass `id` to choose the toast's id. */
+	loading: string | (ToastUpdateInput & { id?: string | undefined });
 	success: string | ToastUpdateInput | ((result: Value) => string | ToastUpdateInput);
 	error: string | ToastUpdateInput | ((error: unknown) => string | ToastUpdateInput);
 };

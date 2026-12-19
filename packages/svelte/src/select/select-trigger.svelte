@@ -57,7 +57,7 @@
 			case 'ArrowDown': {
 				event.preventDefault();
 				if (!ctx.open) {
-					ctx.setOpen(true, 'trigger-press');
+					ctx.setOpen(true, 'trigger-press', 'first');
 				} else {
 					moveHighlight(1);
 				}
@@ -66,7 +66,7 @@
 			case 'ArrowUp': {
 				event.preventDefault();
 				if (!ctx.open) {
-					ctx.setOpen(true, 'trigger-press');
+					ctx.setOpen(true, 'trigger-press', 'last');
 				} else {
 					moveHighlight(-1);
 				}
@@ -76,7 +76,7 @@
 			case ' ': {
 				event.preventDefault();
 				if (!ctx.open) {
-					ctx.setOpen(true, 'trigger-press');
+					ctx.setOpen(true, 'trigger-press', 'first');
 				} else {
 					selectHighlighted(event);
 				}
@@ -109,8 +109,9 @@
 		}
 	}
 
+	// With filtering, focus moves to `Select.Input`, which owns the active descendant.
 	const activeDescendant = $derived(
-		ctx.open && ctx.highlighted != null ? ctx.getItemId(ctx.highlighted) : undefined,
+		!ctx.filter && ctx.open && ctx.highlighted != null ? ctx.getItemId(ctx.highlighted) : undefined,
 	);
 
 	const mergedProps: Record<string, unknown> = $derived(
@@ -121,7 +122,7 @@
 			class: className,
 			style,
 			disabled: isDisabled || undefined,
-			'aria-haspopup': 'listbox',
+			'aria-haspopup': ctx.filter ? 'dialog' : 'listbox',
 			'aria-expanded': ctx.open,
 			'aria-controls': ctx.listId,
 			'aria-labelledby': ctx.labelId,

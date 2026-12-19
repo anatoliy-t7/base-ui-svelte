@@ -122,3 +122,41 @@
 .select-scroll-down {
 	@apply flex justify-center py-1 text-muted;
 }
+
+/* Filtering (Select.FilterProvider) */
+.select-input-group {
+	@apply relative mb-1.5 flex items-center;
+}
+
+.select-input {
+	@apply w-full min-w-0 appearance-none rounded-lg border bg-field py-1.5 ps-2.5 pe-8 text-sm text-field-foreground outline-none;
+	border-width: var(--border-width-field);
+	border-color: var(--field-border);
+
+	&::placeholder {
+		color: var(--field-placeholder);
+	}
+
+	&:focus-visible {
+		border-color: var(--field-border-focus);
+	}
+}
+
+.select-clear {
+	@apply absolute inset-y-0 inset-e-1.5 my-auto flex size-6 items-center justify-center rounded-md border-0 bg-transparent text-field-placeholder;
+	cursor: var(--cursor-interactive);
+
+	@media (hover: hover) {
+		&:hover {
+			@apply bg-default;
+		}
+	}
+}
+
+.select-empty {
+	@apply text-sm text-muted;
+
+	&[data-empty] {
+		@apply px-2.5 py-2;
+	}
+}

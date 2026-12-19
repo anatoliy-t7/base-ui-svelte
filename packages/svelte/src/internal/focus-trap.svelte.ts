@@ -42,6 +42,17 @@ function resolveFocusTarget(
 }
 
 /**
+ * Whether an element can receive focus restoration: still connected and not
+ * inside a hidden subtree (e.g. an item of a closed `keepMounted` popup).
+ */
+function isRestorable(el: HTMLElement): boolean {
+	if (!el.isConnected) return false;
+	if (el.closest('[hidden],[inert]')) return false;
+	if (typeof el.checkVisibility === 'function' && !el.checkVisibility()) return false;
+	return true;
+}
+
+/**
  * Traps Tab focus inside a container while enabled; restores focus on cleanup.
  */
 export function createFocusTrap(options: FocusTrapOptions) {
@@ -104,12 +115,12 @@ export function createFocusTrap(options: FocusTrapOptions) {
 		return () => {
 			container.removeEventListener('keydown', onKeyDown);
 			const final = resolveFocusTarget(options.finalFocus, () => previouslyFocused);
-			if (final) {
+			if (final && isRestorable(final)) {
 				final.focus();
 				return;
 			}
 			if (final === false) return;
-			if (options.restoreFocus !== false && previouslyFocused) {
+			if (options.restoreFocus !== false && previouslyFocused && isRestorable(previouslyFocused)) {
 				previouslyFocused.focus();
 			}
 		};

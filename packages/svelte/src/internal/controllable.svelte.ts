@@ -5,7 +5,8 @@ export type OpenChangeReason =
 	| 'outside-press'
 	| 'escape-key'
 	| 'close-press'
-	| 'imperative-action';
+	| 'imperative-action'
+	| 'disabled';
 
 let idCounter = 0;
 

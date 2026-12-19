@@ -49,9 +49,28 @@
 		}
 	}
 
+	let disabledChildren = $state<Record<string, boolean>>({});
+
+	function registerChildDisabled(val: string, childDisabled: boolean): () => void {
+		disabledChildren[val] = childDisabled;
+		return () => {
+			delete disabledChildren[val];
+		};
+	}
+
+	function enabledTargets(): string[] {
+		return (allValues ?? []).filter((v) => !disabledChildren[v]);
+	}
+
+	function allEnabledChecked(): boolean {
+		const targets = enabledTargets();
+		return targets.length > 0 && targets.every((v) => currentValue.includes(v));
+	}
+
 	function setAll(checked: boolean, event: Event): void {
 		if (disabled) return;
-		const targets = allValues ?? [];
+		// A parent press never changes a disabled child.
+		const targets = enabledTargets();
 		if (checked) {
 			const merged = new Set([...currentValue, ...targets]);
 			setValue([...merged], event);
@@ -77,6 +96,8 @@
 		isChecked,
 		toggle,
 		setAll,
+		allEnabledChecked,
+		registerChildDisabled,
 	} satisfies CheckboxGroupContext);
 
 	const rootProps: Record<string, unknown> = $derived(

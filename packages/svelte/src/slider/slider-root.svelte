@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { createHydrationLocale } from '../internal/hydration-locale.svelte.js';
+	import { getFormatter } from '../internal/format-number.js';
 	import { getContext, hasContext, setContext } from 'svelte';
 	import { createControllableSliderValue, useId } from '../internal/controllable.svelte.js';
 	import { DIRECTION_CONTEXT, SLIDER_CONTEXT } from '../internal/context-keys.js';
@@ -30,6 +32,8 @@
 		children,
 		...rest
 	}: SliderRootProps = $props();
+
+	const hydrationLocale = createHydrationLocale(() => locale);
 
 	const labelId = useId('slider-label');
 	const rootThumbId = useId('slider-thumb');
@@ -172,7 +176,7 @@
 	const percentageStart = $derived(range ? Math.min(...percentages) : 0);
 	const percentageEnd = $derived(range ? Math.max(...percentages) : percentage);
 
-	const formatter = $derived(new Intl.NumberFormat(locale, format));
+	const formatter = $derived(getFormatter(hydrationLocale.locale, format));
 	const formattedValues = $derived(values.map((item) => formatter.format(item)));
 	const formattedValue = $derived(range ? formattedValues.join(' – ') : (formattedValues[0] ?? ''));
 

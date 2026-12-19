@@ -359,6 +359,14 @@ export type {
 	SelectContext,
 	SelectItemContext,
 	SelectGroupContext,
+	SelectFilterProviderProps,
+	SelectInputProps,
+	SelectClearProps,
+	SelectEmptyProps,
+	SelectFilterContext,
+	SelectFilterChangeReason,
+	SelectFilterChangeEventDetails,
+	SelectHighlightReason,
 } from './select/index.js';
 
 export { Separator } from './separator/index.js';

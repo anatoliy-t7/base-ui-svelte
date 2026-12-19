@@ -1,4 +1,4 @@
-<script lang="ts">
+<script lang="ts" generics="Value = string">
 	import { getContext, setContext } from 'svelte';
 	import { MENU_CONTEXT, MENU_RADIO_GROUP_CONTEXT } from '../internal/context-keys.js';
 	import { mergeProps } from '../internal/merge-props.js';
@@ -6,30 +6,32 @@
 
 	let {
 		value = $bindable(undefined),
-		defaultValue = '',
+		defaultValue,
 		onValueChange,
 		disabled = false,
 		class: className,
 		style,
 		children,
 		...rest
-	}: MenuRadioGroupProps = $props();
+	}: MenuRadioGroupProps<Value> = $props();
 
 	getContext<MenuContext>(MENU_CONTEXT);
 
-	let uncontrolled = $state<string | undefined>(undefined);
+	let uncontrolled = $state<Value | undefined>(undefined);
 
 	const isControlled = $derived(value !== undefined);
-	const currentValue = $derived(isControlled ? String(value) : (uncontrolled ?? defaultValue));
+	const currentValue = $derived(isControlled ? value : (uncontrolled ?? defaultValue));
 
-	function setValue(next: string, event: Event): void {
+	function setValue(next: unknown, event: Event): void {
 		if (disabled) return;
+		// Items share the group's `Value` type; the context is untyped.
+		const typed = next as Value;
 		if (isControlled) {
-			value = next;
+			value = typed;
 		} else {
-			uncontrolled = next;
+			uncontrolled = typed;
 		}
-		onValueChange?.(next, event);
+		onValueChange?.(typed, event);
 	}
 
 	setContext(MENU_RADIO_GROUP_CONTEXT, {

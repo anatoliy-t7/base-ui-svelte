@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { createHydrationLocale } from '../internal/hydration-locale.svelte.js';
+	import { getFormatter } from '../internal/format-number.js';
 	import { setContext } from 'svelte';
 	import { useId } from '../internal/controllable.svelte.js';
 	import { PROGRESS_CONTEXT } from '../internal/context-keys.js';
@@ -19,6 +21,8 @@
 		...rest
 	}: ProgressRootProps = $props();
 
+	const hydrationLocale = createHydrationLocale(() => locale);
+
 	const labelId = useId('progress-label');
 
 	const status: ProgressStatus = $derived(
@@ -26,7 +30,7 @@
 	);
 
 	const formattedValue = $derived(
-		value === null ? null : new Intl.NumberFormat(locale, format).format(value),
+		value === null ? null : getFormatter(hydrationLocale.locale, format).format(value),
 	);
 
 	const ariaValueText = $derived(

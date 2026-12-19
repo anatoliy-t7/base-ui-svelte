@@ -355,7 +355,8 @@ function analyzeComponent(slug: string): ComponentApi | null {
 	const componentName = nameMap[slug] ?? pascalFromKebab(slug);
 	const propsPrefix = propsNameMap[slug] ?? componentName;
 
-	const isCompound = /export const \w+ = \{/.test(indexText);
+	// Allow an explicit type annotation (`export const Menu: { … } = {`).
+	const isCompound = /export const \w+\s*(?::[^=]*)?=\s*\{/.test(indexText);
 	const parts: PartDef[] = [];
 
 	if (isCompound) {

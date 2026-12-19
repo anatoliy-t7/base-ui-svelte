@@ -26,7 +26,30 @@ export function createHandle<Payload = unknown>() {
 
 export { PopupHandle as Handle };
 
-export const Menu = {
+// Explicit type: generic parts (RadioGroup, RadioItem) can't be named in inferred declarations.
+export const Menu: {
+	Root: typeof Root;
+	Trigger: typeof Trigger;
+	Portal: typeof Portal;
+	Backdrop: typeof Backdrop;
+	Positioner: typeof Positioner;
+	Popup: typeof Popup;
+	Arrow: typeof Arrow;
+	Viewport: typeof Viewport;
+	Item: typeof Item;
+	LinkItem: typeof LinkItem;
+	SubmenuRoot: typeof SubmenuRoot;
+	SubmenuTrigger: typeof SubmenuTrigger;
+	CheckboxItem: typeof CheckboxItem;
+	CheckboxItemIndicator: typeof CheckboxItemIndicator;
+	RadioGroup: typeof RadioGroup;
+	RadioItem: typeof RadioItem;
+	RadioItemIndicator: typeof RadioItemIndicator;
+	Separator: typeof Separator;
+	Group: typeof Group;
+	GroupLabel: typeof GroupLabel;
+	createHandle: typeof createHandle;
+} = {
 	Root,
 	Trigger,
 	Portal,

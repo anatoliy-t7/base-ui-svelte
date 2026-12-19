@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { setContext } from 'svelte';
+	import { setContext, untrack } from 'svelte';
 	import { useId } from '../internal/controllable.svelte.js';
 	import { OTP_FIELD_CONTEXT } from '../internal/context-keys.js';
 	import { mergeProps } from '../internal/merge-props.js';
@@ -83,7 +83,8 @@
 		if (clipped.length === length) {
 			onComplete?.(clipped);
 			if (autoSubmit && rootEl) {
-				const formEl = rootEl.closest('form') ?? (form ? document.getElementById(form) : null);
+				// The `form` attribute wins over the ancestor form, like native form ownership.
+				const formEl = (form ? document.getElementById(form) : null) ?? rootEl.closest('form');
 				if (formEl instanceof HTMLFormElement) {
 					formEl.requestSubmit();
 				}
@@ -143,6 +144,22 @@
 		const focusIndex = Math.min(cursor, length - 1);
 		focusSlot(focusIndex);
 	}
+
+	// When the value shrinks from outside (e.g. cleared after a rejected code) while a
+	// slot past the first empty one has focus, move focus to the first empty slot.
+	// Focus is never pulled into the field from elsewhere.
+	let previousLength = untrack(() => currentValue.length);
+	$effect(() => {
+		const nextLength = currentValue.length;
+		const shrank = nextLength < previousLength;
+		previousLength = nextLength;
+		if (!shrank) return;
+		const firstEmpty = Math.min(nextLength, length - 1);
+		const focusedIndex = elements.findIndex((el) => el != null && el === document.activeElement);
+		if (focusedIndex > firstEmpty) {
+			focusSlot(firstEmpty);
+		}
+	});
 
 	function registerInput(): number {
 		const index = nextIndex;

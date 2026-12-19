@@ -21,6 +21,8 @@ export type CollapsibleRootProps = Omit<HTMLAttributes<HTMLDivElement>, 'childre
 };
 
 export type CollapsibleTriggerProps = Omit<HTMLButtonAttributes, 'children' | 'disabled'> & {
+	/** Disables this trigger; combined with the parent's `disabled`. @default false */
+	disabled?: boolean;
 	children?: Snippet;
 };
 

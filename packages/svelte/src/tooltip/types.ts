@@ -1,7 +1,7 @@
 import type { Snippet } from 'svelte';
 import type { HTMLAttributes, HTMLButtonAttributes } from 'svelte/elements';
 import type { OpenChangeReason } from '../internal/controllable.svelte.js';
-import type { Align, SharedPositionerProps, Side } from '../internal/floating.svelte.js';
+import type { SharedPositionerProps } from '../internal/floating.svelte.js';
 import type { PopupHandle } from '../internal/popup-handle.js';
 import type { createPresence } from '../internal/presence.svelte.js';
 
@@ -35,6 +35,8 @@ export type TooltipContext = {
 	readonly openDelay: number;
 	readonly closeDelay: number;
 	readonly payload: unknown;
+	/** Whether the tooltip is disabled at the root. */
+	readonly disabled: boolean;
 };
 
 export type TooltipProviderProps = {
@@ -62,6 +64,11 @@ export type TooltipRootProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> 
 	closeDelay?: number;
 	/** Imperative handle from {@link createHandle}. */
 	handle?: TooltipHandle | undefined;
+	/**
+	 * Whether the tooltip is disabled. Triggers can't re-enable it with their own `disabled={false}`.
+	 * @default false
+	 */
+	disabled?: boolean;
 	children?: Snippet<[{ open: boolean; payload: unknown }]>;
 };
 

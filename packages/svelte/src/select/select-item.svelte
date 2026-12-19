@@ -19,6 +19,8 @@
 	const selected = $derived(ctx.isSelected(value));
 	const highlighted = $derived(ctx.highlighted === value);
 	const isDisabled = $derived(Boolean(disabled || ctx.disabled));
+	// Hidden (but still registered) when filtered out by `Select.FilterProvider`.
+	const visible = $derived(ctx.isItemVisible(value));
 
 	function setLabel(label: string): void {
 		ctx.setItemLabel(value, label);
@@ -57,12 +59,14 @@
 			'data-selected': selected ? '' : undefined,
 			'data-highlighted': highlighted ? '' : undefined,
 			'data-disabled': isDisabled ? '' : undefined,
+			'data-hidden': !visible ? '' : undefined,
+			hidden: !visible ? true : undefined,
 			onclick: (event: MouseEvent) => {
 				select(event);
 			},
 			onpointermove: () => {
 				if (isDisabled || !ctx.highlightItemOnHover) return;
-				ctx.setHighlighted(value);
+				ctx.setHighlighted(value, 'pointer');
 			},
 		}),
 	);

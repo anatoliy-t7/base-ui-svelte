@@ -1,12 +1,14 @@
 <script lang="ts">
-	import { setContext } from 'svelte';
+	import { getContext, hasContext, setContext, untrack } from 'svelte';
 	import { createControllableOpen, useId } from '../internal/controllable.svelte.js';
-	import { SELECT_CONTEXT } from '../internal/context-keys.js';
+	import { SELECT_CONTEXT, SELECT_FILTER_CONTEXT } from '../internal/context-keys.js';
 	import { createPresence } from '../internal/presence.svelte.js';
 	import { mergeProps } from '../internal/merge-props.js';
 	import type {
 		SelectCollectionItem,
 		SelectContext,
+		SelectFilterContext,
+		SelectHighlightReason,
 		SelectItemEntry,
 		SelectRefs,
 		SelectRootProps,
@@ -34,12 +36,18 @@
 		multiple = false,
 		modal = true,
 		items: itemsProp,
+		onItemHighlighted,
 		class: className,
 		style,
 		id = useId('select'),
 		children,
 		...rest
 	}: SelectRootProps = $props();
+
+	// Present when wrapped in `Select.FilterProvider`.
+	const filterCtx = hasContext(SELECT_FILTER_CONTEXT)
+		? getContext<SelectFilterContext>(SELECT_FILTER_CONTEXT)
+		: undefined;
 
 	const resolvedDefaultValue = $derived(
 		defaultValue !== undefined ? defaultValue : multiple ? [] : null,
@@ -158,18 +166,59 @@
 		onValueChange?.(next, event);
 	}
 
-	function setOpen(next: boolean, reason: Parameters<SelectContext['setOpen']>[1]): void {
+	function setHighlighted(next: string | null, reason: SelectHighlightReason = 'none'): void {
+		if (highlighted === next) return;
+		highlighted = next;
+		onItemHighlighted?.(next, { reason });
+	}
+
+	function setOpen(
+		next: boolean,
+		reason: Parameters<SelectContext['setOpen']>[1],
+		highlight?: 'first' | 'last',
+	): void {
 		if (disabled && next) return;
+		if (!next && filterCtx) {
+			// The filter input lives in the popup; return focus to the trigger before it unmounts.
+			const active = document.activeElement;
+			if (active instanceof Node && refs.popup?.contains(active)) {
+				refs.trigger?.focus();
+			}
+		}
 		openState.setOpen(next, reason);
+		pendingHighlight = null;
 		if (next) {
 			const visible = getVisibleItems();
-			// Anchor highlight to the first selected item in rendered order.
-			const firstSelected = visible.find((item) => isSelected(item.value));
-			highlighted = firstSelected?.value ?? visible[0]?.value ?? null;
+			if (visible.length === 0 && highlight && (filterCtx || highlight === 'last')) {
+				// Items register after the popup mounts; apply the keyboard highlight then.
+				pendingHighlight = highlight;
+				return;
+			}
+			applyOpenHighlight(visible, highlight ?? 'first');
 		} else {
-			highlighted = null;
+			setHighlighted(null);
 		}
 	}
+
+	let pendingHighlight = $state<'first' | 'last' | null>(null);
+
+	function applyOpenHighlight(visible: SelectItemEntry[], highlight: 'first' | 'last'): void {
+		// Anchor highlight to the first selected item in rendered order.
+		const firstSelected = visible.find((item) => isSelected(item.value));
+		const fallback = highlight === 'last' ? visible[visible.length - 1] : visible[0];
+		setHighlighted(firstSelected?.value ?? fallback?.value ?? null, 'keyboard');
+	}
+
+	$effect(() => {
+		const highlight = pendingHighlight;
+		if (!highlight || !openState.open) return;
+		const visible = getVisibleItems();
+		if (visible.length === 0) return;
+		untrack(() => {
+			pendingHighlight = null;
+			applyOpenHighlight(visible, highlight);
+		});
+	});
 
 	function registerItem(itemId: string, itemValue: string, element: HTMLElement): () => void {
 		queueMicrotask(() => {
@@ -201,8 +250,47 @@
 	}
 
 	function getVisibleItems(): SelectItemEntry[] {
-		return registeredItems;
+		if (!filterCtx) return registeredItems;
+		return registeredItems.filter((item) => filterCtx.matches(item.label));
 	}
+
+	function isItemVisible(itemValue: string): boolean {
+		if (!filterCtx) return true;
+		const entry = registeredItems.find((item) => item.value === itemValue);
+		if (!entry) return filterCtx.matches(getLabelForValue(itemValue));
+		return filterCtx.matches(entry.label);
+	}
+
+	// Keep the highlight in step with the filter query while open.
+	let previousQuery = untrack(() => filterCtx?.query ?? '');
+	$effect(() => {
+		if (!filterCtx) return;
+		const query = filterCtx.query;
+		if (query === previousQuery) return;
+		previousQuery = query;
+		untrack(() => {
+			if (!openState.open) return;
+			const visible = getVisibleItems();
+			const auto = filterCtx.autoHighlight;
+			if (auto === 'always' || (auto && query.trim() !== '')) {
+				setHighlighted(visible[0]?.value ?? null, 'filter');
+				return;
+			}
+			if (highlighted != null && !visible.some((item) => item.value === highlighted)) {
+				setHighlighted(null, 'filter');
+			}
+		});
+	});
+
+	// Reset the query once the popup finishes closing.
+	let hasOpened = false;
+	$effect(() => {
+		if (!filterCtx) return;
+		if (openState.open) hasOpened = true;
+		if (!hasOpened || openState.open || presence.isPresent) return;
+		if (untrack(() => filterCtx.query) === '') return;
+		untrack(() => filterCtx.setQuery('', { reason: 'popup-close' }));
+	});
 
 	function getSelectedLabel(): string | null {
 		const selected = getSelectedValues();
@@ -222,6 +310,11 @@
 				? selected.filter((entry) => entry !== itemValue)
 				: [...selected, itemValue];
 			setValue(next, event);
+			// Multiple filterable selects stay open, clear the query and keep the item highlighted.
+			if (filterCtx && filterCtx.query !== '') {
+				filterCtx.setQuery('', { reason: 'input-clear', isItemPress: true, event });
+				setHighlighted(itemValue);
+			}
 			return;
 		}
 		setValue(itemValue, event);
@@ -242,13 +335,15 @@
 		get highlighted() {
 			return highlighted;
 		},
-		setHighlighted: (next) => {
-			highlighted = next;
-		},
+		setHighlighted,
 		get items() {
 			return registeredItems;
 		},
 		getVisibleItems,
+		isItemVisible,
+		get filter() {
+			return filterCtx;
+		},
 		getItemId,
 		triggerId,
 		listId,

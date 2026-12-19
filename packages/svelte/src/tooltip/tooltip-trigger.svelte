@@ -34,6 +34,9 @@
 		};
 	});
 
+	// The root's `disabled` can't be overridden by the trigger's own `disabled={false}`.
+	const interactionsDisabled = $derived(disabled || Boolean(ctx?.disabled));
+
 	const isOpen = $derived(ctx?.open ?? handle?.isOpen ?? false);
 
 	const mergedProps: Record<string, unknown> = $derived(
@@ -46,9 +49,9 @@
 			'aria-describedby': isOpen ? (ctx?.popupId ?? undefined) : undefined,
 			'data-open': isOpen ? '' : undefined,
 			'data-closed': !isOpen ? '' : undefined,
-			'data-disabled': disabled ? '' : undefined,
+			'data-disabled': interactionsDisabled ? '' : undefined,
 			onclick: () => {
-				if (disabled) return;
+				if (interactionsDisabled) return;
 				if (handle && payload !== undefined) {
 					handle.openWithPayload(payload);
 					return;
@@ -58,21 +61,21 @@
 				}
 			},
 			onpointerenter: () => {
-				if (disabled || !ctx) return;
+				if (interactionsDisabled || !ctx) return;
 				ctx.openWithDelay('trigger-hover');
 			},
 			onpointerleave: () => {
-				if (disabled || !ctx) return;
+				if (interactionsDisabled || !ctx) return;
 				ctx.closeWithDelay('trigger-hover');
 			},
 			onfocus: () => {
-				if (disabled || !ctx) return;
+				if (interactionsDisabled || !ctx) return;
 				ctx.cancelClose();
 				// Focus opens immediately (Base UI `instant: 'focus'`).
 				ctx.setOpen(true, 'trigger-focus');
 			},
 			onblur: () => {
-				if (disabled || !ctx) return;
+				if (interactionsDisabled || !ctx) return;
 				ctx.closeWithDelay('trigger-focus');
 			},
 		}),

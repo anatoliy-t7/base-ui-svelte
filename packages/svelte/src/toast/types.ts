@@ -76,3 +76,8 @@ export type {
 	ToastUpdateInput,
 	ToastUpdateArg,
 } from './manager.svelte.js';
+
+export type ToastViewportContext = {
+	/** Returns focus to the element focused before focus entered the viewport. */
+	restoreFocus(): void;
+};

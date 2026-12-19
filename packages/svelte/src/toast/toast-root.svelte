@@ -1,9 +1,14 @@
 <script lang="ts">
-	import { getContext, setContext } from 'svelte';
-	import { TOAST_CONTEXT } from '../internal/context-keys.js';
+	import { getContext, hasContext, setContext } from 'svelte';
+	import { TOAST_CONTEXT, TOAST_VIEWPORT_CONTEXT } from '../internal/context-keys.js';
 	import { createPresence } from '../internal/presence.svelte.js';
 	import { mergeProps } from '../internal/merge-props.js';
-	import type { ToastContext, ToastRootProps, ToastSwipeDirection } from './types.js';
+	import type {
+		ToastContext,
+		ToastRootProps,
+		ToastSwipeDirection,
+		ToastViewportContext,
+	} from './types.js';
 
 	let {
 		toast,
@@ -96,6 +101,18 @@
 	$effect(() => {
 		presence.setNode(rootEl);
 		return () => presence.setNode(null);
+	});
+
+	const viewport = hasContext(TOAST_VIEWPORT_CONTEXT)
+		? getContext<ToastViewportContext>(TOAST_VIEWPORT_CONTEXT)
+		: undefined;
+
+	// Closing a toast that holds focus returns focus to where it was before.
+	$effect(() => {
+		if (toast.transitionStatus !== 'ending' || !rootEl) return;
+		if (rootEl.contains(document.activeElement)) {
+			viewport?.restoreFocus();
+		}
 	});
 
 	$effect(() => {

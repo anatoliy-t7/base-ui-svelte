@@ -17,5 +17,10 @@ export type CheckboxGroupContext = {
 	readonly allValues: string[] | undefined;
 	isChecked(val: string): boolean;
 	toggle(val: string, event: Event): void;
+	/** Checks or clears every enabled value in `allValues`; disabled children keep their state. */
 	setAll(checked: boolean, event: Event): void;
+	/** Whether every enabled value in `allValues` is checked. */
+	allEnabledChecked(): boolean;
+	/** Registers a child checkbox's disabled state. Returns a cleanup. */
+	registerChildDisabled(val: string, disabled: boolean): () => void;
 };

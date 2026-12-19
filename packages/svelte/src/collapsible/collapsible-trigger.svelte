@@ -4,9 +4,17 @@
 	import { mergeProps } from '../internal/merge-props.js';
 	import type { CollapsibleContext, CollapsibleTriggerProps } from './types.js';
 
-	let { class: className, style, children, ...rest }: CollapsibleTriggerProps = $props();
+	let {
+		disabled = false,
+		class: className,
+		style,
+		children,
+		...rest
+	}: CollapsibleTriggerProps = $props();
 
 	const ctx = getContext<CollapsibleContext>(COLLAPSIBLE_CONTEXT);
+
+	const isDisabled = $derived(disabled || ctx.disabled);
 
 	const mergedProps: Record<string, unknown> = $derived(
 		mergeProps(rest, {
@@ -14,13 +22,13 @@
 			type: 'button',
 			class: className,
 			style,
-			disabled: ctx.disabled || undefined,
+			disabled: isDisabled || undefined,
 			'aria-expanded': ctx.open,
 			'aria-controls': ctx.panelId,
 			'data-panel-open': ctx.open ? '' : undefined,
-			'data-disabled': ctx.disabled ? '' : undefined,
+			'data-disabled': isDisabled ? '' : undefined,
 			onclick: () => {
-				if (ctx.disabled) return;
+				if (isDisabled) return;
 				ctx.setOpen(!ctx.open, 'trigger-press');
 			},
 		}),

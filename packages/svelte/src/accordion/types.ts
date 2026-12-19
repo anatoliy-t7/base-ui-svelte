@@ -52,6 +52,8 @@ export type AccordionHeaderProps = Omit<HTMLAttributes<HTMLElement>, 'children'>
 };
 
 export type AccordionTriggerProps = Omit<HTMLButtonAttributes, 'children' | 'disabled'> & {
+	/** Disables this trigger; combined with the parent's `disabled`. @default false */
+	disabled?: boolean;
 	children?: Snippet;
 };
 

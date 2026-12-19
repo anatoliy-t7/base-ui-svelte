@@ -31,11574 +31,12047 @@ export type ComponentApi = {
 };
 
 export const apiRegistry: Record<string, ComponentApi> = {
-	"accordion": {
-		"slug": "accordion",
-		"exportName": "Accordion",
-		"kind": "compound",
-		"parts": [
+	accordion: {
+		slug: 'accordion',
+		exportName: 'Accordion',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "Accordion.Root",
-				"description": "Groups all parts of the accordion. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'Accordion.Root',
+				description: 'Groups all parts of the accordion. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "value",
-						"type": "AccordionValue | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'value',
+						type: 'AccordionValue | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultValue",
-						"type": "AccordionValue",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "—"
+						name: 'defaultValue',
+						type: 'AccordionValue',
+						optional: true,
+						description: 'Uncontrolled initial value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "onValueChange",
-						"type": "((value: AccordionValue) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
+						name: 'onValueChange',
+						type: '((value: AccordionValue) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "multiple",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether multiple items can be open at the same time.",
-						"defaultValue": "false"
+						name: 'multiple',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether multiple items can be open at the same time.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "orientation",
-						"type": "AccordionOrientation",
-						"optional": true,
-						"description": "Deprecated following the [APG guidance update](https://github.com/w3c/aria-practices/pull/3434)\nto remove roving focus. This prop no longer affects keyboard focus behavior.",
-						"defaultValue": "'horizontal'"
+						name: 'orientation',
+						type: 'AccordionOrientation',
+						optional: true,
+						description:
+							'Deprecated following the [APG guidance update](https://github.com/w3c/aria-practices/pull/3434)\nto remove roving focus. This prop no longer affects keyboard focus behavior.',
+						defaultValue: "'horizontal'"
 					},
 					{
-						"name": "children",
-						"type": "Snippet<[{ openValues: string[] }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet<[{ openValues: string[] }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the accordion is disabled."
+						name: 'data-disabled',
+						description: 'Present when the accordion is disabled.'
 					},
 					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the accordion."
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the accordion.'
 					}
 				]
 			},
 			{
-				"name": "Header",
-				"heading": "Accordion.Header",
-				"description": "A heading that labels the corresponding panel. Renders an `<h3>` element.",
-				"extendsNote": "Extends HTML element attributes.",
-				"props": [
+				name: 'Header',
+				heading: 'Accordion.Header',
+				description: 'A heading that labels the corresponding panel. Renders an `<h3>` element.',
+				extendsNote: 'Extends HTML element attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": []
+				dataAttributes: []
 			},
 			{
-				"name": "Item",
-				"heading": "Accordion.Item",
-				"description": "Groups an accordion header with the corresponding panel. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Item',
+				heading: 'Accordion.Item',
+				description:
+					'Groups an accordion header with the corresponding panel. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "value",
-						"type": "string",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'value',
+						type: 'string',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "onOpenChange",
-						"type": "| ((open: boolean, eventDetails: { reason: 'trigger-press' | 'imperative' }) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the open state changes.",
-						"defaultValue": "—"
+						name: 'onOpenChange',
+						type: "| ((open: boolean, eventDetails: { reason: 'trigger-press' | 'imperative' }) => void) | undefined",
+						optional: true,
+						description: 'Event handler called when the open state changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet<[{ open: boolean; disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet<[{ open: boolean; disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the accordion item is disabled."
+						name: 'data-disabled',
+						description: 'Present when the accordion item is disabled.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the accordion item is open."
+						name: 'data-open',
+						description: 'Present when the accordion item is open.'
 					}
 				]
 			},
 			{
-				"name": "Panel",
-				"heading": "Accordion.Panel",
-				"description": "A collapsible panel with the accordion item contents. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Panel',
+				heading: 'Accordion.Panel',
+				description:
+					'A collapsible panel with the accordion item contents. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to keep the element in the DOM while the panel is closed.\nThis prop is ignored when `hiddenUntilFound` is used.",
-						"defaultValue": "false"
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description:
+							'Whether to keep the element in the DOM while the panel is closed.\nThis prop is ignored when `hiddenUntilFound` is used.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "hiddenUntilFound",
-						"type": "boolean",
-						"optional": true,
-						"description": "Use the `hidden=\"until-found\"` attribute when collapsed.",
-						"defaultValue": "false"
+						name: 'hiddenUntilFound',
+						type: 'boolean',
+						optional: true,
+						description: 'Use the `hidden="until-found"` attribute when collapsed.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "role",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
+						name: 'role',
+						type: 'string | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-ending-style",
-						"description": "Present when the panel is animating out."
+						name: 'data-ending-style',
+						description: 'Present when the panel is animating out.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the accordion panel is open."
+						name: 'data-open',
+						description: 'Present when the accordion panel is open.'
 					},
 					{
-						"name": "data-starting-style",
-						"description": "Present when the panel begins animating in."
+						name: 'data-starting-style',
+						description: 'Present when the panel begins animating in.'
 					}
 				]
 			},
 			{
-				"name": "Trigger",
-				"heading": "Accordion.Trigger",
-				"description": "A button that opens and closes the corresponding panel. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
+				name: 'Trigger',
+				heading: 'Accordion.Trigger',
+				description:
+					'A button that opens and closes the corresponding panel. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: "Disables this trigger; combined with the parent's `disabled`.",
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the accordion item is disabled."
+						name: 'data-disabled',
+						description: 'Present when the trigger or its accordion item is disabled.'
 					},
 					{
-						"name": "data-panel-open",
-						"description": "Present when the accordion panel is open."
-					}
-				]
-			}
-		]
-	},
-	"alert-dialog": {
-		"slug": "alert-dialog",
-		"exportName": "AlertDialog",
-		"kind": "compound",
-		"parts": [
-			{
-				"name": "Root",
-				"heading": "AlertDialog.Root",
-				"description": "Groups all parts of the alert dialog. Doesn't render its own HTML element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "open",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the component is open (controlled).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "defaultOpen",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the component is initially open (uncontrolled).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "onOpenChange",
-						"type": "((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the open state changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "modal",
-						"type": "AlertDialogModal",
-						"optional": true,
-						"description": "",
-						"defaultValue": "true"
-					},
-					{
-						"name": "disablePointerDismissal",
-						"type": "boolean",
-						"optional": true,
-						"description": "",
-						"defaultValue": "false"
-					},
-					{
-						"name": "onOpenChangeComplete",
-						"type": "((open: boolean) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called after any animations complete when the dialog is opened or closed.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "handle",
-						"type": "AlertDialogHandle | undefined",
-						"optional": true,
-						"description": "Imperative handle from .",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ open: boolean; payload: unknown }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Backdrop",
-				"heading": "AlertDialog.Backdrop",
-				"description": "An overlay displayed beneath the popup. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "forceRender",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the backdrop is forced to render even when nested.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the dialog is closed."
-					},
-					{
-						"name": "data-ending-style",
-						"description": "Present when the dialog is animating out."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the dialog is open."
-					},
-					{
-						"name": "data-starting-style",
-						"description": "Present when the dialog begins animating in."
-					}
-				]
-			},
-			{
-				"name": "Close",
-				"heading": "AlertDialog.Close",
-				"description": "A button that closes the dialog. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Description",
-				"heading": "AlertDialog.Description",
-				"description": "A paragraph with additional information about the dialog. Renders a `<p>` element.",
-				"extendsNote": "Extends paragraph HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Popup",
-				"heading": "AlertDialog.Popup",
-				"description": "A container for the dialog contents. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "initialFocus",
-						"type": "FocusTarget",
-						"optional": true,
-						"description": "Determines the element to focus when the dialog is opened.\nBy default, focus moves to the first tabbable element inside the popup, except when the dialog is opened by touch — then the popup itself is focused to avoid opening the virtual keyboard. `false`: Do not move focus.`true`: Move focus based on the default behavior (first tabbable element or popup).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, `null` to fall back to the default behavior, or `false`/`undefined` to do nothing.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "finalFocus",
-						"type": "FocusTarget",
-						"optional": true,
-						"description": "Determines the element to focus when the dialog is closed. `false`: Do not move focus.`true`: Move focus based on the default behavior (trigger or previously focused element).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, `null` to fall back to the default behavior, or `false`/`undefined` to do nothing.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the dialog is closed."
-					},
-					{
-						"name": "data-ending-style",
-						"description": "Present when the dialog is animating out."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the dialog is open."
-					},
-					{
-						"name": "data-starting-style",
-						"description": "Present when the dialog begins animating in."
-					}
-				]
-			},
-			{
-				"name": "Portal",
-				"heading": "AlertDialog.Portal",
-				"description": "A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.",
-				"extendsNote": "",
-				"props": [
-					{
-						"name": "container",
-						"type": "HTMLElement | string | null",
-						"optional": true,
-						"description": "A parent element to render the portal element into.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to keep the portal mounted in the DOM while the popup is hidden.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Title",
-				"heading": "AlertDialog.Title",
-				"description": "A heading that labels the dialog. Renders an `<h2>` element.",
-				"extendsNote": "Extends heading HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Trigger",
-				"heading": "AlertDialog.Trigger",
-				"description": "A button that opens the alert dialog. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "id",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "ID of the trigger. In addition to being forwarded to the rendered element, it is also used to specify the active trigger for the dialog in controlled mode (with the DialogRoot `triggerId` prop).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "handle",
-						"type": "AlertDialogHandle | undefined",
-						"optional": true,
-						"description": "Same handle as Root — enables triggers outside the Root tree.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "payload",
-						"type": "unknown",
-						"optional": true,
-						"description": "Optional payload associated when opening via this trigger.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the trigger is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Viewport",
-				"heading": "AlertDialog.Viewport",
-				"description": "A positioning container for the dialog popup that can be made scrollable. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the dialog is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the dialog is open."
+						name: 'data-panel-open',
+						description: 'Present when the accordion panel is open.'
 					}
 				]
 			}
 		]
 	},
-	"autocomplete": {
-		"slug": "autocomplete",
-		"exportName": "Autocomplete",
-		"kind": "compound",
-		"parts": [
+	'alert-dialog': {
+		slug: 'alert-dialog',
+		exportName: 'AlertDialog',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "Autocomplete.Root",
-				"description": "Groups all parts of the autocomplete. Doesn't render its own HTML element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'AlertDialog.Root',
+				description: "Groups all parts of the alert dialog. Doesn't render its own HTML element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "value",
-						"type": "string | null | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'open',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Whether the component is open (controlled).',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultValue",
-						"type": "string | null",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "—"
+						name: 'defaultOpen',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the component is initially open (uncontrolled).',
+						defaultValue: 'false'
 					},
 					{
-						"name": "onValueChange",
-						"type": "((value: string | null, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
+						name: 'onOpenChange',
+						type: '((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the open state changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "inputValue",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
+						name: 'modal',
+						type: 'AlertDialogModal',
+						optional: true,
+						description: '',
+						defaultValue: 'true'
 					},
 					{
-						"name": "defaultInputValue",
-						"type": "string",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
+						name: 'disablePointerDismissal',
+						type: 'boolean',
+						optional: true,
+						description: '',
+						defaultValue: 'false'
 					},
 					{
-						"name": "onInputChange",
-						"type": "((value: string, event?: Event) => void) | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
+						name: 'onOpenChangeComplete',
+						type: '((open: boolean) => void) | undefined',
+						optional: true,
+						description:
+							'Event handler called after any animations complete when the dialog is opened or closed.',
+						defaultValue: '—'
 					},
 					{
-						"name": "open",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the component is open (controlled).",
-						"defaultValue": "—"
+						name: 'handle',
+						type: 'AlertDialogHandle | undefined',
+						optional: true,
+						description: 'Imperative handle from .',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultOpen",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the component is initially open (uncontrolled).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "onOpenChange",
-						"type": "((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the open state changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "readOnly",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the user should be unable to choose a different option. The popup can still open and be browsed; selection and typing stay blocked.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "onOpenChangeComplete",
-						"type": "((open: boolean) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called after any animations complete when the popup is opened or closed.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "loopFocus",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to loop keyboard focus back to the input when the end of the list is reached while using the arrow keys. The first item can then be reached by pressing ArrowDown again from the input, or the last item can be reached by pressing ArrowUp from the input.\nThe input is always included in the focus loop per [ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/patterns/combobox/).\nWhen disabled, focus does not move when on the last element and the user presses ArrowDown, or when on the first element and the user presses ArrowUp.",
-						"defaultValue": "true"
-					},
-					{
-						"name": "filter",
-						"type": "AutocompleteFilter",
-						"optional": true,
-						"description": "AutocompleteFilter function used to match items vs input query.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "filteredItems",
-						"type": "ReadonlyArray<string> | undefined",
-						"optional": true,
-						"description": "Externally filtered item values; when set, skips internal filtering.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "limit",
-						"type": "number",
-						"optional": true,
-						"description": "Max visible items (-1 = no limit).",
-						"defaultValue": "-1"
-					},
-					{
-						"name": "locale",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Locale for default string filtering.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "autoHighlight",
-						"type": "boolean",
-						"optional": true,
-						"description": "Highlight the first matching item while filtering.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "highlightItemOnHover",
-						"type": "boolean",
-						"optional": true,
-						"description": "Highlight items on pointer move.",
-						"defaultValue": "true"
-					},
-					{
-						"name": "onItemHighlighted",
-						"type": "| (( value: string | null, eventDetails: { reason: 'none' | 'keyboard' | 'pointer' | 'filter' }, ) => void) | undefined",
-						"optional": true,
-						"description": "Callback fired when an item is highlighted or unhighlighted.\nReceives the highlighted item value (or `undefined` if no item is highlighted) and event details with a `reason` property describing why the highlight changed.\nThe `reason` can be: `'keyboard'`: the highlight changed due to keyboard navigation.\n- `'pointer'`: the highlight changed due to pointer hovering.\n- `'none'`: the highlight changed programmatically.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "itemToStringLabel",
-						"type": "((itemValue: string) => string) | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "itemToStringValue",
-						"type": "((itemValue: string) => string) | undefined",
-						"optional": true,
-						"description": "When the item values are objects (`<Autocomplete.Item value={object}>`), this function converts the object value to a string representation for both display in the input and form submission.\nIf the shape of the object is `{ value, label }`, the label will be used automatically without needing to specify this prop.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "isItemEqualToValue",
-						"type": "((itemValue: string, value: string) => boolean) | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "items",
-						"type": "AutocompleteItemsProp | undefined",
-						"optional": true,
-						"description": "The items to be displayed in the list.\nCan be either a flat array of items or an array of groups with items.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet< [{ value: string | null; inputValue: string; open: boolean; disabled: boolean }] >",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet<[{ open: boolean; payload: unknown }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					},
-					{
-						"name": "data-readonly",
-						"description": "Present when the control is read-only."
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			},
 			{
-				"name": "Arrow",
-				"heading": "Autocomplete.Arrow",
-				"description": "Displays an element positioned against the anchor. Renders a `<div>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+				name: 'Backdrop',
+				heading: 'AlertDialog.Backdrop',
+				description: 'An overlay displayed beneath the popup. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
+						name: 'forceRender',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the backdrop is forced to render even when nested.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the dialog is closed.'
+					},
+					{
+						name: 'data-ending-style',
+						description: 'Present when the dialog is animating out.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the dialog is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the dialog begins animating in.'
 					}
 				]
 			},
 			{
-				"name": "Backdrop",
-				"heading": "Autocomplete.Backdrop",
-				"description": "An overlay displayed beneath the popup. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Close',
+				heading: 'AlertDialog.Close',
+				description: 'A button that closes the dialog. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			},
+			{
+				name: 'Description',
+				heading: 'AlertDialog.Description',
+				description:
+					'A paragraph with additional information about the dialog. Renders a `<p>` element.',
+				extendsNote: 'Extends paragraph HTML attributes.',
+				props: [
 					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Popup',
+				heading: 'AlertDialog.Popup',
+				description: 'A container for the dialog contents. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
+						name: 'initialFocus',
+						type: 'FocusTarget',
+						optional: true,
+						description:
+							'Determines the element to focus when the dialog is opened.\nBy default, focus moves to the first tabbable element inside the popup, except when the dialog is opened by touch — then the popup itself is focused to avoid opening the virtual keyboard. `false`: Do not move focus.`true`: Move focus based on the default behavior (first tabbable element or popup).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, `null` to fall back to the default behavior, or `false`/`undefined` to do nothing.',
+						defaultValue: '—'
+					},
+					{
+						name: 'finalFocus',
+						type: 'FocusTarget',
+						optional: true,
+						description:
+							'Determines the element to focus when the dialog is closed. `false`: Do not move focus.`true`: Move focus based on the default behavior (trigger or previously focused element).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, `null` to fall back to the default behavior, or `false`/`undefined` to do nothing.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the dialog is closed.'
+					},
+					{
+						name: 'data-ending-style',
+						description: 'Present when the dialog is animating out.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the dialog is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the dialog begins animating in.'
 					}
 				]
 			},
 			{
-				"name": "Clear",
-				"heading": "Autocomplete.Clear",
-				"description": "Clears the value when clicked. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
+				name: 'Portal',
+				heading: 'AlertDialog.Portal',
+				description:
+					'A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.',
+				extendsNote: '',
+				props: [
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'container',
+						type: 'HTMLElement | string | null',
+						optional: true,
+						description: 'A parent element to render the portal element into.',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether to keep the portal mounted in the DOM while the popup is hidden.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			},
+			{
+				name: 'Title',
+				heading: 'AlertDialog.Title',
+				description: 'A heading that labels the dialog. Renders an `<h2>` element.',
+				extendsNote: 'Extends heading HTML attributes.',
+				props: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the button is disabled."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Trigger',
+				heading: 'AlertDialog.Trigger',
+				description: 'A button that opens the alert dialog. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "data-empty",
-						"description": "Present on the element when applicable."
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "data-hidden",
-						"description": "Present on the element when applicable."
+						name: 'id',
+						type: 'string | undefined',
+						optional: true,
+						description:
+							'ID of the trigger. In addition to being forwarded to the rendered element, it is also used to specify the active trigger for the dialog in controlled mode (with the DialogRoot `triggerId` prop).',
+						defaultValue: '—'
+					},
+					{
+						name: 'handle',
+						type: 'AlertDialogHandle | undefined',
+						optional: true,
+						description: 'Same handle as Root — enables triggers outside the Root tree.',
+						defaultValue: '—'
+					},
+					{
+						name: 'payload',
+						type: 'unknown',
+						optional: true,
+						description: 'Optional payload associated when opening via this trigger.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the trigger is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			},
 			{
-				"name": "Collection",
-				"heading": "Autocomplete.Collection",
-				"description": "Renders filtered list items. Doesn't render its own HTML element. If rendering a flat list, pass a function child to the `List` component instead, which implicitly wraps it.",
-				"extendsNote": "",
-				"props": [
+				name: 'Viewport',
+				heading: 'AlertDialog.Viewport',
+				description:
+					'A positioning container for the dialog popup that can be made scrollable. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet<[AutocompleteCollectionItem]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Empty",
-				"heading": "Autocomplete.Empty",
-				"description": "Renders its children only when the list is empty. Requires the `items` prop on the root component. Announces changes politely to screen readers. This component's root element must remain mounted in the DOM to announce changes consistently across screen readers. Avoid hiding or removing the component itself with `display: none`, `hidden`, `aria-hidden`, or conditional rendering. Prefer updating or conditionally rendering its children instead. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				dataAttributes: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-empty",
-						"description": "Present on the element when applicable."
-					}
-				]
-			},
-			{
-				"name": "Group",
-				"heading": "Autocomplete.Group",
-				"description": "Groups related items with the corresponding label. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "GroupLabel",
-				"heading": "Autocomplete.GroupLabel",
-				"description": "An accessible label that is automatically associated with its parent group. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Icon",
-				"heading": "Autocomplete.Icon",
-				"description": "An icon that indicates that the trigger button opens the popup. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'data-closed',
+						description: 'Present when the dialog is closed.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Input",
-				"heading": "Autocomplete.Input",
-				"description": "A text input to search for items in the list. Renders an `<input>` element.",
-				"extendsNote": "Extends input HTML attributes.",
-				"props": [
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the component is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					},
-					{
-						"name": "data-readonly",
-						"description": "Present when the component is readonly."
-					}
-				]
-			},
-			{
-				"name": "InputGroup",
-				"heading": "Autocomplete.InputGroup",
-				"description": "A wrapper for the input and its associated controls. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the component is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Item",
-				"heading": "Autocomplete.Item",
-				"description": "An individual item in the list. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "value",
-						"type": "string",
-						"optional": false,
-						"description": "Controlled value.",
-						"defaultValue": "null"
-					},
-					{
-						"name": "label",
-						"type": "string",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ selected: boolean; highlighted: boolean; disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the item is disabled."
-					},
-					{
-						"name": "data-highlighted",
-						"description": "Present when the item is highlighted."
-					},
-					{
-						"name": "data-selected",
-						"description": "Present when the item is selected."
-					}
-				]
-			},
-			{
-				"name": "ItemIndicator",
-				"heading": "Autocomplete.ItemIndicator",
-				"description": "",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					},
-					{
-						"name": "data-selected",
-						"description": "Present when the item is selected."
-					}
-				]
-			},
-			{
-				"name": "Label",
-				"heading": "Autocomplete.Label",
-				"description": "",
-				"extendsNote": "Extends label HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					}
-				]
-			},
-			{
-				"name": "List",
-				"heading": "Autocomplete.List",
-				"description": "A list container for the items. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Popup",
-				"heading": "Autocomplete.Popup",
-				"description": "A container for the list. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
-					},
-					{
-						"name": "data-ending-style",
-						"description": "Present when the popup is animating out."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
-					},
-					{
-						"name": "data-starting-style",
-						"description": "Present when the popup begins animating in."
-					}
-				]
-			},
-			{
-				"name": "Portal",
-				"heading": "Autocomplete.Portal",
-				"description": "A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.",
-				"extendsNote": "",
-				"props": [
-					{
-						"name": "container",
-						"type": "HTMLElement | string | null",
-						"optional": true,
-						"description": "A parent element to render the portal element into.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to keep the portal mounted in the DOM while the popup is hidden.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Positioner",
-				"heading": "Autocomplete.Positioner",
-				"description": "Positions the popup against the trigger. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "side",
-						"type": "null",
-						"optional": true,
-						"description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
-						"defaultValue": "'bottom'"
-					},
-					{
-						"name": "align",
-						"type": "HTML",
-						"optional": true,
-						"description": "How to align the popup relative to the specified side.",
-						"defaultValue": "'center'"
-					},
-					{
-						"name": "sideOffset",
-						"type": "popup",
-						"optional": true,
-						"description": "Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "alignOffset",
-						"type": "ull;",
-						"optional": true,
-						"description": "Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "collisionPadding",
-						"type": "t | null; list: HTMLElement | null;",
-						"optional": true,
-						"description": "Additional space to maintain from the edge of the collision boundary.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "collisionBoundary",
-						"type": "ll; }; export",
-						"optional": true,
-						"description": "An element or a rectangle that delimits the area that the popup is confined to.",
-						"defaultValue": "'clipping-ancestors'"
-					},
-					{
-						"name": "collisionAvoidance",
-						"type": "= { readonly val",
-						"optional": true,
-						"description": "Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "arrowPadding",
-						"type": "setV",
-						"optional": true,
-						"description": "Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "sticky",
-						"type": "string",
-						"optional": true,
-						"description": "Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "positionMethod",
-						"type": "string, event?: Ev",
-						"optional": true,
-						"description": "Maps to Floating UI strategy (`absolute` | `fixed`).",
-						"defaultValue": "'absolute'"
-					},
-					{
-						"name": "strategy",
-						"type": "penChangeReason):",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "anchor",
-						"type": "): () => void; readonly highli",
-						"optional": true,
-						"description": "Override the positioning anchor (element or virtual element).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disableAnchorTracking",
-						"type": "Entry[]",
-						"optional": true,
-						"description": "When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
-					}
-				]
-			},
-			{
-				"name": "Row",
-				"heading": "Autocomplete.Row",
-				"description": "Displays a single row of items in a grid list. Enable `grid` on the root component to turn the listbox into a grid. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Separator",
-				"heading": "Autocomplete.Separator",
-				"description": "A visual separator between items or groups. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [],
-				"dataAttributes": []
-			},
-			{
-				"name": "Status",
-				"heading": "Autocomplete.Status",
-				"description": "Displays a status message whose content changes are announced politely to screen readers. Useful for conveying the status of an asynchronously loaded list. This component's root element must remain mounted in the DOM to announce changes consistently across screen readers. Avoid hiding or removing the component itself with `display: none`, `hidden`, `aria-hidden`, or conditional rendering. Prefer updating or conditionally rendering its children instead. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Trigger",
-				"heading": "Autocomplete.Trigger",
-				"description": "A button that opens the popup. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the component is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					},
-					{
-						"name": "data-readonly",
-						"description": "Present when the component is readonly."
-					}
-				]
-			},
-			{
-				"name": "Value",
-				"heading": "Autocomplete.Value",
-				"description": "The current value of the autocomplete. Doesn't render its own HTML element.",
-				"extendsNote": "",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet<[string | null]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			}
-		]
-	},
-	"avatar": {
-		"slug": "avatar",
-		"exportName": "Avatar",
-		"kind": "compound",
-		"parts": [
-			{
-				"name": "Root",
-				"heading": "Avatar.Root",
-				"description": "Displays a user's profile picture, initials, or fallback icon. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Fallback",
-				"heading": "Avatar.Fallback",
-				"description": "Rendered when the image fails to load or when no image is provided. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "delay",
-						"type": "number",
-						"optional": true,
-						"description": "How long to wait before showing the fallback. Specified in milliseconds.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Image",
-				"heading": "Avatar.Image",
-				"description": "The image to be displayed in the avatar. Renders an `<img>` element.",
-				"extendsNote": "Also accepts native HTML attributes for the rendered element.",
-				"props": [
-					{
-						"name": "onLoadingStatusChange",
-						"type": "((status: ImageLoadingStatus) => void) | undefined",
-						"optional": true,
-						"description": "Callback fired when the loading status changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "When `true`, keep the image element mounted even after an error (useful for stacked fallbacks and image optimizers that need the node present).",
-						"defaultValue": "false"
-					}
-				],
-				"dataAttributes": []
-			}
-		]
-	},
-	"button": {
-		"slug": "button",
-		"exportName": "Button",
-		"kind": "single",
-		"parts": [
-			{
-				"name": "Button",
-				"heading": "Button",
-				"description": "A button component that can be used to trigger actions. Renders a `<button>` element.",
-				"extendsNote": "Extends HTML element attributes.",
-				"props": [
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "focusableWhenDisabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control remains focusable when disabled.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render. Defaults to `button`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "type",
-						"type": "'button' | 'submit' | 'reset' | undefined",
-						"optional": true,
-						"description": "Defaults to `button`. Set `submit` explicitly for form submit buttons.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the button is disabled."
+						name: 'data-open',
+						description: 'Present when the dialog is open.'
 					}
 				]
 			}
 		]
 	},
-	"checkbox": {
-		"slug": "checkbox",
-		"exportName": "Checkbox",
-		"kind": "compound",
-		"parts": [
+	autocomplete: {
+		slug: 'autocomplete',
+		exportName: 'Autocomplete',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "Checkbox.Root",
-				"description": "Represents the checkbox itself. Renders a `<span>` element and a hidden `<input>` beside.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'Autocomplete.Root',
+				description: "Groups all parts of the autocomplete. Doesn't render its own HTML element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "checked",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Controlled checked state.",
-						"defaultValue": "undefined"
+						name: 'value',
+						type: 'string | null | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultChecked",
-						"type": "boolean",
-						"optional": true,
-						"description": "Uncontrolled initial checked state.",
-						"defaultValue": "false"
+						name: 'defaultValue',
+						type: 'string | null',
+						optional: true,
+						description: 'Uncontrolled initial value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "onCheckedChange",
-						"type": "((checked: boolean, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the checked state changes.",
-						"defaultValue": "—"
+						name: 'onValueChange',
+						type: '((value: string | null, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'inputValue',
+						type: 'string | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "required",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the user must tick the checkbox before submitting a form.",
-						"defaultValue": "false"
+						name: 'defaultInputValue',
+						type: 'string',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "readOnly",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the user should be unable to tick or untick the checkbox.",
-						"defaultValue": "false"
+						name: 'onInputChange',
+						type: '((value: string, event?: Event) => void) | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "name",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Identifies the field when a form is submitted.",
-						"defaultValue": "undefined"
+						name: 'open',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Whether the component is open (controlled).',
+						defaultValue: '—'
 					},
 					{
-						"name": "value",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'defaultOpen',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the component is initially open (uncontrolled).',
+						defaultValue: 'false'
 					},
 					{
-						"name": "uncheckedValue",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Submitted when the checkbox is unchecked (native form pattern).",
-						"defaultValue": "—"
+						name: 'onOpenChange',
+						type: '((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the open state changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "form",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Form id association for the hidden input.",
-						"defaultValue": "—"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "indeterminate",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the checkbox is in a mixed state: neither ticked, nor unticked.",
-						"defaultValue": "false"
+						name: 'readOnly',
+						type: 'boolean',
+						optional: true,
+						description:
+							'Whether the user should be unable to choose a different option. The popup can still open and be browsed; selection and typing stay blocked.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "parent",
-						"type": "boolean",
-						"optional": true,
-						"description": "When true inside a CheckboxGroup with `allValues`, this checkbox controls selecting / clearing the whole group (parent checkbox).",
-						"defaultValue": "false"
+						name: 'onOpenChangeComplete',
+						type: '((open: boolean) => void) | undefined',
+						optional: true,
+						description:
+							'Event handler called after any animations complete when the popup is opened or closed.',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet<[{ checked: boolean; disabled: boolean; indeterminate: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'loopFocus',
+						type: 'boolean',
+						optional: true,
+						description:
+							'Whether to loop keyboard focus back to the input when the end of the list is reached while using the arrow keys. The first item can then be reached by pressing ArrowDown again from the input, or the last item can be reached by pressing ArrowUp from the input.\nThe input is always included in the focus loop per [ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/patterns/combobox/).\nWhen disabled, focus does not move when on the last element and the user presses ArrowDown, or when on the first element and the user presses ArrowUp.',
+						defaultValue: 'true'
+					},
+					{
+						name: 'filter',
+						type: 'AutocompleteFilter',
+						optional: true,
+						description: 'AutocompleteFilter function used to match items against the input query.',
+						defaultValue: '—'
+					},
+					{
+						name: 'filteredItems',
+						type: 'ReadonlyArray<string> | undefined',
+						optional: true,
+						description: 'Externally filtered item values; when set, skips internal filtering.',
+						defaultValue: '—'
+					},
+					{
+						name: 'limit',
+						type: 'number',
+						optional: true,
+						description: 'Max visible items (-1 = no limit).',
+						defaultValue: '-1'
+					},
+					{
+						name: 'locale',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Locale for default string filtering.',
+						defaultValue: '—'
+					},
+					{
+						name: 'autoHighlight',
+						type: 'boolean',
+						optional: true,
+						description: 'Highlight the first matching item while filtering.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'highlightItemOnHover',
+						type: 'boolean',
+						optional: true,
+						description: 'Highlight items on pointer move.',
+						defaultValue: 'true'
+					},
+					{
+						name: 'onItemHighlighted',
+						type: "| (( value: string | null, eventDetails: { reason: 'none' | 'keyboard' | 'pointer' | 'filter' }, ) => void) | undefined",
+						optional: true,
+						description:
+							"Callback fired when an item is highlighted or unhighlighted.\nReceives the highlighted item value (or `undefined` if no item is highlighted) and event details with a `reason` property describing why the highlight changed.\nThe `reason` can be: `'keyboard'`: the highlight changed due to keyboard navigation.\n- `'pointer'`: the highlight changed due to pointer hovering. The event may be a `MouseEvent`\nrather than a `PointerEvent`.\n- `'none'`: the highlight changed for another reason, such as typing, `autoHighlight`, the item list changing, or the popup opening or closing.",
+						defaultValue: '—'
+					},
+					{
+						name: 'itemToStringLabel',
+						type: '((itemValue: string) => string) | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'itemToStringValue',
+						type: '((itemValue: string) => string) | undefined',
+						optional: true,
+						description:
+							'When the item values are objects (`<Autocomplete.Item value={object}>`), this function converts the object value to a string representation for both display in the input and form submission.\nIf the shape of the object is `{ value, label }`, the label will be used automatically without needing to specify this prop.',
+						defaultValue: '—'
+					},
+					{
+						name: 'isItemEqualToValue',
+						type: '((itemValue: string, value: string) => boolean) | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'items',
+						type: 'AutocompleteItemsProp | undefined',
+						optional: true,
+						description:
+							'The items to be displayed in the list.\nCan be either a flat array of items or an array of groups with items.\nNullish entries are not supported: remove them from the data before passing it.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet< [{ value: string | null; inputValue: string; open: boolean; disabled: boolean }] >',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-checked",
-						"description": "Present when the checkbox is checked."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the checkbox is disabled."
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
 					},
 					{
-						"name": "data-indeterminate",
-						"description": "Present when the checkbox is in an indeterminate state."
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					},
 					{
-						"name": "data-readonly",
-						"description": "Present when the checkbox is readonly."
-					},
-					{
-						"name": "data-unchecked",
-						"description": "Present when the checkbox is not checked."
+						name: 'data-readonly',
+						description: 'Present when the control is read-only.'
 					}
 				]
 			},
 			{
-				"name": "Indicator",
-				"heading": "Checkbox.Indicator",
-				"description": "Indicates whether the checkbox is ticked. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+				name: 'Arrow',
+				heading: 'Autocomplete.Arrow',
+				description:
+					'Displays an element positioned against the anchor. Renders a `<div>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to keep the element in the DOM when the checkbox is not checked.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-checked",
-						"description": "Present when the checkbox is checked."
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the checkbox is disabled."
+						name: 'data-open',
+						description: 'Present when the popup is open.'
+					}
+				]
+			},
+			{
+				name: 'Backdrop',
+				heading: 'Autocomplete.Backdrop',
+				description: 'An overlay displayed beneath the popup. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "data-indeterminate",
-						"description": "Present when the checkbox is in an indeterminate state."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
 					},
 					{
-						"name": "data-unchecked",
-						"description": "Present when the checkbox is not checked."
+						name: 'data-open',
+						description: 'Present when the popup is open.'
+					}
+				]
+			},
+			{
+				name: 'Clear',
+				heading: 'Autocomplete.Clear',
+				description: 'Clears the value when clicked. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the button is disabled.'
+					},
+					{
+						name: 'data-empty',
+						description: 'Present on the element when applicable.'
+					},
+					{
+						name: 'data-hidden',
+						description: 'Present on the element when applicable.'
+					}
+				]
+			},
+			{
+				name: 'Collection',
+				heading: 'Autocomplete.Collection',
+				description:
+					"Renders filtered list items. Doesn't render its own HTML element. If rendering a flat list, pass a function child to the `List` component instead, which implicitly wraps it.",
+				extendsNote: '',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet<[AutocompleteCollectionItem]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Empty',
+				heading: 'Autocomplete.Empty',
+				description:
+					"Renders its children only when the list is empty. Requires the `items` prop on the root component. Announces changes politely to screen readers. This component's root element must remain mounted in the DOM to announce changes consistently across screen readers. Avoid hiding or removing the component itself with `display: none`, `hidden`, `aria-hidden`, or conditional rendering. Prefer updating or conditionally rendering its children instead. Renders a `<div>` element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-empty',
+						description: 'Present on the element when applicable.'
+					}
+				]
+			},
+			{
+				name: 'Group',
+				heading: 'Autocomplete.Group',
+				description:
+					'Groups related items with the corresponding label. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'GroupLabel',
+				heading: 'Autocomplete.GroupLabel',
+				description:
+					'An accessible label that is automatically associated with its parent group. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Icon',
+				heading: 'Autocomplete.Icon',
+				description:
+					'An icon that indicates that the trigger button opens the popup. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Input',
+				heading: 'Autocomplete.Input',
+				description: 'A text input to search for items in the list. Renders an `<input>` element.',
+				extendsNote: 'Extends input HTML attributes.',
+				props: [
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the component is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					},
+					{
+						name: 'data-readonly',
+						description: 'Present when the component is readonly.'
+					}
+				]
+			},
+			{
+				name: 'InputGroup',
+				heading: 'Autocomplete.InputGroup',
+				description:
+					'A wrapper for the input and its associated controls. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the component is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Item',
+				heading: 'Autocomplete.Item',
+				description: 'An individual item in the list. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'value',
+						type: 'string',
+						optional: false,
+						description: 'Controlled value.',
+						defaultValue: 'null'
+					},
+					{
+						name: 'label',
+						type: 'string',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ selected: boolean; highlighted: boolean; disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the item is disabled.'
+					},
+					{
+						name: 'data-highlighted',
+						description: 'Present when the item is highlighted.'
+					},
+					{
+						name: 'data-selected',
+						description: 'Present when the item is selected.'
+					}
+				]
+			},
+			{
+				name: 'ItemIndicator',
+				heading: 'Autocomplete.ItemIndicator',
+				description: '',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					},
+					{
+						name: 'data-selected',
+						description: 'Present when the item is selected.'
+					}
+				]
+			},
+			{
+				name: 'Label',
+				heading: 'Autocomplete.Label',
+				description: '',
+				extendsNote: 'Extends label HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					}
+				]
+			},
+			{
+				name: 'List',
+				heading: 'Autocomplete.List',
+				description: 'A list container for the items. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Popup',
+				heading: 'Autocomplete.Popup',
+				description: 'A container for the list. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
+					},
+					{
+						name: 'data-ending-style',
+						description: 'Present when the popup is animating out.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the popup is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the popup begins animating in.'
+					}
+				]
+			},
+			{
+				name: 'Portal',
+				heading: 'Autocomplete.Portal',
+				description:
+					'A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.',
+				extendsNote: '',
+				props: [
+					{
+						name: 'container',
+						type: 'HTMLElement | string | null',
+						optional: true,
+						description: 'A parent element to render the portal element into.',
+						defaultValue: '—'
+					},
+					{
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether to keep the portal mounted in the DOM while the popup is hidden.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Positioner',
+				heading: 'Autocomplete.Positioner',
+				description: 'Positions the popup against the trigger. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'side',
+						type: 'null',
+						optional: true,
+						description:
+							'Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.',
+						defaultValue: "'bottom'"
+					},
+					{
+						name: 'align',
+						type: 'HTML',
+						optional: true,
+						description: 'How to align the popup relative to the specified side.',
+						defaultValue: "'center'"
+					},
+					{
+						name: 'sideOffset',
+						type: 'popup',
+						optional: true,
+						description:
+							'Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'alignOffset',
+						type: 'ull;',
+						optional: true,
+						description:
+							'Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'collisionPadding',
+						type: 't | null; list: HTMLElement | null;',
+						optional: true,
+						description: 'Additional space to maintain from the edge of the collision boundary.',
+						defaultValue: '5'
+					},
+					{
+						name: 'collisionBoundary',
+						type: 'll; }; export',
+						optional: true,
+						description:
+							'An element or a rectangle that delimits the area that the popup is confined to.',
+						defaultValue: "'clipping-ancestors'"
+					},
+					{
+						name: 'collisionAvoidance',
+						type: '= { readonly val',
+						optional: true,
+						description:
+							"Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
+						defaultValue: '—'
+					},
+					{
+						name: 'arrowPadding',
+						type: 'setV',
+						optional: true,
+						description:
+							'Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.',
+						defaultValue: '5'
+					},
+					{
+						name: 'sticky',
+						type: 'string',
+						optional: true,
+						description:
+							'Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'positionMethod',
+						type: 'string, event?: Ev',
+						optional: true,
+						description: 'Maps to Floating UI strategy (`absolute` | `fixed`).',
+						defaultValue: "'absolute'"
+					},
+					{
+						name: 'strategy',
+						type: 'penChangeReason):',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'anchor',
+						type: '): () => void; readonly highli',
+						optional: true,
+						description: 'Override the positioning anchor (element or virtual element).',
+						defaultValue: '—'
+					},
+					{
+						name: 'disableAnchorTracking',
+						type: 'Entry[]',
+						optional: true,
+						description:
+							'When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the popup is open.'
+					}
+				]
+			},
+			{
+				name: 'Row',
+				heading: 'Autocomplete.Row',
+				description:
+					'Displays a single row of items in a grid list. Enable `grid` on the root component to turn the listbox into a grid. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Separator',
+				heading: 'Autocomplete.Separator',
+				description: 'A visual separator between items or groups. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [],
+				dataAttributes: []
+			},
+			{
+				name: 'Status',
+				heading: 'Autocomplete.Status',
+				description:
+					"Displays a status message whose content changes are announced politely to screen readers. Useful for conveying the status of an asynchronously loaded list. This component's root element must remain mounted in the DOM to announce changes consistently across screen readers. Avoid hiding or removing the component itself with `display: none`, `hidden`, `aria-hidden`, or conditional rendering. Prefer updating or conditionally rendering its children instead. Renders a `<div>` element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Trigger',
+				heading: 'Autocomplete.Trigger',
+				description: 'A button that opens the popup. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the component is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					},
+					{
+						name: 'data-readonly',
+						description: 'Present when the component is readonly.'
+					}
+				]
+			},
+			{
+				name: 'Value',
+				heading: 'Autocomplete.Value',
+				description: "The current value of the autocomplete. Doesn't render its own HTML element.",
+				extendsNote: '',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet<[string | null]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			}
+		]
+	},
+	avatar: {
+		slug: 'avatar',
+		exportName: 'Avatar',
+		kind: 'compound',
+		parts: [
+			{
+				name: 'Root',
+				heading: 'Avatar.Root',
+				description:
+					"Displays a user's profile picture, initials, or fallback icon. Renders a `<span>` element.",
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Fallback',
+				heading: 'Avatar.Fallback',
+				description:
+					'Rendered when the image fails to load or when no image is provided. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'delay',
+						type: 'number',
+						optional: true,
+						description: 'How long to wait before showing the fallback. Specified in milliseconds.',
+						defaultValue: '0'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Image',
+				heading: 'Avatar.Image',
+				description: 'The image to be displayed in the avatar. Renders an `<img>` element.',
+				extendsNote: 'Also accepts native HTML attributes for the rendered element.',
+				props: [
+					{
+						name: 'onLoadingStatusChange',
+						type: '((status: ImageLoadingStatus) => void) | undefined',
+						optional: true,
+						description: 'Callback fired when the loading status changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description:
+							'When `true`, keep the image element mounted even after an error (useful for stacked fallbacks and image optimizers that need the node present).',
+						defaultValue: 'false'
+					}
+				],
+				dataAttributes: []
+			}
+		]
+	},
+	button: {
+		slug: 'button',
+		exportName: 'Button',
+		kind: 'single',
+		parts: [
+			{
+				name: 'Button',
+				heading: 'Button',
+				description:
+					'A button component that can be used to trigger actions. Renders a `<button>` element.',
+				extendsNote: 'Extends HTML element attributes.',
+				props: [
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'focusableWhenDisabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control remains focusable when disabled.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render. Defaults to `button`.',
+						defaultValue: '—'
+					},
+					{
+						name: 'type',
+						type: "'button' | 'submit' | 'reset' | undefined",
+						optional: true,
+						description: 'Defaults to `button`. Set `submit` explicitly for form submit buttons.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the button is disabled.'
 					}
 				]
 			}
 		]
 	},
-	"checkbox-group": {
-		"slug": "checkbox-group",
-		"exportName": "CheckboxGroup",
-		"kind": "single",
-		"parts": [
+	checkbox: {
+		slug: 'checkbox',
+		exportName: 'Checkbox',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "CheckboxGroup",
-				"heading": "CheckboxGroup",
-				"description": "Provides a shared state to a series of checkboxes.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'Checkbox.Root',
+				description:
+					'Represents the checkbox itself. Renders a `<span>` element and a hidden `<input>` beside.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
 					{
-						"name": "value",
-						"type": "string[] | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'checked',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Controlled checked state.',
+						defaultValue: 'undefined'
 					},
 					{
-						"name": "defaultValue",
-						"type": "string[]",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "—"
+						name: 'defaultChecked',
+						type: 'boolean',
+						optional: true,
+						description: 'Uncontrolled initial checked state.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "onValueChange",
-						"type": "((value: string[], event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
+						name: 'onCheckedChange',
+						type: '((checked: boolean, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the checked state changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "allValues",
-						"type": "string[] | undefined",
-						"optional": true,
-						"description": "Values controlled by a parent checkbox (`parent` on Checkbox.Root).",
-						"defaultValue": "—"
+						name: 'required',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the user must tick the checkbox before submitting a form.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "children",
-						"type": "Snippet<[{ value: string[]; disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'readOnly',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the user should be unable to tick or untick the checkbox.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'name',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Identifies the field when a form is submitted.',
+						defaultValue: 'undefined'
+					},
+					{
+						name: 'value',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'uncheckedValue',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Submitted when the checkbox is unchecked (native form pattern).',
+						defaultValue: '—'
+					},
+					{
+						name: 'form',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Form id association for the hidden input.',
+						defaultValue: '—'
+					},
+					{
+						name: 'indeterminate',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the checkbox is in a mixed state: neither ticked, nor unticked.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'parent',
+						type: 'boolean',
+						optional: true,
+						description:
+							'When true inside a CheckboxGroup with `allValues`, this checkbox controls selecting / clearing the whole group (parent checkbox).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ checked: boolean; disabled: boolean; indeterminate: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the checkbox group is disabled."
-					}
-				]
-			}
-		]
-	},
-	"collapsible": {
-		"slug": "collapsible",
-		"exportName": "Collapsible",
-		"kind": "compound",
-		"parts": [
-			{
-				"name": "Root",
-				"heading": "Collapsible.Root",
-				"description": "Groups all parts of the collapsible. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "open",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the component is open (controlled).",
-						"defaultValue": "—"
+						name: 'data-checked',
+						description: 'Present when the checkbox is checked.'
 					},
 					{
-						"name": "defaultOpen",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the component is initially open (uncontrolled).",
-						"defaultValue": "false"
+						name: 'data-disabled',
+						description: 'Present when the checkbox is disabled.'
 					},
 					{
-						"name": "onOpenChange",
-						"type": "((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the open state changes.",
-						"defaultValue": "—"
+						name: 'data-indeterminate',
+						description: 'Present when the checkbox is in an indeterminate state.'
 					},
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'data-readonly',
+						description: 'Present when the checkbox is readonly.'
 					},
 					{
-						"name": "children",
-						"type": "Snippet<[{ open: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the collapsible is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the collapsible is open."
-					}
-				]
-			},
-			{
-				"name": "Panel",
-				"heading": "Collapsible.Panel",
-				"description": "A panel with the collapsible contents. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to keep the element in the DOM while the panel is hidden.\nThis prop is ignored when `hiddenUntilFound` is used.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "role",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the collapsible panel is closed."
-					},
-					{
-						"name": "data-ending-style",
-						"description": "Present when the panel is animating out."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the collapsible panel is open."
-					},
-					{
-						"name": "data-starting-style",
-						"description": "Present when the panel begins animating in."
+						name: 'data-unchecked',
+						description: 'Present when the checkbox is not checked.'
 					}
 				]
 			},
 			{
-				"name": "Trigger",
-				"heading": "Collapsible.Trigger",
-				"description": "A button that opens and closes the collapsible panel. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
+				name: 'Indicator',
+				heading: 'Checkbox.Indicator',
+				description: 'Indicates whether the checkbox is ticked. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether to keep the element in the DOM when the checkbox is not checked.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "data-panel-open",
-						"description": "Present when the collapsible panel is open."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-checked',
+						description: 'Present when the checkbox is checked.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the checkbox is disabled.'
+					},
+					{
+						name: 'data-indeterminate',
+						description: 'Present when the checkbox is in an indeterminate state.'
+					},
+					{
+						name: 'data-unchecked',
+						description: 'Present when the checkbox is not checked.'
 					}
 				]
 			}
 		]
 	},
-	"combobox": {
-		"slug": "combobox",
-		"exportName": "Combobox",
-		"kind": "compound",
-		"parts": [
+	'checkbox-group': {
+		slug: 'checkbox-group',
+		exportName: 'CheckboxGroup',
+		kind: 'single',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "Combobox.Root",
-				"description": "Groups all parts of the combobox. Doesn't render its own HTML element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'CheckboxGroup',
+				heading: 'CheckboxGroup',
+				description: 'Provides a shared state to a series of checkboxes.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "value",
-						"type": "ComboboxValue | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'value',
+						type: 'string[] | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultValue",
-						"type": "ComboboxValue",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "—"
+						name: 'defaultValue',
+						type: 'string[]',
+						optional: true,
+						description: 'Uncontrolled initial value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "onValueChange",
-						"type": "((value: ComboboxValue, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
+						name: 'onValueChange',
+						type: '((value: string[], event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "inputValue",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "The input value of the combobox. Use when controlled.",
-						"defaultValue": "—"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "defaultInputValue",
-						"type": "string",
-						"optional": true,
-						"description": "The uncontrolled input value when initially rendered. To render a controlled input, use the `inputValue` prop instead.",
-						"defaultValue": "—"
+						name: 'allValues',
+						type: 'string[] | undefined',
+						optional: true,
+						description: 'Values controlled by a parent checkbox (`parent` on Checkbox.Root).',
+						defaultValue: '—'
 					},
 					{
-						"name": "onInputChange",
-						"type": "| ((value: string, eventDetails: ComboboxInputChangeEventDetails, event?: Event) => void) | undefined",
-						"optional": true,
-						"description": "Called when the input value changes. Use `eventDetails.cancel()` to keep the previous value (e.g. preserve filter text after a multi-select item press when `eventDetails.isItemPress` is true).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "open",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the component is open (controlled).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "defaultOpen",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the component is initially open (uncontrolled).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "onOpenChange",
-						"type": "((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the open state changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "onOpenChangeComplete",
-						"type": "((open: boolean) => void) | undefined",
-						"optional": true,
-						"description": "Called after open/close animations complete.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "readOnly",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the user should be unable to choose a different option. The popup can still open and be browsed; selection stays blocked.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "required",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the user must choose a value before submitting a form.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "name",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Identifies the field when a form is submitted.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "form",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Identifies the form that owns the internal input.\nUseful when the combobox is rendered outside the form.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "filter",
-						"type": "ComboboxFilter",
-						"optional": true,
-						"description": "ComboboxFilter function used to match items vs input query.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "filteredItems",
-						"type": "ReadonlyArray<string> | undefined",
-						"optional": true,
-						"description": "Externally filtered item values; when set, skips internal filtering.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "limit",
-						"type": "number",
-						"optional": true,
-						"description": "Max visible items (-1 = no limit).",
-						"defaultValue": "-1"
-					},
-					{
-						"name": "locale",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Locale for default string filtering.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "autoHighlight",
-						"type": "boolean",
-						"optional": true,
-						"description": "Highlight the first matching item while filtering.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "highlightItemOnHover",
-						"type": "boolean",
-						"optional": true,
-						"description": "Highlight items on pointer move.",
-						"defaultValue": "true"
-					},
-					{
-						"name": "onItemHighlighted",
-						"type": "| (( value: string | null, eventDetails: { reason: 'none' | 'keyboard' | 'pointer' | 'filter' }, ) => void) | undefined",
-						"optional": true,
-						"description": "Callback fired when an item is highlighted or unhighlighted.\nReceives the highlighted item value (or `undefined` if no item is highlighted) and event details with a `reason` property describing why the highlight changed.\nThe `reason` can be: `'keyboard'`: the highlight changed due to keyboard navigation.\n- `'pointer'`: the highlight changed due to pointer hovering.\n- `'none'`: the highlight changed programmatically.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "itemToStringLabel",
-						"type": "((itemValue: string) => string) | undefined",
-						"optional": true,
-						"description": "When the item values are objects (`<Combobox.Item value={object}>`), this function converts the object value to a string representation for display in the input.\nIf the shape of the object is `{ value, label }`, the label will be used automatically without needing to specify this prop.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "itemToStringValue",
-						"type": "((itemValue: string) => string) | undefined",
-						"optional": true,
-						"description": "When the item values are objects (`<Combobox.Item value={object}>`), this function converts the object value to a string representation for form submission.\nIf the shape of the object is `{ value, label }`, the value will be used automatically without needing to specify this prop.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "isItemEqualToValue",
-						"type": "((itemValue: string, value: string) => boolean) | undefined",
-						"optional": true,
-						"description": "Custom comparison logic used to determine if a combobox item value matches the current selected value. Useful when item values are objects without matching referentially.\nDefaults to `Object.is` comparison.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "multiple",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether multiple items can be selected.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "loopFocus",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether highlight wraps at list ends.",
-						"defaultValue": "true"
-					},
-					{
-						"name": "modal",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the popup behaves as a modal layer.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "openOnInputClick",
-						"type": "boolean",
-						"optional": true,
-						"description": "Open the popup when the input is clicked.",
-						"defaultValue": "true"
-					},
-					{
-						"name": "items",
-						"type": "ComboboxItemsProp | undefined",
-						"optional": true,
-						"description": "The items to be displayed in the list.\nCan be either a flat array of items or an array of groups with items.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet< [{ value: ComboboxValue; inputValue: string; open: boolean; disabled: boolean }] >",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet<[{ value: string[]; disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					},
-					{
-						"name": "data-readonly",
-						"description": "Present when the control is read-only."
-					}
-				]
-			},
-			{
-				"name": "Arrow",
-				"heading": "Combobox.Arrow",
-				"description": "Displays an element positioned against the anchor. Renders a `<div>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
-					}
-				]
-			},
-			{
-				"name": "Backdrop",
-				"heading": "Combobox.Backdrop",
-				"description": "An overlay displayed beneath the popup. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
-					}
-				]
-			},
-			{
-				"name": "Chip",
-				"heading": "Combobox.Chip",
-				"description": "An individual chip that represents a value in a multiselectable input. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "value",
-						"type": "string",
-						"optional": false,
-						"description": "Controlled value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					}
-				]
-			},
-			{
-				"name": "ChipRemove",
-				"heading": "Combobox.ChipRemove",
-				"description": "A button to remove a chip. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					}
-				]
-			},
-			{
-				"name": "Chips",
-				"heading": "Combobox.Chips",
-				"description": "A container for the chips in a multiselectable input. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Clear",
-				"heading": "Combobox.Clear",
-				"description": "Clears the value when clicked. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the button is disabled."
-					},
-					{
-						"name": "data-empty",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-hidden",
-						"description": "Present on the element when applicable."
-					}
-				]
-			},
-			{
-				"name": "Collection",
-				"heading": "Combobox.Collection",
-				"description": "Renders filtered list items. Doesn't render its own HTML element. If rendering a flat list, pass a function child to the `List` component instead, which implicitly wraps it.",
-				"extendsNote": "",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet<[ComboboxCollectionItem]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Empty",
-				"heading": "Combobox.Empty",
-				"description": "Renders its children only when the list is empty. Requires the `items` prop on the root component. Announces changes politely to screen readers. This component's root element must remain mounted in the DOM to announce changes consistently across screen readers. Avoid hiding or removing the component itself with `display: none`, `hidden`, `aria-hidden`, or conditional rendering. Prefer updating or conditionally rendering its children instead. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-empty",
-						"description": "Present on the element when applicable."
-					}
-				]
-			},
-			{
-				"name": "Group",
-				"heading": "Combobox.Group",
-				"description": "Groups related items with the corresponding label. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "GroupLabel",
-				"heading": "Combobox.GroupLabel",
-				"description": "An accessible label that is automatically associated with its parent group. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Icon",
-				"heading": "Combobox.Icon",
-				"description": "An icon that indicates that the trigger button opens the popup. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Input",
-				"heading": "Combobox.Input",
-				"description": "A text input to search for items in the list. Renders an `<input>` element.",
-				"extendsNote": "Extends input HTML attributes.",
-				"props": [
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the component is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					},
-					{
-						"name": "data-readonly",
-						"description": "Present when the component is readonly."
-					}
-				]
-			},
-			{
-				"name": "InputGroup",
-				"heading": "Combobox.InputGroup",
-				"description": "A wrapper for the input and its associated controls. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the component is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Item",
-				"heading": "Combobox.Item",
-				"description": "An individual item in the list. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "value",
-						"type": "string",
-						"optional": false,
-						"description": "Controlled value.",
-						"defaultValue": "null"
-					},
-					{
-						"name": "label",
-						"type": "string",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ selected: boolean; highlighted: boolean; disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the item is disabled."
-					},
-					{
-						"name": "data-highlighted",
-						"description": "Present when the item is highlighted."
-					},
-					{
-						"name": "data-selected",
-						"description": "Present when the item is selected."
-					}
-				]
-			},
-			{
-				"name": "ItemIndicator",
-				"heading": "Combobox.ItemIndicator",
-				"description": "Indicates whether the item is selected. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					},
-					{
-						"name": "data-selected",
-						"description": "Present when the item is selected."
-					}
-				]
-			},
-			{
-				"name": "Label",
-				"heading": "Combobox.Label",
-				"description": "An accessible label that is automatically associated with the combobox trigger. Renders a `<div>` element.",
-				"extendsNote": "Extends label HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					}
-				]
-			},
-			{
-				"name": "List",
-				"heading": "Combobox.List",
-				"description": "A list container for the items. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Popup",
-				"heading": "Combobox.Popup",
-				"description": "A container for the list. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "initialFocus",
-						"type": "FocusTarget",
-						"optional": true,
-						"description": "Determines the element to focus when the popup is opened. `false`: Do not move focus.`true`: Move focus based on the default behavior (first tabbable element or popup).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, or `false`/`undefined` to do nothing.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "finalFocus",
-						"type": "FocusTarget",
-						"optional": true,
-						"description": "Determines the element to focus when the popup is closed. `false`: Do not move focus.`true`: Move focus based on the default behavior (trigger or previously focused element).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, or `false`/`undefined` to do nothing.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
-					},
-					{
-						"name": "data-ending-style",
-						"description": "Present when the popup is animating out."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
-					},
-					{
-						"name": "data-starting-style",
-						"description": "Present when the popup begins animating in."
-					}
-				]
-			},
-			{
-				"name": "Portal",
-				"heading": "Combobox.Portal",
-				"description": "A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.",
-				"extendsNote": "",
-				"props": [
-					{
-						"name": "container",
-						"type": "HTMLElement | string | null",
-						"optional": true,
-						"description": "A parent element to render the portal element into.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to keep the portal mounted in the DOM while the popup is hidden.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Positioner",
-				"heading": "Combobox.Positioner",
-				"description": "Positions the popup against the trigger. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "side",
-						"type": "ort",
-						"optional": true,
-						"description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
-						"defaultValue": "'bottom'"
-					},
-					{
-						"name": "align",
-						"type": "oxFil",
-						"optional": true,
-						"description": "How to align the popup relative to the specified side.",
-						"defaultValue": "'center'"
-					},
-					{
-						"name": "sideOffset",
-						"type": "| ((",
-						"optional": true,
-						"description": "Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "alignOffset",
-						"type": ", quer",
-						"optional": true,
-						"description": "Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "collisionPadding",
-						"type": "string) => boolean); export type Comb",
-						"optional": true,
-						"description": "Additional space to maintain from the edge of the collision boundary.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "collisionBoundary",
-						"type": "onlyArray<{",
-						"optional": true,
-						"description": "An element or a rectangle that delimits the area that the popup is confined to.",
-						"defaultValue": "'clipping-ancestors'"
-					},
-					{
-						"name": "collisionAvoidance",
-						"type": "readonly label?",
-						"optional": true,
-						"description": "Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "arrowPadding",
-						"type": "Combo",
-						"optional": true,
-						"description": "Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "sticky",
-						"type": "ction;",
-						"optional": true,
-						"description": "Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "positionMethod",
-						"type": "label: string;",
-						"optional": true,
-						"description": "Maps to Floating UI strategy (`absolute` | `fixed`).",
-						"defaultValue": "'absolute'"
-					},
-					{
-						"name": "strategy",
-						"type": "er: HTMLElement |",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "anchor",
-						"type": "ent | null; arrow: HTMLElement",
-						"optional": true,
-						"description": "Override the positioning anchor (element or virtual element).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disableAnchorTracking",
-						"type": "nt?: Ev",
-						"optional": true,
-						"description": "When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
-					}
-				]
-			},
-			{
-				"name": "Row",
-				"heading": "Combobox.Row",
-				"description": "Displays a single row of items in a grid list. Enable `grid` on the root component to turn the listbox into a grid. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Separator",
-				"heading": "Combobox.Separator",
-				"description": "A visual separator between items or groups. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [],
-				"dataAttributes": []
-			},
-			{
-				"name": "Status",
-				"heading": "Combobox.Status",
-				"description": "Displays a status message whose content changes are announced politely to screen readers. Useful for conveying the status of an asynchronously loaded list. This component's root element must remain mounted in the DOM to announce changes consistently across screen readers. Avoid hiding or removing the component itself with `display: none`, `hidden`, `aria-hidden`, or conditional rendering. Prefer updating or conditionally rendering its children instead. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Trigger",
-				"heading": "Combobox.Trigger",
-				"description": "A button that opens the popup. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the component is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					},
-					{
-						"name": "data-readonly",
-						"description": "Present when the component is readonly."
-					}
-				]
-			},
-			{
-				"name": "Value",
-				"heading": "Combobox.Value",
-				"description": "The current value of the combobox. Doesn't render its own HTML element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "placeholder",
-						"type": "string",
-						"optional": true,
-						"description": "The placeholder value to display when no value is selected.\nThis is overridden by `children` if specified, or by a null item's label in `items`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[ComboboxValue]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-placeholder",
-						"description": "Present when showing placeholder content."
+						name: 'data-disabled',
+						description: 'Present when the checkbox group is disabled.'
 					}
 				]
 			}
 		]
 	},
-	"context-menu": {
-		"slug": "context-menu",
-		"exportName": "ContextMenu",
-		"kind": "compound",
-		"parts": [
+	collapsible: {
+		slug: 'collapsible',
+		exportName: 'Collapsible',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "ContextMenu.Root",
-				"description": "A component that creates a context menu activated by right clicking or long pressing. Doesn't render its own HTML element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'Collapsible.Root',
+				description: 'Groups all parts of the collapsible. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "open",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the component is open (controlled).",
-						"defaultValue": "—"
+						name: 'open',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Whether the component is open (controlled).',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultOpen",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the component is initially open (uncontrolled).",
-						"defaultValue": "false"
+						name: 'defaultOpen',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the component is initially open (uncontrolled).',
+						defaultValue: 'false'
 					},
 					{
-						"name": "onOpenChange",
-						"type": "((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the open state changes.",
-						"defaultValue": "—"
+						name: 'onOpenChange',
+						type: '((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the open state changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet<[{ open: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ open: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'data-closed',
+						description: 'Present when the collapsible is closed.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the collapsible is open.'
 					}
 				]
 			},
 			{
-				"name": "Arrow",
-				"heading": "ContextMenu.Arrow",
-				"description": "Displays an element positioned against the menu anchor. Renders a `<div>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+				name: 'Panel',
+				heading: 'Collapsible.Panel',
+				description: 'A panel with the collapsible contents. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the menu popup is closed."
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description:
+							'Whether to keep the element in the DOM while the panel is hidden.\nThis prop is ignored when `hiddenUntilFound` is used.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the menu popup is open."
+						name: 'role',
+						type: 'string | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the collapsible panel is closed.'
+					},
+					{
+						name: 'data-ending-style',
+						description: 'Present when the panel is animating out.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the collapsible panel is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the panel begins animating in.'
 					}
 				]
 			},
 			{
-				"name": "Backdrop",
-				"heading": "ContextMenu.Backdrop",
-				"description": "An overlay displayed beneath the menu popup. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Trigger',
+				heading: 'Collapsible.Trigger',
+				description:
+					'A button that opens and closes the collapsible panel. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: "Disables this trigger; combined with the parent's `disabled`.",
+						defaultValue: 'false'
 					},
 					{
-						"name": "dismissible",
-						"type": "boolean",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the menu is closed."
+						name: 'data-disabled',
+						description: 'Present when the trigger or the collapsible is disabled.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the menu is open."
-					}
-				]
-			},
-			{
-				"name": "CheckboxItem",
-				"heading": "ContextMenu.CheckboxItem",
-				"description": "A menu item that toggles a setting on or off. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "checked",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Controlled checked state.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "defaultChecked",
-						"type": "boolean",
-						"optional": true,
-						"description": "Uncontrolled initial checked state.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "onCheckedChange",
-						"type": "((checked: boolean, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the checked state changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ checked: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-checked",
-						"description": "Present when the menu checkbox item is checked."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the menu checkbox item is disabled."
-					},
-					{
-						"name": "data-highlighted",
-						"description": "Present when the menu checkbox item is highlighted."
-					},
-					{
-						"name": "data-unchecked",
-						"description": "Present when the menu checkbox item is not checked."
-					}
-				]
-			},
-			{
-				"name": "CheckboxItemIndicator",
-				"heading": "ContextMenu.CheckboxItemIndicator",
-				"description": "Indicates whether the checkbox item is ticked. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-checked",
-						"description": "Present when the menu checkbox item is checked."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the menu checkbox item is disabled."
-					},
-					{
-						"name": "data-unchecked",
-						"description": "Present when the menu checkbox item is not checked."
-					}
-				]
-			},
-			{
-				"name": "Group",
-				"heading": "ContextMenu.Group",
-				"description": "Groups related menu items with the corresponding label. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "GroupLabel",
-				"heading": "ContextMenu.GroupLabel",
-				"description": "An accessible label that is automatically associated with its parent group. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Item",
-				"heading": "ContextMenu.Item",
-				"description": "An individual interactive item in the menu. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "onClick",
-						"type": "((event: MouseEvent) => void) | undefined",
-						"optional": true,
-						"description": "The click handler for the menu item.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the menu item is disabled."
-					},
-					{
-						"name": "data-highlighted",
-						"description": "Present when the menu item is highlighted."
-					}
-				]
-			},
-			{
-				"name": "LinkItem",
-				"heading": "ContextMenu.LinkItem",
-				"description": "A link in the menu that can be used to navigate to a different page or section. Renders an `<a>` element.",
-				"extendsNote": "Extends anchor HTML attributes.",
-				"props": [
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					},
-					{
-						"name": "data-highlighted",
-						"description": "Present when the link is highlighted."
-					}
-				]
-			},
-			{
-				"name": "Popup",
-				"heading": "ContextMenu.Popup",
-				"description": "A container for the menu items. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the menu is closed."
-					},
-					{
-						"name": "data-ending-style",
-						"description": "Present when the menu is animating out."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the menu is open."
-					},
-					{
-						"name": "data-starting-style",
-						"description": "Present when the menu begins animating in."
-					}
-				]
-			},
-			{
-				"name": "Portal",
-				"heading": "ContextMenu.Portal",
-				"description": "A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.",
-				"extendsNote": "",
-				"props": [
-					{
-						"name": "container",
-						"type": "HTMLElement | string | null",
-						"optional": true,
-						"description": "A parent element to render the portal element into.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to keep the portal mounted in the DOM while the popup is hidden.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Positioner",
-				"heading": "ContextMenu.Positioner",
-				"description": "Positions the menu popup against the trigger. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "side",
-						"type": "=> v",
-						"optional": true,
-						"description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
-						"defaultValue": "'bottom'"
-					},
-					{
-						"name": "align",
-						"type": "en: (",
-						"optional": true,
-						"description": "How to align the popup relative to the specified side.",
-						"defaultValue": "'center'"
-					},
-					{
-						"name": "sideOffset",
-						"type": "expo",
-						"optional": true,
-						"description": "Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "alignOffset",
-						"type": "nuCont",
-						"optional": true,
-						"description": "Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "collisionPadding",
-						"type": ": boolean; setOpen(open: boolean, rea",
-						"optional": true,
-						"description": "Additional space to maintain from the edge of the collision boundary.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "collisionBoundary",
-						"type": "void; readonl",
-						"optional": true,
-						"description": "An element or a rectangle that delimits the area that the popup is confined to.",
-						"defaultValue": "'clipping-ancestors'"
-					},
-					{
-						"name": "collisionAvoidance",
-						"type": "nly triggerId: str",
-						"optional": true,
-						"description": "Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "arrowPadding",
-						"type": "upId:",
-						"optional": true,
-						"description": "Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "sticky",
-						"type": "donly r",
-						"optional": true,
-						"description": "Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "positionMethod",
-						"type": "donly anchorPoint:",
-						"optional": true,
-						"description": "Maps to Floating UI strategy (`absolute` | `fixed`).",
-						"defaultValue": "'absolute'"
-					},
-					{
-						"name": "strategy",
-						"type": "only highlightedId",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "anchor",
-						"type": "g, element: HTMLElement, disabl",
-						"optional": true,
-						"description": "Override the positioning anchor (element or virtual element).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disableAnchorTracking",
-						"type": "donly i",
-						"optional": true,
-						"description": "When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the menu popup is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the menu popup is open."
-					}
-				]
-			},
-			{
-				"name": "RadioGroup",
-				"heading": "ContextMenu.RadioGroup",
-				"description": "Groups related radio items. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "value",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "defaultValue",
-						"type": "string",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "onValueChange",
-						"type": "((value: string, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ value: string }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					}
-				]
-			},
-			{
-				"name": "RadioItem",
-				"heading": "ContextMenu.RadioItem",
-				"description": "A menu item that works like a radio button in a given group. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "value",
-						"type": "string",
-						"optional": false,
-						"description": "Controlled value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ checked: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-checked",
-						"description": "Present when the menu radio item is selected."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the menu radio item is disabled."
-					},
-					{
-						"name": "data-highlighted",
-						"description": "Present when the menu radio item is highlighted."
-					},
-					{
-						"name": "data-unchecked",
-						"description": "Present when the menu radio item is not selected."
-					}
-				]
-			},
-			{
-				"name": "RadioItemIndicator",
-				"heading": "ContextMenu.RadioItemIndicator",
-				"description": "Indicates whether the radio item is selected. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-checked",
-						"description": "Present when the menu radio item is selected."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the menu radio item is disabled."
-					},
-					{
-						"name": "data-unchecked",
-						"description": "Present when the menu radio item is not selected."
-					}
-				]
-			},
-			{
-				"name": "Separator",
-				"heading": "ContextMenu.Separator",
-				"description": "A separator element accessible to screen readers. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [],
-				"dataAttributes": []
-			},
-			{
-				"name": "SubmenuRoot",
-				"heading": "ContextMenu.SubmenuRoot",
-				"description": "Groups all parts of a submenu. Doesn't render its own HTML element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "open",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the component is open (controlled).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "defaultOpen",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the component is initially open (uncontrolled).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "onOpenChange",
-						"type": "((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the open state changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ open: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "SubmenuTrigger",
-				"heading": "ContextMenu.SubmenuTrigger",
-				"description": "A menu item that opens a submenu. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the submenu trigger is disabled."
-					},
-					{
-						"name": "data-highlighted",
-						"description": "Present when the submenu trigger is highlighted."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Trigger",
-				"heading": "ContextMenu.Trigger",
-				"description": "An area that opens the menu on right click or long press. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Viewport",
-				"heading": "ContextMenu.Viewport",
-				"description": "",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			}
-		]
-	},
-	"dialog": {
-		"slug": "dialog",
-		"exportName": "Dialog",
-		"kind": "compound",
-		"parts": [
-			{
-				"name": "Root",
-				"heading": "Dialog.Root",
-				"description": "Groups all parts of the dialog. Doesn't render its own HTML element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "open",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the component is open (controlled).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "defaultOpen",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the component is initially open (uncontrolled).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "onOpenChange",
-						"type": "((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the open state changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "modal",
-						"type": "DialogModal",
-						"optional": true,
-						"description": "Whether the dialog enters a modal state when open. - `true`: focus trap, `aria-modal`, document scroll locked, page interaction limited - `false`: no focus trap / aria-modal / scroll lock - `'trap-focus'`: focus trap without `aria-modal` or scroll lock",
-						"defaultValue": "true"
-					},
-					{
-						"name": "disablePointerDismissal",
-						"type": "boolean",
-						"optional": true,
-						"description": "Prevents closing on outside presses (and backdrop click).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "onOpenChangeComplete",
-						"type": "((open: boolean) => void) | undefined",
-						"optional": true,
-						"description": "Called after open/close animations complete.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "handle",
-						"type": "DialogHandle | undefined",
-						"optional": true,
-						"description": "Imperative handle from .",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ open: boolean; payload: unknown }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Backdrop",
-				"heading": "Dialog.Backdrop",
-				"description": "An overlay displayed beneath the popup. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "forceRender",
-						"type": "boolean",
-						"optional": true,
-						"description": "Keep the backdrop mounted while closed (for exit animations).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the dialog is closed."
-					},
-					{
-						"name": "data-ending-style",
-						"description": "Present when the dialog is animating out."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the dialog is open."
-					},
-					{
-						"name": "data-starting-style",
-						"description": "Present when the dialog begins animating in."
-					}
-				]
-			},
-			{
-				"name": "Close",
-				"heading": "Dialog.Close",
-				"description": "A button that closes the dialog. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Description",
-				"heading": "Dialog.Description",
-				"description": "A paragraph with additional information about the dialog. Renders a `<p>` element.",
-				"extendsNote": "Extends paragraph HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Popup",
-				"heading": "Dialog.Popup",
-				"description": "A container for the dialog contents. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "initialFocus",
-						"type": "FocusTarget",
-						"optional": true,
-						"description": "Determines the element to focus when the dialog is opened.\nBy default, focus moves to the first tabbable element inside the popup, except when the dialog is opened by touch — then the popup itself is focused to avoid opening the virtual keyboard. `false`: Do not move focus.`true`: Move focus based on the default behavior (first tabbable element or popup).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, `null` to fall back to the default behavior, or `false`/`undefined` to do nothing.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "finalFocus",
-						"type": "FocusTarget",
-						"optional": true,
-						"description": "Determines the element to focus when the dialog is closed. `false`: Do not move focus.`true`: Move focus based on the default behavior (trigger or previously focused element).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, `null` to fall back to the default behavior, or `false`/`undefined` to do nothing.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the dialog is closed."
-					},
-					{
-						"name": "data-ending-style",
-						"description": "Present when the dialog is animating out."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the dialog is open."
-					},
-					{
-						"name": "data-starting-style",
-						"description": "Present when the dialog begins animating in."
-					}
-				]
-			},
-			{
-				"name": "Portal",
-				"heading": "Dialog.Portal",
-				"description": "A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.",
-				"extendsNote": "",
-				"props": [
-					{
-						"name": "container",
-						"type": "HTMLElement | string | null",
-						"optional": true,
-						"description": "A parent element to render the portal element into.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to keep the portal mounted in the DOM while the popup is hidden.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Title",
-				"heading": "Dialog.Title",
-				"description": "A heading that labels the dialog. Renders an `<h2>` element.",
-				"extendsNote": "Extends heading HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Trigger",
-				"heading": "Dialog.Trigger",
-				"description": "A button that opens the dialog. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "id",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "ID of the trigger. In addition to being forwarded to the rendered element, it is also used to specify the active trigger for the dialog in controlled mode (with the Dialog.Root `triggerId` prop).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "handle",
-						"type": "DialogHandle | undefined",
-						"optional": true,
-						"description": "Same handle as Root — enables triggers outside the Root tree.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "payload",
-						"type": "unknown",
-						"optional": true,
-						"description": "Optional payload associated when opening via this trigger.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the trigger is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Viewport",
-				"heading": "Dialog.Viewport",
-				"description": "A positioning container for the dialog popup that can be made scrollable. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the dialog is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the dialog is open."
+						name: 'data-panel-open',
+						description: 'Present when the collapsible panel is open.'
 					}
 				]
 			}
 		]
 	},
-	"drawer": {
-		"slug": "drawer",
-		"exportName": "Drawer",
-		"kind": "compound",
-		"parts": [
+	combobox: {
+		slug: 'combobox',
+		exportName: 'Combobox',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "Drawer.Root",
-				"description": "Groups all parts of the drawer. Doesn't render its own HTML element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'Combobox.Root',
+				description: "Groups all parts of the combobox. Doesn't render its own HTML element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "open",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the component is open (controlled).",
-						"defaultValue": "—"
+						name: 'value',
+						type: 'ComboboxValue | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultOpen",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the component is initially open (uncontrolled).",
-						"defaultValue": "false"
+						name: 'defaultValue',
+						type: 'ComboboxValue',
+						optional: true,
+						description: 'Uncontrolled initial value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "onOpenChange",
-						"type": "((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the open state changes.",
-						"defaultValue": "—"
+						name: 'onValueChange',
+						type: '((value: ComboboxValue, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "onOpenChangeComplete",
-						"type": "((open: boolean) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called after any animations complete when the drawer is opened or closed.",
-						"defaultValue": "—"
+						name: 'inputValue',
+						type: 'string | undefined',
+						optional: true,
+						description: 'The input value of the combobox. Use when controlled.',
+						defaultValue: '—'
 					},
 					{
-						"name": "swipeDirection",
-						"type": "DrawerSwipeDirection",
-						"optional": true,
-						"description": "The swipe direction used to dismiss the drawer.",
-						"defaultValue": "'down'"
+						name: 'defaultInputValue',
+						type: 'string',
+						optional: true,
+						description:
+							'The uncontrolled input value when initially rendered. To render a controlled input, use the `inputValue` prop instead.',
+						defaultValue: '—'
 					},
 					{
-						"name": "modal",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the drawer enters a modal state when open. When `true`, focus is trapped, document scroll is locked, and outside pointer interaction is limited.",
-						"defaultValue": "true"
+						name: 'onInputChange',
+						type: '| ((value: string, eventDetails: ComboboxInputChangeEventDetails, event?: Event) => void) | undefined',
+						optional: true,
+						description:
+							'Called when the input value changes. Use `eventDetails.cancel()` to keep the previous value (e.g. preserve filter text after a multi-select item press when `eventDetails.isItemPress` is true).',
+						defaultValue: '—'
 					},
 					{
-						"name": "disablePointerDismissal",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to prevent the drawer from closing on outside presses.\nFor non-modal drawers, this also prevents the drawer from closing when focus moves outside of it.",
-						"defaultValue": "false"
+						name: 'open',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Whether the component is open (controlled).',
+						defaultValue: '—'
 					},
 					{
-						"name": "snapPoints",
-						"type": "ReadonlyArray<DrawerSnapPoint>",
-						"optional": true,
-						"description": "Snap points used to position the drawer.\nUse numbers between 0 and 1 to represent fractions of the viewport height, numbers greater than 1 as pixel values, or strings in `px`/`rem` units\n(for example, `'148px'` or `'30rem'`).",
-						"defaultValue": "—"
+						name: 'defaultOpen',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the component is initially open (uncontrolled).',
+						defaultValue: 'false'
 					},
 					{
-						"name": "snapPoint",
-						"type": "DrawerSnapPoint | null | undefined",
-						"optional": true,
-						"description": "The currently active snap point. Use with `onSnapPointChange` to control the snap point.",
-						"defaultValue": "—"
+						name: 'onOpenChange',
+						type: '((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the open state changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultSnapPoint",
-						"type": "DrawerSnapPoint | null",
-						"optional": true,
-						"description": "The initial snap point value when uncontrolled.",
-						"defaultValue": "—"
+						name: 'onOpenChangeComplete',
+						type: '((open: boolean) => void) | undefined',
+						optional: true,
+						description: 'Called after open/close animations complete.',
+						defaultValue: '—'
 					},
 					{
-						"name": "onSnapPointChange",
-						"type": "| ((snapPoint: DrawerSnapPoint | null, eventDetails: DrawerSnapPointChangeEventDetails) => void) | undefined",
-						"optional": true,
-						"description": "Callback fired when the active snap point changes. Call `eventDetails.cancel()` to reject a snap (including swipe-to-dismiss).",
-						"defaultValue": "—"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "snapToSequentialPoints",
-						"type": "boolean",
-						"optional": true,
-						"description": "Disables velocity-based snap skipping so drag distance determines the next snap point.",
-						"defaultValue": "false"
+						name: 'readOnly',
+						type: 'boolean',
+						optional: true,
+						description:
+							'Whether the user should be unable to choose a different option. The popup can still open and be browsed; selection stays blocked.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "handle",
-						"type": "DrawerHandle | undefined",
-						"optional": true,
-						"description": "Imperative handle from .",
-						"defaultValue": "—"
+						name: 'required',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the user must choose a value before submitting a form.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "children",
-						"type": "Snippet<[{ open: boolean; payload: unknown }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'name',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Identifies the field when a form is submitted.',
+						defaultValue: '—'
+					},
+					{
+						name: 'form',
+						type: 'string | undefined',
+						optional: true,
+						description:
+							'Identifies the form that owns the internal input.\nUseful when the combobox is rendered outside the form.',
+						defaultValue: '—'
+					},
+					{
+						name: 'filter',
+						type: 'ComboboxFilter',
+						optional: true,
+						description:
+							"ComboboxFilter function used to match items vs input query.\nReceives the source item, which is the derived value's item when `items` is a `createItems()`\ncollection, and the item itself otherwise.",
+						defaultValue: '—'
+					},
+					{
+						name: 'filteredItems',
+						type: 'ReadonlyArray<string> | undefined',
+						optional: true,
+						description: 'Externally filtered item values; when set, skips internal filtering.',
+						defaultValue: '—'
+					},
+					{
+						name: 'limit',
+						type: 'number',
+						optional: true,
+						description: 'Max visible items (-1 = no limit).',
+						defaultValue: '-1'
+					},
+					{
+						name: 'locale',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Locale for default string filtering.',
+						defaultValue: '—'
+					},
+					{
+						name: 'autoHighlight',
+						type: 'boolean',
+						optional: true,
+						description: 'Highlight the first matching item while filtering.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'highlightItemOnHover',
+						type: 'boolean',
+						optional: true,
+						description: 'Highlight items on pointer move.',
+						defaultValue: 'true'
+					},
+					{
+						name: 'onItemHighlighted',
+						type: "| (( value: string | null, eventDetails: { reason: 'none' | 'keyboard' | 'pointer' | 'filter' }, ) => void) | undefined",
+						optional: true,
+						description:
+							"Callback fired when an item is highlighted or unhighlighted.\nReceives the highlighted item value (or `undefined` if no item is highlighted) and event details with a `reason` property describing why the highlight changed.\nThe `reason` can be: `'keyboard'`: the highlight changed due to keyboard navigation.\n- `'pointer'`: the highlight changed due to pointer hovering. The event may be a `MouseEvent`\nrather than a `PointerEvent`.\n- `'none'`: the highlight changed for another reason, such as typing, `autoHighlight`, the item list changing, or the popup opening or closing.",
+						defaultValue: '—'
+					},
+					{
+						name: 'itemToStringLabel',
+						type: '((itemValue: string) => string) | undefined',
+						optional: true,
+						description:
+							"When the item values are objects (`<Combobox.Item value={object}>`), this function converts the object value to a string representation for display in the input.\nIf the shape of the object is `{ value, label }`, the label will be used automatically without needing to specify this prop.\nWith a `createItems()` collection, this receives the derived value, and the collection's\n`getLabel` takes precedence for values it can resolve.",
+						defaultValue: '—'
+					},
+					{
+						name: 'itemToStringValue',
+						type: '((itemValue: string) => string) | undefined',
+						optional: true,
+						description:
+							'When the item values are objects (`<Combobox.Item value={object}>`), this function converts the object value to a string representation for form submission.\nIf the shape of the object is `{ value, label }`, the value will be used automatically without needing to specify this prop.\nWith a `createItems()` collection, this receives the derived value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'isItemEqualToValue',
+						type: '((itemValue: string, value: string) => boolean) | undefined',
+						optional: true,
+						description:
+							'Custom comparison logic used to determine if a combobox item value matches the current selected value. Useful when item values are objects without matching referentially.\nWith a `createItems()` collection, both arguments are derived values.\nDefaults to `Object.is` comparison.',
+						defaultValue: '—'
+					},
+					{
+						name: 'multiple',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether multiple items can be selected.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'loopFocus',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether highlight wraps at list ends.',
+						defaultValue: 'true'
+					},
+					{
+						name: 'modal',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the popup behaves as a modal layer.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'openOnInputClick',
+						type: 'boolean',
+						optional: true,
+						description: 'Open the popup when the input is clicked.',
+						defaultValue: 'true'
+					},
+					{
+						name: 'items',
+						type: 'ComboboxItemsProp | undefined',
+						optional: true,
+						description:
+							"The items to be displayed in the list.\nCan be a flat array of items, an array of groups with items, or a collection created by the `createItems()` function, which derives each item's selection value and label.\nNullish entries are not supported: remove them from the data before passing it.",
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet< [{ value: ComboboxValue; inputValue: string; open: boolean; disabled: boolean }] >',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
 					},
 					{
-						"name": "data-swipe-direction",
-						"description": "Direction of an active toast swipe."
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					},
 					{
-						"name": "data-swiping",
-						"description": "Present on the element when applicable."
+						name: 'data-readonly',
+						description: 'Present when the control is read-only.'
 					}
 				]
 			},
 			{
-				"name": "Provider",
-				"heading": "Drawer.Provider",
-				"description": "Provides a shared context for coordinating global Drawer UI, such as indent/background effects based on whether any Drawer is open. Doesn't render its own HTML element.",
-				"extendsNote": "",
-				"props": [
+				name: 'Arrow',
+				heading: 'Combobox.Arrow',
+				description:
+					'Displays an element positioned against the anchor. Renders a `<div>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "swipeDirection",
-						"type": "DrawerSwipeDirection",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Backdrop",
-				"heading": "Drawer.Backdrop",
-				"description": "An overlay displayed beneath the popup. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				dataAttributes: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
 					},
 					{
-						"name": "forceRender",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the backdrop is forced to render even when nested.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the drawer is closed."
-					},
-					{
-						"name": "data-ending-style",
-						"description": "Present when the drawer is animating out."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the drawer is open."
-					},
-					{
-						"name": "data-starting-style",
-						"description": "Present when the drawer begins animating in."
+						name: 'data-open',
+						description: 'Present when the popup is open.'
 					}
 				]
 			},
 			{
-				"name": "Close",
-				"heading": "Drawer.Close",
-				"description": "A button that closes the drawer. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
+				name: 'Backdrop',
+				heading: 'Combobox.Backdrop',
+				description: 'An overlay displayed beneath the popup. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Content",
-				"heading": "Drawer.Content",
-				"description": "A container for the drawer contents. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				dataAttributes: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-base-ui-drawer-content",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'data-open',
+						description: 'Present when the popup is open.'
 					}
 				]
 			},
 			{
-				"name": "Description",
-				"heading": "Drawer.Description",
-				"description": "A paragraph with additional information about the drawer. Renders a `<p>` element.",
-				"extendsNote": "Extends paragraph HTML attributes.",
-				"props": [
+				name: 'Chip',
+				heading: 'Combobox.Chip',
+				description:
+					'An individual chip that represents a value in a multiselectable input. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'value',
+						type: 'string',
+						optional: false,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Indent",
-				"heading": "Drawer.Indent",
-				"description": "A wrapper element intended to contain your app's main UI. Applies `data-active` when any drawer within the nearest `<Drawer.Provider>` is open. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				dataAttributes: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-active",
-						"description": "Present when the item is active."
-					},
-					{
-						"name": "data-inactive",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-swipe-direction",
-						"description": "Direction of an active toast swipe."
+						name: 'data-disabled',
+						description: 'Present when the chip is disabled.'
 					}
 				]
 			},
 			{
-				"name": "IndentBackground",
-				"heading": "Drawer.IndentBackground",
-				"description": "An element placed before `<Drawer.Indent>` to render a background layer that can be styled based on whether any drawer is open. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'ChipRemove',
+				heading: 'Combobox.ChipRemove',
+				description: 'A button to remove a chip. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-active",
-						"description": "Present when the item is active."
-					},
-					{
-						"name": "data-inactive",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-swipe-direction",
-						"description": "Direction of an active toast swipe."
+						name: 'data-disabled',
+						description: 'Present when the button is disabled.'
 					}
 				]
 			},
 			{
-				"name": "Popup",
-				"heading": "Drawer.Popup",
-				"description": "A container for the drawer contents. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Chips',
+				heading: 'Combobox.Chips',
+				description:
+					'A container for the chips in a multiselectable input. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "initialFocus",
-						"type": "FocusTarget",
-						"optional": true,
-						"description": "Determines the element to focus when the drawer is opened. `false`: Do not move focus.`true`: Move focus based on the default behavior (first tabbable element or popup).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, or `false`/`undefined` to do nothing.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "finalFocus",
-						"type": "FocusTarget",
-						"optional": true,
-						"description": "Determines the element to focus when the drawer is closed. `false`: Do not move focus.`true`: Move focus based on the default behavior (trigger or previously focused element).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, or `false`/`undefined` to do nothing.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			},
+			{
+				name: 'Clear',
+				heading: 'Combobox.Clear',
+				description: 'Clears the value when clicked. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
 					{
-						"name": "data-closed",
-						"description": "Present when the drawer is closed."
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "data-ending-style",
-						"description": "Present when the drawer is animating out."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the button is disabled.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the drawer is open."
+						name: 'data-empty',
+						description: 'Present on the element when applicable.'
 					},
 					{
-						"name": "data-starting-style",
-						"description": "Present when the drawer begins animating in."
-					},
-					{
-						"name": "data-swipe-direction",
-						"description": "Indicates the swipe direction."
-					},
-					{
-						"name": "data-swipe-snap",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-swiping",
-						"description": "Present when the drawer is being swiped."
+						name: 'data-hidden',
+						description: 'Present on the element when applicable.'
 					}
 				]
 			},
 			{
-				"name": "Portal",
-				"heading": "Drawer.Portal",
-				"description": "A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.",
-				"extendsNote": "",
-				"props": [
+				name: 'Collection',
+				heading: 'Combobox.Collection',
+				description:
+					"Renders filtered list items. Doesn't render its own HTML element. If rendering a flat list, pass a function child to the `List` component instead, which implicitly wraps it.",
+				extendsNote: '',
+				props: [
 					{
-						"name": "container",
-						"type": "HTMLElement | string | null",
-						"optional": true,
-						"description": "A parent element to render the portal element into.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to keep the portal mounted in the DOM while the popup is hidden.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet<[ComboboxCollectionItem]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": []
+				dataAttributes: []
 			},
 			{
-				"name": "SwipeArea",
-				"heading": "Drawer.SwipeArea",
-				"description": "An invisible area that listens for swipe gestures to open the drawer. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Empty',
+				heading: 'Combobox.Empty',
+				description:
+					"Renders its children only when the list is empty. Requires the `items` prop on the root component. Announces changes politely to screen readers. This component's root element must remain mounted in the DOM to announce changes consistently across screen readers. Avoid hiding or removing the component itself with `display: none`, `hidden`, `aria-hidden`, or conditional rendering. Prefer updating or conditionally rendering its children instead. Renders a `<div>` element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "swipeDirection",
-						"type": "DrawerSwipeDirection",
-						"optional": true,
-						"description": "The swipe direction that opens the drawer.\nDefaults to the opposite of `Drawer.Root` `swipeDirection`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the drawer is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the swipe area is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the drawer is open."
-					},
-					{
-						"name": "data-swipe-direction",
-						"description": "Indicates the swipe direction."
-					},
-					{
-						"name": "data-swiping",
-						"description": "Present when the drawer is being swiped."
+						name: 'data-empty',
+						description: 'Present on the element when applicable.'
 					}
 				]
 			},
 			{
-				"name": "Title",
-				"heading": "Drawer.Title",
-				"description": "A heading that labels the drawer. Renders an `<h2>` element.",
-				"extendsNote": "Extends heading HTML attributes.",
-				"props": [
+				name: 'Group',
+				heading: 'Combobox.Group',
+				description:
+					'Groups related items with the corresponding label. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": []
+				dataAttributes: []
 			},
 			{
-				"name": "Trigger",
-				"heading": "Drawer.Trigger",
-				"description": "A button that opens the drawer. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
+				name: 'GroupLabel',
+				heading: 'Combobox.GroupLabel',
+				description:
+					'An accessible label that is automatically associated with its parent group. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "id",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "ID of the trigger. In addition to being forwarded to the rendered element, it is also used to specify the active trigger for drawers in controlled mode (with the Drawer.Root `triggerId` prop).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "handle",
-						"type": "DrawerHandle | undefined",
-						"optional": true,
-						"description": "Same handle as Root — enables triggers outside the Root tree.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "payload",
-						"type": "unknown",
-						"optional": true,
-						"description": "Optional payload associated when opening via this trigger.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			},
+			{
+				name: 'Icon',
+				heading: 'Combobox.Icon',
+				description:
+					'An icon that indicates that the trigger button opens the popup. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			},
 			{
-				"name": "Viewport",
-				"heading": "Drawer.Viewport",
-				"description": "A positioning container for the drawer popup that can be made scrollable. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Input',
+				heading: 'Combobox.Input',
+				description: 'A text input to search for items in the list. Renders an `<input>` element.',
+				extendsNote: 'Extends input HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the drawer is closed."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-ending-style",
-						"description": "Present when the drawer is animating out."
+						name: 'data-disabled',
+						description: 'Present when the component is disabled.'
 					},
 					{
-						"name": "data-keyboard-open",
-						"description": "Present on the element when applicable."
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the drawer is open."
-					},
-					{
-						"name": "data-starting-style",
-						"description": "Present when the drawer begins animating in."
-					},
-					{
-						"name": "data-swipe-direction",
-						"description": "Direction of an active toast swipe."
+						name: 'data-readonly',
+						description: 'Present when the component is readonly.'
 					}
 				]
 			},
 			{
-				"name": "VirtualKeyboardProvider",
-				"heading": "Drawer.VirtualKeyboardProvider",
-				"description": "Provides keyboard-aware focus and scroll handling for bottom-sheet drawers with form fields.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'InputGroup',
+				heading: 'Combobox.InputGroup',
+				description:
+					'A wrapper for the input and its associated controls. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-keyboard-open",
-						"description": "Present on the element when applicable."
-					}
-				]
-			}
-		]
-	},
-	"field": {
-		"slug": "field",
-		"exportName": "Field",
-		"kind": "compound",
-		"parts": [
-			{
-				"name": "Root",
-				"heading": "Field.Root",
-				"description": "Groups all parts of the field. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "name",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Identifies the field when a form is submitted.\nTakes precedence over the `name` prop on the `<Field.Control>` component.",
-						"defaultValue": "—"
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'data-disabled',
+						description: 'Present when the component is disabled.'
 					},
 					{
-						"name": "invalid",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the field is invalid.\nUseful when the field state is controlled by an external library.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "validate",
-						"type": "| ((value: string) => string | string[] | null | Promise<string | string[] | null>) | undefined",
-						"optional": true,
-						"description": "A function for custom validation. Return a string or an array of strings with the error message(s) if the value is invalid, or `null` if the value is valid.\nAsynchronous functions are supported, but they do not prevent form submission when using `validationMode=\"onSubmit\"`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "validationMode",
-						"type": "FieldValidationMode",
-						"optional": true,
-						"description": "Determines when the field should be validated.\nThis takes precedence over the `validationMode` prop on `<Form>`. `onSubmit`: triggers validation when the form is submitted, and re-validates on change after submission.`onBlur`: triggers validation when the control loses focus.`onchange`: triggers validation on every change to the control value.",
-						"defaultValue": "'onSubmit'"
-					},
-					{
-						"name": "validationDebounceTime",
-						"type": "number",
-						"optional": true,
-						"description": "Debounce (ms) before running `validate` on change.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "dirty",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the field's value has been changed from its initial value.\nUseful when the field state is controlled by an external library.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "defaultDirty",
-						"type": "boolean",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "onDirtyChange",
-						"type": "((dirty: boolean) => void) | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "touched",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the field has been touched.\nUseful when the field state is controlled by an external library.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "defaultTouched",
-						"type": "boolean",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "onTouchedChange",
-						"type": "((touched: boolean) => void) | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet< [ { disabled: boolean; touched: boolean; dirty: boolean; focused: boolean; filled: boolean; valid: boolean | null; }, ] >",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-dirty",
-						"description": "Present when the field's value has changed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the field is disabled."
-					},
-					{
-						"name": "data-filled",
-						"description": "Present when the field is filled."
-					},
-					{
-						"name": "data-focused",
-						"description": "Present when the field control is focused."
-					},
-					{
-						"name": "data-invalid",
-						"description": "Present when the field is invalid."
-					},
-					{
-						"name": "data-touched",
-						"description": "Present when the field has been touched."
-					},
-					{
-						"name": "data-valid",
-						"description": "Present when the field is valid."
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			},
 			{
-				"name": "Control",
-				"heading": "Field.Control",
-				"description": "The form control to label and validate. Renders an `<input>` element. You can omit this part and use any Base UI input component instead. For example, [Input](https://base-ui.com/react/components/input), [Checkbox](https://base-ui.com/react/components/checkbox), or [Select](https://base-ui.com/react/components/select), among others, will work with Field out of the box.",
-				"extendsNote": "Extends input HTML attributes.",
-				"props": [
+				name: 'Item',
+				heading: 'Combobox.Item',
+				description: 'An individual item in the list. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "disabled",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'value',
+						type: 'string',
+						optional: false,
+						description: 'Controlled value.',
+						defaultValue: 'null'
 					},
 					{
-						"name": "value",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'label',
+						type: 'string',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultValue",
-						"type": "string",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "—"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "onValueChange",
-						"type": "((value: string, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet<[{ selected: boolean; highlighted: boolean; disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-dirty",
-						"description": "Present when the field's value has changed."
+						name: 'data-disabled',
+						description: 'Present when the item is disabled.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the field is disabled."
+						name: 'data-highlighted',
+						description: 'Present when the item is highlighted.'
 					},
 					{
-						"name": "data-filled",
-						"description": "Present when the field is filled."
-					},
-					{
-						"name": "data-focused",
-						"description": "Present when the field control is focused."
-					},
-					{
-						"name": "data-invalid",
-						"description": "Present when the field is in an invalid state."
-					},
-					{
-						"name": "data-touched",
-						"description": "Present when the field has been touched."
-					},
-					{
-						"name": "data-valid",
-						"description": "Present when the field is in a valid state."
+						name: 'data-selected',
+						description: 'Present when the item is selected.'
 					}
 				]
 			},
 			{
-				"name": "Description",
-				"heading": "Field.Description",
-				"description": "A paragraph with additional information about the field. Renders a `<p>` element.",
-				"extendsNote": "Extends paragraph HTML attributes.",
-				"props": [
+				name: 'ItemIndicator',
+				heading: 'Combobox.ItemIndicator',
+				description: 'Indicates whether the item is selected. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-dirty",
-						"description": "Present when the field's value has changed."
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the field is disabled."
-					},
-					{
-						"name": "data-filled",
-						"description": "Present when the field is filled."
-					},
-					{
-						"name": "data-focused",
-						"description": "Present when the field control is focused."
-					},
-					{
-						"name": "data-invalid",
-						"description": "Present when the field is in an invalid state."
-					},
-					{
-						"name": "data-touched",
-						"description": "Present when the field has been touched."
-					},
-					{
-						"name": "data-valid",
-						"description": "Present when the field is in a valid state."
+						name: 'data-selected',
+						description: 'Present when the item is selected.'
 					}
 				]
 			},
 			{
-				"name": "Error",
-				"heading": "Field.Error",
-				"description": "An error message displayed if the field control fails validation. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Label',
+				heading: 'Combobox.Label',
+				description:
+					'An accessible label that is automatically associated with the combobox trigger. Renders a `<div>` element.',
+				extendsNote: 'Extends label HTML attributes.',
+				props: [
 					{
-						"name": "match",
-						"type": "FieldErrorMatch | undefined",
-						"optional": true,
-						"description": "When `true`, always show. When a `ValidityState` key, show when that flag is true. When omitted, show when the field is invalid (or has a form error).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ error: string }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-dirty",
-						"description": "Present when the field's value has changed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the field is disabled."
-					},
-					{
-						"name": "data-filled",
-						"description": "Present when the field is filled."
-					},
-					{
-						"name": "data-focused",
-						"description": "Present when the field control is focused."
-					},
-					{
-						"name": "data-invalid",
-						"description": "Present when the field is in an invalid state."
-					},
-					{
-						"name": "data-touched",
-						"description": "Present when the field has been touched."
-					},
-					{
-						"name": "data-valid",
-						"description": "Present when the field is in a valid state."
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
 					}
 				]
 			},
 			{
-				"name": "Item",
-				"heading": "Field.Item",
-				"description": "Groups individual items in a checkbox group or radio group with a label and description. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'List',
+				heading: 'Combobox.List',
+				description: 'A list container for the items. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-dirty",
-						"description": "Present when the field's value has changed."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the field is disabled."
-					},
-					{
-						"name": "data-filled",
-						"description": "Present when the field is filled."
-					},
-					{
-						"name": "data-focused",
-						"description": "Present when the field control is focused."
-					},
-					{
-						"name": "data-invalid",
-						"description": "Present when the field is in an invalid state."
-					},
-					{
-						"name": "data-touched",
-						"description": "Present when the field has been touched."
-					},
-					{
-						"name": "data-valid",
-						"description": "Present when the field is in a valid state."
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			},
 			{
-				"name": "Label",
-				"heading": "Field.Label",
-				"description": "An accessible label that is automatically associated with the field control. Renders a `<label>` element.",
-				"extendsNote": "Extends label HTML attributes.",
-				"props": [
+				name: 'Popup',
+				heading: 'Combobox.Popup',
+				description: 'A container for the list. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "nativeLabel",
-						"type": "boolean",
-						"optional": true,
-						"description": "When false, render a `span` instead of a native `label`.",
-						"defaultValue": "true"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'initialFocus',
+						type: 'FocusTarget',
+						optional: true,
+						description:
+							'Determines the element to focus when the popup is opened. `false`: Do not move focus.`true`: Move focus based on the default behavior (first tabbable element or popup).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, or `false`/`undefined` to do nothing.',
+						defaultValue: '—'
+					},
+					{
+						name: 'finalFocus',
+						type: 'FocusTarget',
+						optional: true,
+						description:
+							'Determines the element to focus when the popup is closed. `false`: Do not move focus.`true`: Move focus based on the default behavior (trigger or previously focused element).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, or `false`/`undefined` to do nothing.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-dirty",
-						"description": "Present when the field's value has changed."
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the field is disabled."
+						name: 'data-ending-style',
+						description: 'Present when the popup is animating out.'
 					},
 					{
-						"name": "data-filled",
-						"description": "Present when the field is filled."
+						name: 'data-open',
+						description: 'Present when the popup is open.'
 					},
 					{
-						"name": "data-focused",
-						"description": "Present when the field control is focused."
-					},
-					{
-						"name": "data-invalid",
-						"description": "Present when the field is in an invalid state."
-					},
-					{
-						"name": "data-touched",
-						"description": "Present when the field has been touched."
-					},
-					{
-						"name": "data-valid",
-						"description": "Present when the field is in a valid state."
+						name: 'data-starting-style',
+						description: 'Present when the popup begins animating in.'
 					}
 				]
 			},
 			{
-				"name": "Validity",
-				"heading": "Field.Validity",
-				"description": "Used to display a custom message based on the field's validity. Requires `children` to be a function that accepts field validity state as an argument.",
-				"extendsNote": "",
-				"props": [
+				name: 'Portal',
+				heading: 'Combobox.Portal',
+				description:
+					'A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.',
+				extendsNote: '',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet<[FieldValidityState]>",
-						"optional": false,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			}
-		]
-	},
-	"fieldset": {
-		"slug": "fieldset",
-		"exportName": "Fieldset",
-		"kind": "compound",
-		"parts": [
-			{
-				"name": "Root",
-				"heading": "Fieldset.Root",
-				"description": "Groups a shared legend with related controls. Renders a `<fieldset>` element.",
-				"extendsNote": "Extends fieldset HTML attributes.",
-				"props": [
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'container',
+						type: 'HTMLElement | string | null',
+						optional: true,
+						description: 'A parent element to render the portal element into.',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet<[{ disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether to keep the portal mounted in the DOM while the popup is hidden.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			},
+			{
+				name: 'Positioner',
+				heading: 'Combobox.Positioner',
+				description: 'Positions the popup against the trigger. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
+						name: 'side',
+						type: 'ort',
+						optional: true,
+						description:
+							'Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.',
+						defaultValue: "'bottom'"
+					},
+					{
+						name: 'align',
+						type: 'oxFil',
+						optional: true,
+						description: 'How to align the popup relative to the specified side.',
+						defaultValue: "'center'"
+					},
+					{
+						name: 'sideOffset',
+						type: '| ((',
+						optional: true,
+						description:
+							'Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'alignOffset',
+						type: ', quer',
+						optional: true,
+						description:
+							'Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'collisionPadding',
+						type: 'string) => boolean); export type Comb',
+						optional: true,
+						description: 'Additional space to maintain from the edge of the collision boundary.',
+						defaultValue: '5'
+					},
+					{
+						name: 'collisionBoundary',
+						type: 'onlyArray<{',
+						optional: true,
+						description:
+							'An element or a rectangle that delimits the area that the popup is confined to.',
+						defaultValue: "'clipping-ancestors'"
+					},
+					{
+						name: 'collisionAvoidance',
+						type: 'readonly label?',
+						optional: true,
+						description:
+							"Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
+						defaultValue: '—'
+					},
+					{
+						name: 'arrowPadding',
+						type: 'Combo',
+						optional: true,
+						description:
+							'Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.',
+						defaultValue: '5'
+					},
+					{
+						name: 'sticky',
+						type: 'ction;',
+						optional: true,
+						description:
+							'Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'positionMethod',
+						type: 'label: string;',
+						optional: true,
+						description: 'Maps to Floating UI strategy (`absolute` | `fixed`).',
+						defaultValue: "'absolute'"
+					},
+					{
+						name: 'strategy',
+						type: 'er: HTMLElement |',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'anchor',
+						type: 'ent | null; arrow: HTMLElement',
+						optional: true,
+						description: 'Override the positioning anchor (element or virtual element).',
+						defaultValue: '—'
+					},
+					{
+						name: 'disableAnchorTracking',
+						type: 'nt?: Ev',
+						optional: true,
+						description:
+							'When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the popup is open.'
 					}
 				]
 			},
 			{
-				"name": "Legend",
-				"heading": "Fieldset.Legend",
-				"description": "An accessible label that is automatically associated with the fieldset. Renders a `<div>` element.",
-				"extendsNote": "Extends HTML attributes for the rendered element.",
-				"props": [
+				name: 'Row',
+				heading: 'Combobox.Row',
+				description:
+					'Displays a single row of items in a grid list. Enable `grid` on the root component to turn the listbox into a grid. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			},
+			{
+				name: 'Separator',
+				heading: 'Combobox.Separator',
+				description: 'A visual separator between items or groups. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [],
+				dataAttributes: []
+			},
+			{
+				name: 'Status',
+				heading: 'Combobox.Status',
+				description:
+					"Displays a status message whose content changes are announced politely to screen readers. Useful for conveying the status of an asynchronously loaded list. This component's root element must remain mounted in the DOM to announce changes consistently across screen readers. Avoid hiding or removing the component itself with `display: none`, `hidden`, `aria-hidden`, or conditional rendering. Prefer updating or conditionally rendering its children instead. Renders a `<div>` element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Trigger',
+				heading: 'Combobox.Trigger',
+				description: 'A button that opens the popup. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the component is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					},
+					{
+						name: 'data-readonly',
+						description: 'Present when the component is readonly.'
+					}
+				]
+			},
+			{
+				name: 'Value',
+				heading: 'Combobox.Value',
+				description: "The current value of the combobox. Doesn't render its own HTML element.",
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'placeholder',
+						type: 'string',
+						optional: true,
+						description:
+							"The placeholder value to display when no value is selected.\nThis is overridden by `children` if specified, or by a null item's label in `items`.",
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[ComboboxValue]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-placeholder',
+						description: 'Present when showing placeholder content.'
 					}
 				]
 			}
 		]
 	},
-	"form": {
-		"slug": "form",
-		"exportName": "Form",
-		"kind": "single",
-		"parts": [
+	'context-menu': {
+		slug: 'context-menu',
+		exportName: 'ContextMenu',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Form",
-				"heading": "Form",
-				"description": "A native form element with consolidated error handling. Renders a `<form>` element.",
-				"extendsNote": "Extends form HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'ContextMenu.Root',
+				description:
+					"A component that creates a context menu activated by right clicking or long pressing. Doesn't render its own HTML element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "errors",
-						"type": "FormErrors | undefined",
-						"optional": true,
-						"description": "Validation errors returned externally, typically after submission by a server or a form action.\nThis should be an object where keys correspond to the `name` attribute on `<Field.Root>`, and values correspond to error(s) related to that field.",
-						"defaultValue": "—"
+						name: 'open',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Whether the component is open (controlled).',
+						defaultValue: '—'
 					},
 					{
-						"name": "onFormSubmit",
-						"type": "((formData: FormData, event: SubmitEvent) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the form is submitted.\n`preventDefault()` is called on the native submit event when used.",
-						"defaultValue": "—"
+						name: 'defaultOpen',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the component is initially open (uncontrolled).',
+						defaultValue: 'false'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'onOpenChange',
+						type: '((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the open state changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ open: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": []
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Arrow',
+				heading: 'ContextMenu.Arrow',
+				description:
+					'Displays an element positioned against the menu anchor. Renders a `<div>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the menu popup is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the menu popup is open.'
+					}
+				]
+			},
+			{
+				name: 'Backdrop',
+				heading: 'ContextMenu.Backdrop',
+				description: 'An overlay displayed beneath the menu popup. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'dismissible',
+						type: 'boolean',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the menu is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the menu is open.'
+					}
+				]
+			},
+			{
+				name: 'CheckboxItem',
+				heading: 'ContextMenu.CheckboxItem',
+				description: 'A menu item that toggles a setting on or off. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'checked',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Controlled checked state.',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultChecked',
+						type: 'boolean',
+						optional: true,
+						description: 'Uncontrolled initial checked state.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'onCheckedChange',
+						type: '((checked: boolean, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the checked state changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ checked: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-checked',
+						description: 'Present when the menu checkbox item is checked.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the menu checkbox item is disabled.'
+					},
+					{
+						name: 'data-highlighted',
+						description: 'Present when the menu checkbox item is highlighted.'
+					},
+					{
+						name: 'data-unchecked',
+						description: 'Present when the menu checkbox item is not checked.'
+					}
+				]
+			},
+			{
+				name: 'CheckboxItemIndicator',
+				heading: 'ContextMenu.CheckboxItemIndicator',
+				description: 'Indicates whether the checkbox item is ticked. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-checked',
+						description: 'Present when the menu checkbox item is checked.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the menu checkbox item is disabled.'
+					},
+					{
+						name: 'data-unchecked',
+						description: 'Present when the menu checkbox item is not checked.'
+					}
+				]
+			},
+			{
+				name: 'Group',
+				heading: 'ContextMenu.Group',
+				description:
+					'Groups related menu items with the corresponding label. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'GroupLabel',
+				heading: 'ContextMenu.GroupLabel',
+				description:
+					'An accessible label that is automatically associated with its parent group. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Item',
+				heading: 'ContextMenu.Item',
+				description: 'An individual interactive item in the menu. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'onClick',
+						type: '((event: MouseEvent) => void) | undefined',
+						optional: true,
+						description: 'The click handler for the menu item.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the menu item is disabled.'
+					},
+					{
+						name: 'data-highlighted',
+						description: 'Present when the menu item is highlighted.'
+					}
+				]
+			},
+			{
+				name: 'LinkItem',
+				heading: 'ContextMenu.LinkItem',
+				description:
+					'A link in the menu that can be used to navigate to a different page or section. Renders an `<a>` element.',
+				extendsNote: 'Extends anchor HTML attributes.',
+				props: [
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					},
+					{
+						name: 'data-highlighted',
+						description: 'Present when the link is highlighted.'
+					}
+				]
+			},
+			{
+				name: 'Popup',
+				heading: 'ContextMenu.Popup',
+				description: 'A container for the menu items. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the menu is closed.'
+					},
+					{
+						name: 'data-ending-style',
+						description: 'Present when the menu is animating out.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the menu is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the menu begins animating in.'
+					}
+				]
+			},
+			{
+				name: 'Portal',
+				heading: 'ContextMenu.Portal',
+				description:
+					'A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.',
+				extendsNote: '',
+				props: [
+					{
+						name: 'container',
+						type: 'HTMLElement | string | null',
+						optional: true,
+						description: 'A parent element to render the portal element into.',
+						defaultValue: '—'
+					},
+					{
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether to keep the portal mounted in the DOM while the popup is hidden.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Positioner',
+				heading: 'ContextMenu.Positioner',
+				description:
+					'Positions the context menu popup against the pointer or a custom anchor. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'side',
+						type: '=> v',
+						optional: true,
+						description:
+							"Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions. Submenus default to `'inline-end'`.",
+						defaultValue: "'bottom'"
+					},
+					{
+						name: 'align',
+						type: 'en: (',
+						optional: true,
+						description: 'How to align the popup relative to the specified side.',
+						defaultValue: "'start'"
+					},
+					{
+						name: 'sideOffset',
+						type: 'expo',
+						optional: true,
+						description:
+							"Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side. Defaults to `-5` for root context menus when `side` is not specified and `align` is not\n`'center'`. Otherwise, it defaults to `0`.",
+						defaultValue: '—'
+					},
+					{
+						name: 'alignOffset',
+						type: 'nuCont',
+						optional: true,
+						description:
+							"Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side. Defaults to `2` for root context menus when `side` is not specified and `align` is not\n`'center'`. Otherwise, it defaults to `0`.",
+						defaultValue: '—'
+					},
+					{
+						name: 'collisionPadding',
+						type: ': boolean; setOpen(open: boolean, rea',
+						optional: true,
+						description: 'Additional space to maintain from the edge of the collision boundary.',
+						defaultValue: '5'
+					},
+					{
+						name: 'collisionBoundary',
+						type: 'void; readonl',
+						optional: true,
+						description:
+							'An element or a rectangle that delimits the area that the popup is confined to.',
+						defaultValue: "'clipping-ancestors'"
+					},
+					{
+						name: 'collisionAvoidance',
+						type: 'nly triggerId: str',
+						optional: true,
+						description:
+							"Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
+						defaultValue: '—'
+					},
+					{
+						name: 'arrowPadding',
+						type: 'upId:',
+						optional: true,
+						description:
+							'Minimum distance to maintain between the arrow and the edges of the popup. Root context menus always use `0`. Submenus default to `5`.',
+						defaultValue: '—'
+					},
+					{
+						name: 'sticky',
+						type: 'donly r',
+						optional: true,
+						description:
+							'Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'positionMethod',
+						type: 'donly anchorPoint:',
+						optional: true,
+						description: 'Maps to Floating UI strategy (`absolute` | `fixed`).',
+						defaultValue: '—'
+					},
+					{
+						name: 'strategy',
+						type: 'only highlightedId',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'anchor',
+						type: 'g, element: HTMLElement, disabl',
+						optional: true,
+						description: 'Override the positioning anchor (element or virtual element).',
+						defaultValue: '—'
+					},
+					{
+						name: 'disableAnchorTracking',
+						type: 'donly i',
+						optional: true,
+						description:
+							'When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the menu popup is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the menu popup is open.'
+					}
+				]
+			},
+			{
+				name: 'RadioGroup',
+				heading: 'ContextMenu.RadioGroup',
+				description: 'Groups related radio items. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'value',
+						type: 'Value | undefined',
+						optional: true,
+						description: 'The selected radio item value. Use when controlled.',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultValue',
+						type: 'Value | undefined',
+						optional: true,
+						description: 'The initially selected value. Use when uncontrolled.',
+						defaultValue: '—'
+					},
+					{
+						name: 'onValueChange',
+						type: '((value: Value, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ value: Value | undefined }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the menu radio group is disabled.'
+					}
+				]
+			},
+			{
+				name: 'RadioItem',
+				heading: 'ContextMenu.RadioItem',
+				description:
+					'A menu item that works like a radio button in a given group. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'value',
+						type: 'Value',
+						optional: false,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ checked: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-checked',
+						description: 'Present when the menu radio item is selected.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the menu radio item is disabled.'
+					},
+					{
+						name: 'data-highlighted',
+						description: 'Present when the menu radio item is highlighted.'
+					},
+					{
+						name: 'data-unchecked',
+						description: 'Present when the menu radio item is not selected.'
+					}
+				]
+			},
+			{
+				name: 'RadioItemIndicator',
+				heading: 'ContextMenu.RadioItemIndicator',
+				description: 'Indicates whether the radio item is selected. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-checked',
+						description: 'Present when the menu radio item is selected.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the menu radio item is disabled.'
+					},
+					{
+						name: 'data-unchecked',
+						description: 'Present when the menu radio item is not selected.'
+					}
+				]
+			},
+			{
+				name: 'Separator',
+				heading: 'ContextMenu.Separator',
+				description: 'A separator element accessible to screen readers. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [],
+				dataAttributes: []
+			},
+			{
+				name: 'SubmenuRoot',
+				heading: 'ContextMenu.SubmenuRoot',
+				description: "Groups all parts of a submenu. Doesn't render its own HTML element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'open',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Whether the component is open (controlled).',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultOpen',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the component is initially open (uncontrolled).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'onOpenChange',
+						type: '((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the open state changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ open: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'SubmenuTrigger',
+				heading: 'ContextMenu.SubmenuTrigger',
+				description: 'A menu item that opens a submenu. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the submenu trigger is disabled.'
+					},
+					{
+						name: 'data-highlighted',
+						description: 'Present when the submenu trigger is highlighted.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Trigger',
+				heading: 'ContextMenu.Trigger',
+				description:
+					'An area that opens the menu on right click or long press. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Viewport',
+				heading: 'ContextMenu.Viewport',
+				description: '',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
 			}
 		]
 	},
-	"input": {
-		"slug": "input",
-		"exportName": "Input",
-		"kind": "single",
-		"parts": [
+	dialog: {
+		slug: 'dialog',
+		exportName: 'Dialog',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Input",
-				"heading": "Input",
-				"description": "A native input element that automatically works with [Field](https://base-ui.com/react/components/field). Renders an `<input>` element.",
-				"extendsNote": "Extends input HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'Dialog.Root',
+				description: "Groups all parts of the dialog. Doesn't render its own HTML element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'open',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Whether the component is open (controlled).',
+						defaultValue: '—'
 					},
 					{
-						"name": "value",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'defaultOpen',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the component is initially open (uncontrolled).',
+						defaultValue: 'false'
 					},
 					{
-						"name": "defaultValue",
-						"type": "string",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "—"
+						name: 'onOpenChange',
+						type: '((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the open state changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "onValueChange",
-						"type": "((value: string, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
+						name: 'modal',
+						type: 'DialogModal',
+						optional: true,
+						description:
+							"Whether the dialog enters a modal state when open. - `true`: focus trap, `aria-modal`, document scroll locked, page interaction limited - `false`: no focus trap / aria-modal / scroll lock - `'trap-focus'`: focus trap without `aria-modal` or scroll lock",
+						defaultValue: 'true'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'disablePointerDismissal',
+						type: 'boolean',
+						optional: true,
+						description: 'Prevents closing on outside presses (and backdrop click).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'onOpenChangeComplete',
+						type: '((open: boolean) => void) | undefined',
+						optional: true,
+						description: 'Called after open/close animations complete.',
+						defaultValue: '—'
+					},
+					{
+						name: 'handle',
+						type: 'DialogHandle | undefined',
+						optional: true,
+						description: 'Imperative handle from .',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ open: boolean; payload: unknown }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-dirty",
-						"description": "Present when the input's value has changed (when wrapped in Field.Root)."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the input is disabled."
-					},
-					{
-						"name": "data-filled",
-						"description": "Present when the input is filled (when wrapped in Field.Root)."
-					},
-					{
-						"name": "data-focused",
-						"description": "Present when the input is focused (when wrapped in Field.Root)."
-					},
-					{
-						"name": "data-invalid",
-						"description": "Present when the input is in an invalid state (when wrapped in Field.Root)."
-					},
-					{
-						"name": "data-touched",
-						"description": "Present when the input has been touched (when wrapped in Field.Root)."
-					},
-					{
-						"name": "data-valid",
-						"description": "Present when the input is in a valid state (when wrapped in Field.Root)."
-					}
-				]
-			}
-		]
-	},
-	"menu": {
-		"slug": "menu",
-		"exportName": "Menu",
-		"kind": "compound",
-		"parts": [
-			{
-				"name": "Root",
-				"heading": "Menu.Root",
-				"description": "Groups all parts of the menu. Doesn't render its own HTML element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "open",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the component is open (controlled).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "defaultOpen",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the component is initially open (uncontrolled).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "onOpenChange",
-						"type": "((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the open state changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "onOpenChangeComplete",
-						"type": "((open: boolean) => void) | undefined",
-						"optional": true,
-						"description": "Called after open/close animations complete.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "modal",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the menu enters a modal state when open.",
-						"defaultValue": "true"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "orientation",
-						"type": "'horizontal' | 'vertical'",
-						"optional": true,
-						"description": "The visual orientation of the menu.\nControls whether roving focus uses up/down or left/right arrow keys.",
-						"defaultValue": "'horizontal'"
-					},
-					{
-						"name": "loopFocus",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether highlight wraps at list ends.",
-						"defaultValue": "true"
-					},
-					{
-						"name": "openOnHover",
-						"type": "boolean",
-						"optional": true,
-						"description": "Open the menu when the pointer enters the trigger.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "delay",
-						"type": "number",
-						"optional": true,
-						"description": "Open delay when `openOnHover` is set (ms).",
-						"defaultValue": "0"
-					},
-					{
-						"name": "closeDelay",
-						"type": "number",
-						"optional": true,
-						"description": "Close delay when leaving trigger/popup under hover (ms).",
-						"defaultValue": "0"
-					},
-					{
-						"name": "handle",
-						"type": "MenuHandle | undefined",
-						"optional": true,
-						"description": "Imperative handle from .",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ open: boolean; payload: unknown }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					},
-					{
-						"name": "data-orientation",
-						"description": "The orientation of the component."
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			},
 			{
-				"name": "Arrow",
-				"heading": "Menu.Arrow",
-				"description": "Displays an element positioned against the menu anchor. Renders a `<div>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+				name: 'Backdrop',
+				heading: 'Dialog.Backdrop',
+				description: 'An overlay displayed beneath the popup. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the menu popup is closed."
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the menu popup is open."
+						name: 'forceRender',
+						type: 'boolean',
+						optional: true,
+						description: 'Keep the backdrop mounted while closed (for exit animations).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the dialog is closed.'
+					},
+					{
+						name: 'data-ending-style',
+						description: 'Present when the dialog is animating out.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the dialog is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the dialog begins animating in.'
 					}
 				]
 			},
 			{
-				"name": "Backdrop",
-				"heading": "Menu.Backdrop",
-				"description": "An overlay displayed beneath the menu popup. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Close',
+				heading: 'Dialog.Close',
+				description: 'A button that closes the dialog. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "dismissible",
-						"type": "boolean",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			},
+			{
+				name: 'Description',
+				heading: 'Dialog.Description',
+				description:
+					'A paragraph with additional information about the dialog. Renders a `<p>` element.',
+				extendsNote: 'Extends paragraph HTML attributes.',
+				props: [
 					{
-						"name": "data-closed",
-						"description": "Present when the menu is closed."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Popup',
+				heading: 'Dialog.Popup',
+				description: 'A container for the dialog contents. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the menu is open."
+						name: 'initialFocus',
+						type: 'FocusTarget',
+						optional: true,
+						description:
+							'Determines the element to focus when the dialog is opened.\nBy default, focus moves to the first tabbable element inside the popup, except when the dialog is opened by touch — then the popup itself is focused to avoid opening the virtual keyboard. `false`: Do not move focus.`true`: Move focus based on the default behavior (first tabbable element or popup).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, `null` to fall back to the default behavior, or `false`/`undefined` to do nothing.',
+						defaultValue: '—'
+					},
+					{
+						name: 'finalFocus',
+						type: 'FocusTarget',
+						optional: true,
+						description:
+							'Determines the element to focus when the dialog is closed. `false`: Do not move focus.`true`: Move focus based on the default behavior (trigger or previously focused element).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, `null` to fall back to the default behavior, or `false`/`undefined` to do nothing.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the dialog is closed.'
+					},
+					{
+						name: 'data-ending-style',
+						description: 'Present when the dialog is animating out.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the dialog is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the dialog begins animating in.'
 					}
 				]
 			},
 			{
-				"name": "CheckboxItem",
-				"heading": "Menu.CheckboxItem",
-				"description": "A menu item that toggles a setting on or off. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Portal',
+				heading: 'Dialog.Portal',
+				description:
+					'A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.',
+				extendsNote: '',
+				props: [
 					{
-						"name": "checked",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Controlled checked state.",
-						"defaultValue": "—"
+						name: 'container',
+						type: 'HTMLElement | string | null',
+						optional: true,
+						description: 'A parent element to render the portal element into.',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultChecked",
-						"type": "boolean",
-						"optional": true,
-						"description": "Uncontrolled initial checked state.",
-						"defaultValue": "false"
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether to keep the portal mounted in the DOM while the popup is hidden.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "onCheckedChange",
-						"type": "((checked: boolean, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the checked state changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ checked: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			},
+			{
+				name: 'Title',
+				heading: 'Dialog.Title',
+				description: 'A heading that labels the dialog. Renders an `<h2>` element.',
+				extendsNote: 'Extends heading HTML attributes.',
+				props: [
 					{
-						"name": "data-checked",
-						"description": "Present when the menu checkbox item is checked."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Trigger',
+				heading: 'Dialog.Trigger',
+				description: 'A button that opens the dialog. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the menu checkbox item is disabled."
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "data-highlighted",
-						"description": "Present when the menu checkbox item is highlighted."
+						name: 'id',
+						type: 'string | undefined',
+						optional: true,
+						description:
+							'ID of the trigger. In addition to being forwarded to the rendered element, it is also used to specify the active trigger for the dialog in controlled mode (with the Dialog.Root `triggerId` prop).',
+						defaultValue: '—'
 					},
 					{
-						"name": "data-unchecked",
-						"description": "Present when the menu checkbox item is not checked."
+						name: 'handle',
+						type: 'DialogHandle | undefined',
+						optional: true,
+						description: 'Same handle as Root — enables triggers outside the Root tree.',
+						defaultValue: '—'
+					},
+					{
+						name: 'payload',
+						type: 'unknown',
+						optional: true,
+						description: 'Optional payload associated when opening via this trigger.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the trigger is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			},
 			{
-				"name": "CheckboxItemIndicator",
-				"heading": "Menu.CheckboxItemIndicator",
-				"description": "Indicates whether the checkbox item is ticked. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+				name: 'Viewport',
+				heading: 'Dialog.Viewport',
+				description:
+					'A positioning container for the dialog popup that can be made scrollable. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-checked",
-						"description": "Present when the menu checkbox item is checked."
+						name: 'data-closed',
+						description: 'Present when the dialog is closed.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the menu checkbox item is disabled."
-					},
-					{
-						"name": "data-unchecked",
-						"description": "Present when the menu checkbox item is not checked."
-					}
-				]
-			},
-			{
-				"name": "Group",
-				"heading": "Menu.Group",
-				"description": "Groups related menu items with the corresponding label. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "GroupLabel",
-				"heading": "Menu.GroupLabel",
-				"description": "An accessible label that is automatically associated with its parent group. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Item",
-				"heading": "Menu.Item",
-				"description": "An individual interactive item in the menu. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "onClick",
-						"type": "((event: MouseEvent) => void) | undefined",
-						"optional": true,
-						"description": "The click handler for the menu item.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the menu item is disabled."
-					},
-					{
-						"name": "data-highlighted",
-						"description": "Present when the menu item is highlighted."
-					}
-				]
-			},
-			{
-				"name": "LinkItem",
-				"heading": "Menu.LinkItem",
-				"description": "A link in the menu that can be used to navigate to a different page or section. Renders an `<a>` element.",
-				"extendsNote": "Extends anchor HTML attributes.",
-				"props": [
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					},
-					{
-						"name": "data-highlighted",
-						"description": "Present when the link is highlighted."
-					}
-				]
-			},
-			{
-				"name": "Popup",
-				"heading": "Menu.Popup",
-				"description": "A container for the menu items. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the menu is closed."
-					},
-					{
-						"name": "data-ending-style",
-						"description": "Present when the menu is animating out."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the menu is open."
-					},
-					{
-						"name": "data-orientation",
-						"description": "The orientation of the component."
-					},
-					{
-						"name": "data-starting-style",
-						"description": "Present when the menu begins animating in."
-					}
-				]
-			},
-			{
-				"name": "Portal",
-				"heading": "Menu.Portal",
-				"description": "A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.",
-				"extendsNote": "",
-				"props": [
-					{
-						"name": "container",
-						"type": "HTMLElement | string | null",
-						"optional": true,
-						"description": "A parent element to render the portal element into.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to keep the portal mounted in the DOM while the popup is hidden.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Positioner",
-				"heading": "Menu.Positioner",
-				"description": "Positions the menu popup against the trigger. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "side",
-						"type": "rId:",
-						"optional": true,
-						"description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
-						"defaultValue": "'bottom'"
-					},
-					{
-						"name": "align",
-						"type": "etOpe",
-						"optional": true,
-						"description": "How to align the popup relative to the specified side.",
-						"defaultValue": "'center'"
-					},
-					{
-						"name": "sideOffset",
-						"type": "n, rea",
-						"optional": true,
-						"description": "Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "alignOffset",
-						"type": "ason)",
-						"optional": true,
-						"description": "Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "collisionPadding",
-						"type": "=> boolean; }; export type MenuContex",
-						"optional": true,
-						"description": "Additional space to maintain from the edge of the collision boundary.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "collisionBoundary",
-						"type": "oolean; setOpe",
-						"optional": true,
-						"description": "An element or a rectangle that delimits the area that the popup is confined to.",
-						"defaultValue": "'clipping-ancestors'"
-					},
-					{
-						"name": "collisionAvoidance",
-						"type": "OpenChangeReason)",
-						"optional": true,
-						"description": "Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "arrowPadding",
-						"type": "overDe",
-						"optional": true,
-						"description": "Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "sticky",
-						"type": "OpenCha",
-						"optional": true,
-						"description": "Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "positionMethod",
-						"type": "ver(): void; read",
-						"optional": true,
-						"description": "Maps to Floating UI strategy (`absolute` | `fixed`).",
-						"defaultValue": "'absolute'"
-					},
-					{
-						"name": "strategy",
-						"type": "ed: boolean; read",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "anchor",
-						"type": "oopFocus: boolean; readonly me",
-						"optional": true,
-						"description": "Override the positioning anchor (element or virtual element).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disableAnchorTracking",
-						"type": "n | nul",
-						"optional": true,
-						"description": "When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the menu popup is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the menu popup is open."
-					}
-				]
-			},
-			{
-				"name": "RadioGroup",
-				"heading": "Menu.RadioGroup",
-				"description": "Groups related radio items. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "value",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "defaultValue",
-						"type": "string",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "onValueChange",
-						"type": "((value: string, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ value: string }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					}
-				]
-			},
-			{
-				"name": "RadioItem",
-				"heading": "Menu.RadioItem",
-				"description": "A menu item that works like a radio button in a given group. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "value",
-						"type": "string",
-						"optional": false,
-						"description": "Controlled value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ checked: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-checked",
-						"description": "Present when the menu radio item is selected."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the menu radio item is disabled."
-					},
-					{
-						"name": "data-highlighted",
-						"description": "Present when the menu radio item is highlighted."
-					},
-					{
-						"name": "data-unchecked",
-						"description": "Present when the menu radio item is not selected."
-					}
-				]
-			},
-			{
-				"name": "RadioItemIndicator",
-				"heading": "Menu.RadioItemIndicator",
-				"description": "Indicates whether the radio item is selected. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-checked",
-						"description": "Present when the menu radio item is selected."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the menu radio item is disabled."
-					},
-					{
-						"name": "data-unchecked",
-						"description": "Present when the menu radio item is not selected."
-					}
-				]
-			},
-			{
-				"name": "Separator",
-				"heading": "Menu.Separator",
-				"description": "A separator element accessible to screen readers. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [],
-				"dataAttributes": []
-			},
-			{
-				"name": "SubmenuRoot",
-				"heading": "Menu.SubmenuRoot",
-				"description": "Groups all parts of a submenu. Doesn't render its own HTML element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "open",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the component is open (controlled).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "defaultOpen",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the component is initially open (uncontrolled).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "onOpenChange",
-						"type": "((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the open state changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ open: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "SubmenuTrigger",
-				"heading": "Menu.SubmenuTrigger",
-				"description": "A menu item that opens a submenu. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the submenu trigger is disabled."
-					},
-					{
-						"name": "data-highlighted",
-						"description": "Present when the submenu trigger is highlighted."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Trigger",
-				"heading": "Menu.Trigger",
-				"description": "A button that opens the menu. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "id",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "handle",
-						"type": "MenuHandle | undefined",
-						"optional": true,
-						"description": "Same handle as Root — enables triggers outside the Root tree.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "payload",
-						"type": "unknown",
-						"optional": true,
-						"description": "Optional payload associated when opening via this trigger.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "openOnHover",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the menu should also open when the trigger is hovered.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Viewport",
-				"heading": "Menu.Viewport",
-				"description": "A viewport for displaying content transitions. This component is only required if one popup can be opened by multiple triggers, its content changes based on the trigger, and switching between them is animated. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			}
-		]
-	},
-	"menubar": {
-		"slug": "menubar",
-		"exportName": "Menubar",
-		"kind": "single",
-		"parts": [
-			{
-				"name": "Menubar",
-				"heading": "Menubar",
-				"description": "The container for menus.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "orientation",
-						"type": "MenubarOrientation",
-						"optional": true,
-						"description": "The orientation of the menubar.",
-						"defaultValue": "'horizontal'"
-					},
-					{
-						"name": "openOnHover",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Force open-on-hover even when no menu is open. When omitted, follows open menu state.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "closeDelay",
-						"type": "number",
-						"optional": true,
-						"description": "Delay before closing after pointer leaves (ms).",
-						"defaultValue": "150"
-					},
-					{
-						"name": "modal",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether menus in this menubar lock document scroll when open.",
-						"defaultValue": "true"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-orientation",
-						"description": "Determines the orientation of the menubar."
-					}
-				]
-			}
-		]
-	},
-	"meter": {
-		"slug": "meter",
-		"exportName": "Meter",
-		"kind": "compound",
-		"parts": [
-			{
-				"name": "Root",
-				"heading": "Meter.Root",
-				"description": "Groups all parts of the meter and provides the value for screen readers. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "value",
-						"type": "number",
-						"optional": false,
-						"description": "Controlled value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "min",
-						"type": "number",
-						"optional": true,
-						"description": "The minimum value",
-						"defaultValue": "0"
-					},
-					{
-						"name": "max",
-						"type": "number",
-						"optional": true,
-						"description": "The maximum value",
-						"defaultValue": "100"
-					},
-					{
-						"name": "format",
-						"type": "Intl.NumberFormatOptions | undefined",
-						"optional": true,
-						"description": "Options to format the value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "getAriaValueText",
-						"type": "((formattedValue: string, value: number) => string | undefined) | undefined",
-						"optional": true,
-						"description": "A function that returns a string value that provides a human-readable text alternative for `aria-valuenow`, the current value of the meter.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "locale",
-						"type": "Intl.LocalesArgument | undefined",
-						"optional": true,
-						"description": "The locale used by `Intl.NumberFormat` when formatting the value.\nDefaults to the user's runtime locale.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-complete",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-progressing",
-						"description": "Present on the element when applicable."
-					}
-				]
-			},
-			{
-				"name": "Indicator",
-				"heading": "Meter.Indicator",
-				"description": "Visualizes the position of the value along the range. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-complete",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-progressing",
-						"description": "Present on the element when applicable."
-					}
-				]
-			},
-			{
-				"name": "Label",
-				"heading": "Meter.Label",
-				"description": "An accessible label for the meter. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-complete",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-progressing",
-						"description": "Present on the element when applicable."
-					}
-				]
-			},
-			{
-				"name": "Track",
-				"heading": "Meter.Track",
-				"description": "Contains the meter indicator and represents the entire range of the meter. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-complete",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-progressing",
-						"description": "Present on the element when applicable."
-					}
-				]
-			},
-			{
-				"name": "Value",
-				"heading": "Meter.Value",
-				"description": "A text element displaying the current value. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet<[formattedValue: string, value: number]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-complete",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-progressing",
-						"description": "Present on the element when applicable."
+						name: 'data-open',
+						description: 'Present when the dialog is open.'
 					}
 				]
 			}
 		]
 	},
-	"navigation-menu": {
-		"slug": "navigation-menu",
-		"exportName": "NavigationMenu",
-		"kind": "compound",
-		"parts": [
+	drawer: {
+		slug: 'drawer',
+		exportName: 'Drawer',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "NavigationMenu.Root",
-				"description": "Groups all parts of the navigation menu. Renders a `<nav>` element at the root, or `<div>` element when nested.",
-				"extendsNote": "Extends HTML element attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'Drawer.Root',
+				description: "Groups all parts of the drawer. Doesn't render its own HTML element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "value",
-						"type": "string | null | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "null"
+						name: 'open',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Whether the component is open (controlled).',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultValue",
-						"type": "string | null",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "null"
+						name: 'defaultOpen',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the component is initially open (uncontrolled).',
+						defaultValue: 'false'
 					},
 					{
-						"name": "onValueChange",
-						"type": "((value: string | null) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
+						name: 'onOpenChange',
+						type: '((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the open state changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "orientation",
-						"type": "NavigationMenuOrientation",
-						"optional": true,
-						"description": "The orientation of the navigation menu.",
-						"defaultValue": "'horizontal'"
+						name: 'onOpenChangeComplete',
+						type: '((open: boolean) => void) | undefined',
+						optional: true,
+						description:
+							'Event handler called after any animations complete when the drawer is opened or closed.',
+						defaultValue: '—'
 					},
 					{
-						"name": "delay",
-						"type": "number",
-						"optional": true,
-						"description": "How long to wait before opening the navigation popup. Specified in milliseconds.",
-						"defaultValue": "50"
+						name: 'swipeDirection',
+						type: 'DrawerSwipeDirection',
+						optional: true,
+						description: 'The swipe direction used to dismiss the drawer.',
+						defaultValue: "'down'"
 					},
 					{
-						"name": "closeDelay",
-						"type": "number",
-						"optional": true,
-						"description": "How long to wait before closing the navigation popup. Specified in milliseconds.",
-						"defaultValue": "50"
+						name: 'modal',
+						type: 'boolean',
+						optional: true,
+						description:
+							'Whether the drawer enters a modal state when open. When `true`, focus is trapped, document scroll is locked, and outside pointer interaction is limited.',
+						defaultValue: 'true'
 					},
 					{
-						"name": "children",
-						"type": "Snippet<[{ value: string | null; open: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'disablePointerDismissal',
+						type: 'boolean',
+						optional: true,
+						description:
+							'Whether to prevent the drawer from closing on outside presses.\nFor non-modal drawers, this also prevents the drawer from closing when focus moves outside of it.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'snapPoints',
+						type: 'ReadonlyArray<DrawerSnapPoint>',
+						optional: true,
+						description:
+							"Snap points used to position the drawer.\nUse numbers between 0 and 1 to represent fractions of the viewport height, numbers greater than 1 as pixel values, or strings in `px`/`rem` units\n(for example, `'148px'` or `'30rem'`).",
+						defaultValue: '—'
+					},
+					{
+						name: 'snapPoint',
+						type: 'DrawerSnapPoint | null | undefined',
+						optional: true,
+						description:
+							'The currently active snap point. Use with `onSnapPointChange` to control the snap point.',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultSnapPoint',
+						type: 'DrawerSnapPoint | null',
+						optional: true,
+						description: 'The initial snap point value when uncontrolled.',
+						defaultValue: '—'
+					},
+					{
+						name: 'onSnapPointChange',
+						type: '| ((snapPoint: DrawerSnapPoint | null, eventDetails: DrawerSnapPointChangeEventDetails) => void) | undefined',
+						optional: true,
+						description:
+							'Callback fired when the active snap point changes. Call `eventDetails.cancel()` to reject a snap (including swipe-to-dismiss).',
+						defaultValue: '—'
+					},
+					{
+						name: 'snapToSequentialPoints',
+						type: 'boolean',
+						optional: true,
+						description:
+							'Disables velocity-based snap skipping so drag distance determines the next snap point.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'handle',
+						type: 'DrawerHandle | undefined',
+						optional: true,
+						description: 'Imperative handle from .',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ open: boolean; payload: unknown }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					},
 					{
-						"name": "data-orientation",
-						"description": "The orientation of the component."
+						name: 'data-swipe-direction',
+						description: 'Direction of an active toast swipe.'
+					},
+					{
+						name: 'data-swiping',
+						description: 'Present on the element when applicable.'
 					}
 				]
 			},
 			{
-				"name": "Arrow",
-				"heading": "NavigationMenu.Arrow",
-				"description": "Displays an element pointing toward the navigation menu's current anchor. Renders a `<div>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+				name: 'Provider',
+				heading: 'Drawer.Provider',
+				description:
+					"Provides a shared context for coordinating global Drawer UI, such as indent/background effects based on whether any Drawer is open. Doesn't render its own HTML element.",
+				extendsNote: '',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
+						name: 'swipeDirection',
+						type: 'DrawerSwipeDirection',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Backdrop',
+				heading: 'Drawer.Backdrop',
+				description: 'An overlay displayed beneath the popup. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'forceRender',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the backdrop is forced to render even when nested.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the drawer is closed.'
+					},
+					{
+						name: 'data-ending-style',
+						description: 'Present when the drawer is animating out.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the drawer is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the drawer begins animating in.'
 					}
 				]
 			},
 			{
-				"name": "Backdrop",
-				"heading": "NavigationMenu.Backdrop",
-				"description": "A backdrop for the navigation menu popup. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Close',
+				heading: 'Drawer.Close',
+				description: 'A button that closes the drawer. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			},
+			{
+				name: 'Content',
+				heading: 'Drawer.Content',
+				description: 'A container for the drawer contents. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-base-ui-drawer-content',
+						description: 'Present on the element when applicable.'
+					},
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			},
 			{
-				"name": "Content",
-				"heading": "NavigationMenu.Content",
-				"description": "A container for the content of the navigation menu item that is moved into the popup when the item is active. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Description',
+				heading: 'Drawer.Description',
+				description:
+					'A paragraph with additional information about the drawer. Renders a `<p>` element.',
+				extendsNote: 'Extends paragraph HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": []
+				dataAttributes: []
 			},
 			{
-				"name": "Icon",
-				"heading": "NavigationMenu.Icon",
-				"description": "An icon that indicates that the trigger button opens a menu.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+				name: 'Indent',
+				heading: 'Drawer.Indent',
+				description:
+					"A wrapper element intended to contain your app's main UI. Applies `data-active` when any drawer within the nearest `<Drawer.Provider>` is open. Renders a `<div>` element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-active',
+						description: 'Present when the item is active.'
+					},
+					{
+						name: 'data-inactive',
+						description: 'Present on the element when applicable.'
+					},
+					{
+						name: 'data-swipe-direction',
+						description: 'Direction of an active toast swipe.'
 					}
 				]
 			},
 			{
-				"name": "Item",
-				"heading": "NavigationMenu.Item",
-				"description": "An individual navigation menu item. Renders a `<li>` element.",
-				"extendsNote": "Extends HTML attributes for the rendered element.",
-				"props": [
+				name: 'IndentBackground',
+				heading: 'Drawer.IndentBackground',
+				description:
+					'An element placed before `<Drawer.Indent>` to render a background layer that can be styled based on whether any drawer is open. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "value",
-						"type": "string",
-						"optional": false,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet<[{ open: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'data-active',
+						description: 'Present when the item is active.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'data-inactive',
+						description: 'Present on the element when applicable.'
+					},
+					{
+						name: 'data-swipe-direction',
+						description: 'Direction of an active toast swipe.'
 					}
 				]
 			},
 			{
-				"name": "Link",
-				"heading": "NavigationMenu.Link",
-				"description": "A link in the navigation menu that can be used to navigate to a different page or section. Renders an `<a>` element.",
-				"extendsNote": "Extends anchor HTML attributes.",
-				"props": [
+				name: 'Popup',
+				heading: 'Drawer.Popup',
+				description: 'A container for the drawer contents. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'initialFocus',
+						type: 'FocusTarget',
+						optional: true,
+						description:
+							'Determines the element to focus when the drawer is opened. `false`: Do not move focus.`true`: Move focus based on the default behavior (first tabbable element or popup).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, or `false`/`undefined` to do nothing.',
+						defaultValue: '—'
+					},
+					{
+						name: 'finalFocus',
+						type: 'FocusTarget',
+						optional: true,
+						description:
+							'Determines the element to focus when the drawer is closed. `false`: Do not move focus.`true`: Move focus based on the default behavior (trigger or previously focused element).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, or `false`/`undefined` to do nothing.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": []
-			},
-			{
-				"name": "List",
-				"heading": "NavigationMenu.List",
-				"description": "Contains a list of navigation menu items. Renders a `<ul>` element.",
-				"extendsNote": "Extends HTML attributes for the rendered element.",
-				"props": [
+				dataAttributes: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
+						name: 'data-closed',
+						description: 'Present when the drawer is closed.'
+					},
 					{
-						"name": "data-orientation",
-						"description": "The orientation of the component."
+						name: 'data-ending-style',
+						description: 'Present when the drawer is animating out.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the drawer is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the drawer begins animating in.'
+					},
+					{
+						name: 'data-swipe-direction',
+						description: 'Indicates the swipe direction.'
+					},
+					{
+						name: 'data-swipe-snap',
+						description: 'Present on the element when applicable.'
+					},
+					{
+						name: 'data-swiping',
+						description: 'Present when the drawer is being swiped.'
 					}
 				]
 			},
 			{
-				"name": "Popup",
-				"heading": "NavigationMenu.Popup",
-				"description": "A container for the navigation menu contents. Renders a `<nav>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Portal',
+				heading: 'Drawer.Portal',
+				description:
+					'A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.',
+				extendsNote: '',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'container',
+						type: 'HTMLElement | string | null',
+						optional: true,
+						description: 'A parent element to render the portal element into.',
+						defaultValue: '—'
+					},
+					{
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether to keep the portal mounted in the DOM while the popup is hidden.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			},
+			{
+				name: 'SwipeArea',
+				heading: 'Drawer.SwipeArea',
+				description:
+					'An invisible area that listens for swipe gestures to open the drawer. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "data-ending-style",
-						"description": "Present when the popup is animating out."
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
+						name: 'swipeDirection',
+						type: 'DrawerSwipeDirection',
+						optional: true,
+						description:
+							'The swipe direction that opens the drawer.\nDefaults to the opposite of `Drawer.Root` `swipeDirection`.',
+						defaultValue: '—'
 					},
 					{
-						"name": "data-starting-style",
-						"description": "Present when the popup begins animating in."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the drawer is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the swipe area is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the drawer is open.'
+					},
+					{
+						name: 'data-swipe-direction',
+						description: 'Indicates the swipe direction.'
+					},
+					{
+						name: 'data-swiping',
+						description: 'Present when the drawer is being swiped.'
 					}
 				]
 			},
 			{
-				"name": "Portal",
-				"heading": "NavigationMenu.Portal",
-				"description": "A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.",
-				"extendsNote": "",
-				"props": [
+				name: 'Title',
+				heading: 'Drawer.Title',
+				description: 'A heading that labels the drawer. Renders an `<h2>` element.',
+				extendsNote: 'Extends heading HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": []
+				dataAttributes: []
 			},
 			{
-				"name": "Positioner",
-				"heading": "NavigationMenu.Positioner",
-				"description": "Positions the navigation menu against the currently active trigger. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Trigger',
+				heading: 'Drawer.Trigger',
+				description: 'A button that opens the drawer. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
 					{
-						"name": "side",
-						"type": "re",
-						"optional": true,
-						"description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
-						"defaultValue": "'bottom'"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "align",
-						"type": ": Nav",
-						"optional": true,
-						"description": "How to align the popup relative to the specified side.",
-						"defaultValue": "'center'"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "sideOffset",
-						"type": "read",
-						"optional": true,
-						"description": "Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
+						name: 'id',
+						type: 'string | undefined',
+						optional: true,
+						description:
+							'ID of the trigger. In addition to being forwarded to the rendered element, it is also used to specify the active trigger for drawers in controlled mode (with the Drawer.Root `triggerId` prop).',
+						defaultValue: '—'
 					},
 					{
-						"name": "alignOffset",
-						"type": "ng; r",
-						"optional": true,
-						"description": "Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
+						name: 'handle',
+						type: 'DrawerHandle | undefined',
+						optional: true,
+						description: 'Same handle as Root — enables triggers outside the Root tree.',
+						defaultValue: '—'
 					},
 					{
-						"name": "collisionPadding",
-						"type": "g; registerContent(itemValue: string,",
-						"optional": true,
-						"description": "Additional space to maintain from the edge of the collision boundary.",
-						"defaultValue": "5"
+						name: 'payload',
+						type: 'unknown',
+						optional: true,
+						description: 'Optional payload associated when opening via this trigger.',
+						defaultValue: '—'
 					},
 					{
-						"name": "collisionBoundary",
-						"type": "=> void; getCo",
-						"optional": true,
-						"description": "An element or a rectangle that delimits the area that the popup is confined to.",
-						"defaultValue": "'clipping-ancestors'"
-					},
-					{
-						"name": "collisionAvoidance",
-						"type": ": Snippet | undefi",
-						"optional": true,
-						"description": "Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "arrowPadding",
-						"type": "ger(it",
-						"optional": true,
-						"description": "Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "sticky",
-						"type": "ing, el",
-						"optional": true,
-						"description": "Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "positionMethod",
-						"type": "id; readonly open",
-						"optional": true,
-						"description": "Maps to Floating UI strategy (`absolute` | `fixed`).",
-						"defaultValue": "'absolute'"
-					},
-					{
-						"name": "strategy",
-						"type": "lay(): void; canc",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "anchor",
-						"type": "ring; readonly open: boolean;",
-						"optional": true,
-						"description": "Override the positioning anchor (element or virtual element).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disableAnchorTracking",
-						"type": "e?: str",
-						"optional": true,
-						"description": "When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
+						name: 'data-disabled',
+						description: 'Present when the trigger is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			},
 			{
-				"name": "Trigger",
-				"heading": "NavigationMenu.Trigger",
-				"description": "Opens the navigation menu popup when hovered or clicked, revealing the associated content. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
+				name: 'Viewport',
+				heading: 'Drawer.Viewport',
+				description:
+					'A positioning container for the drawer popup that can be made scrollable. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'data-closed',
+						description: 'Present when the drawer is closed.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
+						name: 'data-ending-style',
+						description: 'Present when the drawer is animating out.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'data-keyboard-open',
+						description: 'Present on the element when applicable.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the drawer is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the drawer begins animating in.'
+					},
+					{
+						name: 'data-swipe-direction',
+						description: 'Direction of an active toast swipe.'
 					}
 				]
 			},
 			{
-				"name": "Viewport",
-				"heading": "NavigationMenu.Viewport",
-				"description": "The clipping viewport of the navigation menu's current content. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'VirtualKeyboardProvider',
+				heading: 'Drawer.VirtualKeyboardProvider',
+				description:
+					'Provides keyboard-aware focus and scroll handling for bottom-sheet drawers with form fields.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			}
-		]
-	},
-	"number-field": {
-		"slug": "number-field",
-		"exportName": "NumberField",
-		"kind": "compound",
-		"parts": [
-			{
-				"name": "Root",
-				"heading": "NumberField.Root",
-				"description": "Groups all parts of the number field and manages its state. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "value",
-						"type": "number | null | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "defaultValue",
-						"type": "number | null",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "onValueChange",
-						"type": "((value: number | null, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "onValueCommitted",
-						"type": "((value: number | null, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Called when the value is committed (blur, Enter, scrub end).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "min",
-						"type": "number | undefined",
-						"optional": true,
-						"description": "The minimum value of the input element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "max",
-						"type": "number | undefined",
-						"optional": true,
-						"description": "The maximum value of the input element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "step",
-						"type": "number",
-						"optional": true,
-						"description": "Amount to increment and decrement with the buttons and arrow keys, or to scrub with pointer movement in the scrub area.\nTo always enable step validation on form submission, specify the `min` prop explicitly in conjunction with this prop.\nSpecify `step=\"any\"` to always disable step validation; interactive stepping then uses a base amount of `1`, while the alt and shift keys still step by `smallStep` and `largeStep`.",
-						"defaultValue": "1"
-					},
-					{
-						"name": "smallStep",
-						"type": "number",
-						"optional": true,
-						"description": "Step used with Alt.",
-						"defaultValue": "1"
-					},
-					{
-						"name": "largeStep",
-						"type": "number",
-						"optional": true,
-						"description": "Step used with Shift.",
-						"defaultValue": "10"
-					},
-					{
-						"name": "allowOutOfRange",
-						"type": "boolean",
-						"optional": true,
-						"description": "When true, skip min/max clamping.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "snapOnStep",
-						"type": "boolean",
-						"optional": true,
-						"description": "When true, snap to step from min.",
-						"defaultValue": "true"
-					},
-					{
-						"name": "allowWheelScrub",
-						"type": "boolean",
-						"optional": true,
-						"description": "When true, focused input responds to mouse wheel.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "locale",
-						"type": "Intl.LocalesArgument | undefined",
-						"optional": true,
-						"description": "The locale of the input element.\nDefaults to the user's runtime locale.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "format",
-						"type": "Intl.NumberFormatOptions | undefined",
-						"optional": true,
-						"description": "Options to format the input value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "readOnly",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the user should be unable to change the field value.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "name",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Identifies the field when a form is submitted.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "form",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Identifies the form that owns the hidden input.\nUseful when the number field is rendered outside the form.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "required",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the user must enter a value before submitting a form.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ value: number | null; disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the number field is disabled."
-					},
-					{
-						"name": "data-readonly",
-						"description": "Present when the number field is readonly."
-					},
-					{
-						"name": "data-scrubbing",
-						"description": "Present while scrubbing."
-					}
-				]
-			},
-			{
-				"name": "Decrement",
-				"heading": "NumberField.Decrement",
-				"description": "A stepper button that decreases the field value when clicked. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the number field is disabled."
-					}
-				]
-			},
-			{
-				"name": "Group",
-				"heading": "NumberField.Group",
-				"description": "Groups the input with the increment and decrement buttons. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the number field is disabled."
-					}
-				]
-			},
-			{
-				"name": "Increment",
-				"heading": "NumberField.Increment",
-				"description": "A stepper button that increases the field value when clicked. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the number field is disabled."
-					}
-				]
-			},
-			{
-				"name": "Input",
-				"heading": "NumberField.Input",
-				"description": "The native input control in the number field. Renders an `<input>` element.",
-				"extendsNote": "Extends input HTML attributes.",
-				"props": [
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "readOnly",
-						"type": "boolean",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the number field is disabled."
-					},
-					{
-						"name": "data-readonly",
-						"description": "Present when the number field is readonly."
-					}
-				]
-			},
-			{
-				"name": "ScrubArea",
-				"heading": "NumberField.ScrubArea",
-				"description": "An interactive area where the user can click and drag to change the field value. Renders a `<span>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "pixelSensitivity",
-						"type": "number",
-						"optional": true,
-						"description": "Determines how many pixels the cursor must move before the value changes.\nA higher value will make scrubbing less sensitive.",
-						"defaultValue": "2"
-					},
-					{
-						"name": "direction",
-						"type": "'horizontal' | 'vertical'",
-						"optional": true,
-						"description": "Cursor movement direction.",
-						"defaultValue": "'horizontal'"
-					},
-					{
-						"name": "teleportDistance",
-						"type": "number | undefined",
-						"optional": true,
-						"description": "Reset scrub origin when pointer travels farther than this distance from the start point.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the number field is disabled."
-					},
-					{
-						"name": "data-scrubbing",
-						"description": "Present while scrubbing."
-					}
-				]
-			},
-			{
-				"name": "ScrubAreaCursor",
-				"heading": "NumberField.ScrubAreaCursor",
-				"description": "A custom element to display instead of the native cursor while using the scrub area. Renders a `<span>` element. This component uses the [Pointer Lock API](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_Lock_API), which may prompt the browser to display a related notification. It is disabled in Safari to avoid a layout shift that this notification causes there.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-scrubbing",
-						"description": "Present while scrubbing."
+						name: 'data-keyboard-open',
+						description: 'Present on the element when applicable.'
 					}
 				]
 			}
 		]
 	},
-	"otp-field": {
-		"slug": "otp-field",
-		"exportName": "OTPField",
-		"kind": "compound",
-		"parts": [
+	field: {
+		slug: 'field',
+		exportName: 'Field',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "OTPField.Root",
-				"description": "Groups all OTP field parts and manages their state. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'Field.Root',
+				description: 'Groups all parts of the field. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "length",
-						"type": "number",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
+						name: 'name',
+						type: 'string | undefined',
+						optional: true,
+						description:
+							'Identifies the field when a form is submitted.\nTakes precedence over the `name` prop on the `<Field.Control>` component.',
+						defaultValue: '—'
 					},
 					{
-						"name": "value",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "defaultValue",
-						"type": "string",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "—"
+						name: 'invalid',
+						type: 'boolean | undefined',
+						optional: true,
+						description:
+							'Whether the field is invalid.\nUseful when the field state is controlled by an external library.',
+						defaultValue: '—'
 					},
 					{
-						"name": "onValueChange",
-						"type": "((value: string, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
+						name: 'validate',
+						type: '| ((value: string) => string | string[] | null | Promise<string | string[] | null>) | undefined',
+						optional: true,
+						description:
+							'A function for custom validation. Return a string or an array of strings with the error message(s) if the value is invalid. Returning nothing, `null`, an empty string, or an empty array means the value is valid.\nAsynchronous functions are supported, but they do not prevent form submission when using `validationMode="onSubmit"`.',
+						defaultValue: '—'
 					},
 					{
-						"name": "onComplete",
-						"type": "((value: string) => void) | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
+						name: 'validationMode',
+						type: 'FieldValidationMode',
+						optional: true,
+						description:
+							'Determines when the field should be validated.\nThis takes precedence over the `validationMode` prop on `<Form>`. `onSubmit`: triggers validation when the form is submitted, and re-validates on change after submission.`onBlur`: triggers validation when the control loses focus.`onchange`: triggers validation on every change to the control value.',
+						defaultValue: "'onSubmit'"
 					},
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'validationDebounceTime',
+						type: 'number',
+						optional: true,
+						description: 'Debounce (ms) before running `validate` on change.',
+						defaultValue: '0'
 					},
 					{
-						"name": "type",
-						"type": "'text' | 'password'",
-						"optional": true,
-						"description": "Native control type when rendering a native element.",
-						"defaultValue": "—"
+						name: 'dirty',
+						type: 'boolean | undefined',
+						optional: true,
+						description:
+							"Whether the field's value has been changed from its initial value.\nUseful when the field state is controlled by an external library.",
+						defaultValue: '—'
 					},
 					{
-						"name": "pattern",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
+						name: 'defaultDirty',
+						type: 'boolean',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "autoSubmit",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to submit the owning form when the OTP becomes complete.",
-						"defaultValue": "false"
+						name: 'onDirtyChange',
+						type: '((dirty: boolean) => void) | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "mask",
-						"type": "boolean | string",
-						"optional": true,
-						"description": "When true, inputs use `type=\"password\"`. A string sets a display mask character via CSS hooks.",
-						"defaultValue": "false"
+						name: 'touched',
+						type: 'boolean | undefined',
+						optional: true,
+						description:
+							'Whether the field has been touched.\nUseful when the field state is controlled by an external library.',
+						defaultValue: '—'
 					},
 					{
-						"name": "validationType",
-						"type": "'numeric' | 'alphanumeric' | 'none'",
-						"optional": true,
-						"description": "Built-in character validation. Overrides default digit-only when set.",
-						"defaultValue": "'numeric'"
+						name: 'defaultTouched',
+						type: 'boolean',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "normalizeValue",
-						"type": "((value: string) => string) | undefined",
-						"optional": true,
-						"description": "Function that normalizes the OTP value after whitespace and `validationType` filtering.\nIt runs whenever OTP Field normalizes a value, including initial/default values, controlled values, and user edits. The returned value is filtered by `validationType` again, then clamped to `length`.\nIt should be idempotent because OTP Field may normalize the same value more than once while handling edits, storing state, and rendering controlled or uncontrolled values. Non-idempotent normalizers can compound across those normalization passes. Characters rejected while normalizing typed or pasted text are reported through `onValueInvalid`.",
-						"defaultValue": "—"
+						name: 'onTouchedChange',
+						type: '((touched: boolean) => void) | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "onValueInvalid",
-						"type": "| ((details: { value: string; reason: 'pattern' | 'validation-type' }) => void) | undefined",
-						"optional": true,
-						"description": "Callback fired when entered text contains characters that are rejected by validation or normalization before the OTP value updates. The `value` argument is the attempted user-entered string before normalization.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "readOnly",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the user should be unable to change the field value.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "required",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the user must enter a value before submitting a form.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "form",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "A string specifying the `form` element with which the hidden input is associated.\nThis string's value must match the id of a `form` element in the same document.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "autoFocus",
-						"type": "boolean",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "name",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Identifies the field when a form is submitted.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ value: string; disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet< [ { disabled: boolean; touched: boolean; dirty: boolean; focused: boolean; filled: boolean; valid: boolean | null; }, ] >',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the OTP field is disabled."
+						name: 'data-dirty',
+						description: "Present when the field's value has changed."
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the field is disabled.'
+					},
+					{
+						name: 'data-filled',
+						description: 'Present when the field is filled.'
+					},
+					{
+						name: 'data-focused',
+						description: 'Present when the field control is focused.'
+					},
+					{
+						name: 'data-invalid',
+						description: 'Present when the field is invalid.'
+					},
+					{
+						name: 'data-touched',
+						description: 'Present when the field has been touched.'
+					},
+					{
+						name: 'data-valid',
+						description: 'Present when the field is valid.'
 					}
 				]
 			},
 			{
-				"name": "Input",
-				"heading": "OTPField.Input",
-				"description": "An individual OTP character input. Renders an `<input>` element.",
-				"extendsNote": "Extends input HTML attributes.",
-				"props": [
+				name: 'Control',
+				heading: 'Field.Control',
+				description:
+					'The form control to label and validate. Renders an `<input>` element. You can omit this part and use any Base UI input component instead. For example, [Input](https://base-ui.com/react/components/input), [Checkbox](https://base-ui.com/react/components/checkbox), or [Select](https://base-ui.com/react/components/select), among others, will work with Field out of the box.',
+				extendsNote: 'Extends input HTML attributes.',
+				props: [
 					{
-						"name": "index",
-						"type": "number | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
+						name: 'disabled',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'value',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultValue',
+						type: 'string',
+						optional: true,
+						description: 'Uncontrolled initial value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'onValueChange',
+						type: '((value: string, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the OTP field is disabled."
+						name: 'data-dirty',
+						description: "Present when the field's value has changed."
 					},
 					{
-						"name": "data-index",
-						"description": "Index of the item within a collection."
+						name: 'data-disabled',
+						description: 'Present when the field is disabled.'
 					},
 					{
-						"name": "data-mask",
-						"description": "Present on the element when applicable."
+						name: 'data-filled',
+						description: 'Present when the field is filled.'
 					},
 					{
-						"name": "data-readonly",
-						"description": "Present when the OTP field is readonly."
+						name: 'data-focused',
+						description: 'Present when the field control is focused.'
+					},
+					{
+						name: 'data-invalid',
+						description: 'Present when the field is in an invalid state.'
+					},
+					{
+						name: 'data-touched',
+						description: 'Present when the field has been touched.'
+					},
+					{
+						name: 'data-valid',
+						description: 'Present when the field is in a valid state.'
 					}
 				]
 			},
 			{
-				"name": "Separator",
-				"heading": "OTPField.Separator",
-				"description": "A separator element accessible to screen readers. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Description',
+				heading: 'Field.Description',
+				description:
+					'A paragraph with additional information about the field. Renders a `<p>` element.',
+				extendsNote: 'Extends paragraph HTML attributes.',
+				props: [
 					{
-						"name": "orientation",
-						"type": "'horizontal' | 'vertical'",
-						"optional": true,
-						"description": "The orientation of the separator.",
-						"defaultValue": "'horizontal'"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-orientation",
-						"description": "The orientation of the component."
+						name: 'data-dirty',
+						description: "Present when the field's value has changed."
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the field is disabled.'
+					},
+					{
+						name: 'data-filled',
+						description: 'Present when the field is filled.'
+					},
+					{
+						name: 'data-focused',
+						description: 'Present when the field control is focused.'
+					},
+					{
+						name: 'data-invalid',
+						description: 'Present when the field is in an invalid state.'
+					},
+					{
+						name: 'data-touched',
+						description: 'Present when the field has been touched.'
+					},
+					{
+						name: 'data-valid',
+						description: 'Present when the field is in a valid state.'
+					}
+				]
+			},
+			{
+				name: 'Error',
+				heading: 'Field.Error',
+				description:
+					'An error message displayed if the field control fails validation. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'match',
+						type: 'FieldErrorMatch | undefined',
+						optional: true,
+						description:
+							'When `true`, always show. When a `ValidityState` key, show when that flag is true. When omitted, show when the field is invalid (or has a form error).',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ error: string }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-dirty',
+						description: "Present when the field's value has changed."
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the field is disabled.'
+					},
+					{
+						name: 'data-filled',
+						description: 'Present when the field is filled.'
+					},
+					{
+						name: 'data-focused',
+						description: 'Present when the field control is focused.'
+					},
+					{
+						name: 'data-invalid',
+						description: 'Present when the field is in an invalid state.'
+					},
+					{
+						name: 'data-touched',
+						description: 'Present when the field has been touched.'
+					},
+					{
+						name: 'data-valid',
+						description: 'Present when the field is in a valid state.'
+					}
+				]
+			},
+			{
+				name: 'Item',
+				heading: 'Field.Item',
+				description:
+					'Groups individual items in a checkbox group or radio group with a label and description. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-dirty',
+						description: "Present when the field's value has changed."
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the field is disabled.'
+					},
+					{
+						name: 'data-filled',
+						description: 'Present when the field is filled.'
+					},
+					{
+						name: 'data-focused',
+						description: 'Present when the field control is focused.'
+					},
+					{
+						name: 'data-invalid',
+						description: 'Present when the field is in an invalid state.'
+					},
+					{
+						name: 'data-touched',
+						description: 'Present when the field has been touched.'
+					},
+					{
+						name: 'data-valid',
+						description: 'Present when the field is in a valid state.'
+					}
+				]
+			},
+			{
+				name: 'Label',
+				heading: 'Field.Label',
+				description:
+					'An accessible label that is automatically associated with the field control. Renders a `<label>` element.',
+				extendsNote: 'Extends label HTML attributes.',
+				props: [
+					{
+						name: 'nativeLabel',
+						type: 'boolean',
+						optional: true,
+						description: 'When false, render a `span` instead of a native `label`.',
+						defaultValue: 'true'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-dirty',
+						description: "Present when the field's value has changed."
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the field is disabled.'
+					},
+					{
+						name: 'data-filled',
+						description: 'Present when the field is filled.'
+					},
+					{
+						name: 'data-focused',
+						description: 'Present when the field control is focused.'
+					},
+					{
+						name: 'data-invalid',
+						description: 'Present when the field is in an invalid state.'
+					},
+					{
+						name: 'data-touched',
+						description: 'Present when the field has been touched.'
+					},
+					{
+						name: 'data-valid',
+						description: 'Present when the field is in a valid state.'
+					}
+				]
+			},
+			{
+				name: 'Validity',
+				heading: 'Field.Validity',
+				description:
+					"Used to display a custom message based on the field's validity. Requires `children` to be a function that accepts field validity state as an argument.",
+				extendsNote: '',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet<[FieldValidityState]>',
+						optional: false,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			}
+		]
+	},
+	fieldset: {
+		slug: 'fieldset',
+		exportName: 'Fieldset',
+		kind: 'compound',
+		parts: [
+			{
+				name: 'Root',
+				heading: 'Fieldset.Root',
+				description:
+					'Groups a shared legend with related controls. Renders a `<fieldset>` element.',
+				extendsNote: 'Extends fieldset HTML attributes.',
+				props: [
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					}
+				]
+			},
+			{
+				name: 'Legend',
+				heading: 'Fieldset.Legend',
+				description:
+					'An accessible label that is automatically associated with the fieldset. Renders a `<div>` element.',
+				extendsNote: 'Extends HTML attributes for the rendered element.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the fieldset is disabled.'
 					}
 				]
 			}
 		]
 	},
-	"popover": {
-		"slug": "popover",
-		"exportName": "Popover",
-		"kind": "compound",
-		"parts": [
+	form: {
+		slug: 'form',
+		exportName: 'Form',
+		kind: 'single',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "Popover.Root",
-				"description": "Groups all parts of the popover. Doesn't render its own HTML element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Form',
+				heading: 'Form',
+				description:
+					'A native form element with consolidated error handling. Renders a `<form>` element.',
+				extendsNote: 'Extends form HTML attributes.',
+				props: [
 					{
-						"name": "open",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the component is open (controlled).",
-						"defaultValue": "—"
+						name: 'errors',
+						type: 'FormErrors | undefined',
+						optional: true,
+						description:
+							'Validation errors returned externally, typically after submission by a server or a form action.\nThis should be an object where keys correspond to the `name` attribute on `<Field.Root>`, and values correspond to error(s) related to that field.',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultOpen",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the component is initially open (uncontrolled).",
-						"defaultValue": "false"
+						name: 'onFormSubmit',
+						type: '((formData: FormData, event: SubmitEvent) => void) | undefined',
+						optional: true,
+						description:
+							'Event handler called when the form is submitted.\n`preventDefault()` is called on the native submit event when used.',
+						defaultValue: '—'
 					},
 					{
-						"name": "onOpenChange",
-						"type": "((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the open state changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "onOpenChangeComplete",
-						"type": "((open: boolean) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called after any animations complete when the popover is opened or closed.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "openOnHover",
-						"type": "boolean",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "delay",
-						"type": "number",
-						"optional": true,
-						"description": "Open delay when `openOnHover` is set (ms).",
-						"defaultValue": "0"
-					},
-					{
-						"name": "closeDelay",
-						"type": "number",
-						"optional": true,
-						"description": "Close delay when leaving under hover (ms).",
-						"defaultValue": "0"
-					},
-					{
-						"name": "modal",
-						"type": "PopoverModal",
-						"optional": true,
-						"description": "Whether the popover enters a modal state when open. - `true`: document scroll locked (except hover-open), outside interaction limited - `false`: no scroll lock - `'trap-focus'`: focus trap without scroll lock",
-						"defaultValue": "false"
-					},
-					{
-						"name": "handle",
-						"type": "PopoverHandle | undefined",
-						"optional": true,
-						"description": "Imperative handle from .",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ open: boolean; payload: unknown }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			}
+		]
+	},
+	input: {
+		slug: 'input',
+		exportName: 'Input',
+		kind: 'single',
+		parts: [
+			{
+				name: 'Input',
+				heading: 'Input',
+				description:
+					'A native input element that automatically works with [Field](https://base-ui.com/react/components/field). Renders an `<input>` element.',
+				extendsNote: 'Extends input HTML attributes.',
+				props: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Arrow",
-				"heading": "Popover.Arrow",
-				"description": "Displays an element positioned against the popover anchor. Renders a `<div>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+						name: 'value',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'defaultValue',
+						type: 'string',
+						optional: true,
+						description: 'Uncontrolled initial value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'onValueChange',
+						type: '((value: string, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
+						name: 'data-dirty',
+						description: "Present when the input's value has changed (when wrapped in Field.Root)."
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
-					}
-				]
-			},
-			{
-				"name": "Backdrop",
-				"heading": "Popover.Backdrop",
-				"description": "An overlay displayed beneath the popover. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'data-disabled',
+						description: 'Present when the input is disabled.'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
+						name: 'data-filled',
+						description: 'Present when the input is filled (when wrapped in Field.Root).'
 					},
 					{
-						"name": "data-ending-style",
-						"description": "Present when the popup is animating out."
+						name: 'data-focused',
+						description: 'Present when the input is focused (when wrapped in Field.Root).'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
+						name: 'data-invalid',
+						description:
+							'Present when the input is in an invalid state (when wrapped in Field.Root).'
 					},
 					{
-						"name": "data-starting-style",
-						"description": "Present when the popup begins animating in."
-					}
-				]
-			},
-			{
-				"name": "Close",
-				"heading": "Popover.Close",
-				"description": "A button that closes the popover. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'data-touched',
+						description: 'Present when the input has been touched (when wrapped in Field.Root).'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Description",
-				"heading": "Popover.Description",
-				"description": "A paragraph with additional information about the popover. Renders a `<p>` element.",
-				"extendsNote": "Extends paragraph HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Popup",
-				"heading": "Popover.Popup",
-				"description": "A container for the popover contents. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "initialFocus",
-						"type": "FocusTarget",
-						"optional": true,
-						"description": "Determines the element to focus when the popover is opened.\nBy default, focus moves to the first tabbable element inside the popup, except when the popover is opened by touch — then the popup itself is focused to avoid opening the virtual keyboard. `false`: Do not move focus.`true`: Move focus based on the default behavior (first tabbable element or popup).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, `null` to fall back to the default behavior, or `false`/`undefined` to do nothing.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "finalFocus",
-						"type": "FocusTarget",
-						"optional": true,
-						"description": "Determines the element to focus when the popover is closed. `false`: Do not move focus.`true`: Move focus based on the default behavior (trigger or previously focused element).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, `null` to fall back to the default behavior, or `false`/`undefined` to do nothing.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
-					},
-					{
-						"name": "data-ending-style",
-						"description": "Present when the popup is animating out."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
-					},
-					{
-						"name": "data-starting-style",
-						"description": "Present when the popup begins animating in."
-					}
-				]
-			},
-			{
-				"name": "Portal",
-				"heading": "Popover.Portal",
-				"description": "A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.",
-				"extendsNote": "",
-				"props": [
-					{
-						"name": "container",
-						"type": "HTMLElement | string | null",
-						"optional": true,
-						"description": "A parent element to render the portal element into.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to keep the portal mounted in the DOM while the popup is hidden.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Positioner",
-				"heading": "Popover.Positioner",
-				"description": "Positions the popover against the trigger. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "side",
-						"type": "ly o",
-						"optional": true,
-						"description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
-						"defaultValue": "'bottom'"
-					},
-					{
-						"name": "align",
-						"type": "n; s",
-						"optional": true,
-						"description": "How to align the popup relative to the specified side.",
-						"defaultValue": "'center'"
-					},
-					{
-						"name": "sideOffset",
-						"type": "lean,",
-						"optional": true,
-						"description": "Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "alignOffset",
-						"type": "eReaso",
-						"optional": true,
-						"description": "Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "collisionPadding",
-						"type": "erDelay(reason: OpenChangeReason): voi",
-						"optional": true,
-						"description": "Additional space to maintain from the edge of the collision boundary.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "collisionBoundary",
-						"type": "(reason: OpenCh",
-						"optional": true,
-						"description": "An element or a rectangle that delimits the area that the popup is confined to.",
-						"defaultValue": "'clipping-ancestors'"
-					},
-					{
-						"name": "collisionAvoidance",
-						"type": "elHover(): void;",
-						"optional": true,
-						"description": "Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "arrowPadding",
-						"type": "er: bo",
-						"optional": true,
-						"description": "Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "sticky",
-						"type": "only de",
-						"optional": true,
-						"description": "Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "positionMethod",
-						"type": "ly lastOpenChangeR",
-						"optional": true,
-						"description": "Maps to Floating UI strategy (`absolute` | `fixed`).",
-						"defaultValue": "'absolute'"
-					},
-					{
-						"name": "strategy",
-						"type": "descriptionId: str",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "anchor",
-						"type": "eturnType<typeof createPresence",
-						"optional": true,
-						"description": "Override the positioning anchor (element or virtual element).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disableAnchorTracking",
-						"type": "olean,",
-						"optional": true,
-						"description": "When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the popup is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the popup is open."
-					}
-				]
-			},
-			{
-				"name": "Title",
-				"heading": "Popover.Title",
-				"description": "A heading that labels the popover. Renders an `<h2>` element.",
-				"extendsNote": "Extends heading HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Trigger",
-				"heading": "Popover.Trigger",
-				"description": "A button that opens the popover. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "id",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "ID of the trigger. In addition to being forwarded to the rendered element, it is also used to specify the active trigger for the popover in controlled mode (with the Popover.Root `triggerId` prop).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "handle",
-						"type": "PopoverHandle | undefined",
-						"optional": true,
-						"description": "Same handle as Root — enables triggers outside the Root tree.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "payload",
-						"type": "unknown",
-						"optional": true,
-						"description": "Optional payload associated when opening via this trigger.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "openOnHover",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the popover should also open when the trigger is hovered.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Viewport",
-				"heading": "Popover.Viewport",
-				"description": "A viewport for displaying content transitions. This component is only required if one popup can be opened by multiple triggers, its content changes based on the trigger, and switching between them is animated. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'data-valid',
+						description: 'Present when the input is in a valid state (when wrapped in Field.Root).'
 					}
 				]
 			}
 		]
 	},
-	"preview-card": {
-		"slug": "preview-card",
-		"exportName": "PreviewCard",
-		"kind": "compound",
-		"parts": [
+	menu: {
+		slug: 'menu',
+		exportName: 'Menu',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "PreviewCard.Root",
-				"description": "Groups all parts of the preview card. Doesn't render its own HTML element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'Menu.Root',
+				description: "Groups all parts of the menu. Doesn't render its own HTML element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "open",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the component is open (controlled).",
-						"defaultValue": "—"
+						name: 'open',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Whether the component is open (controlled).',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultOpen",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the component is initially open (uncontrolled).",
-						"defaultValue": "false"
+						name: 'defaultOpen',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the component is initially open (uncontrolled).',
+						defaultValue: 'false'
 					},
 					{
-						"name": "onOpenChange",
-						"type": "((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the open state changes.",
-						"defaultValue": "—"
+						name: 'onOpenChange',
+						type: '((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the open state changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "onOpenChangeComplete",
-						"type": "((open: boolean) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called after any animations complete when the preview card is opened or closed.",
-						"defaultValue": "—"
+						name: 'onOpenChangeComplete',
+						type: '((open: boolean) => void) | undefined',
+						optional: true,
+						description: 'Called after open/close animations complete.',
+						defaultValue: '—'
 					},
 					{
-						"name": "openDelay",
-						"type": "number",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
+						name: 'modal',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the menu enters a modal state when open.',
+						defaultValue: 'true'
 					},
 					{
-						"name": "closeDelay",
-						"type": "number",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "handle",
-						"type": "PreviewCardHandle | undefined",
-						"optional": true,
-						"description": "Imperative handle from .",
-						"defaultValue": "—"
+						name: 'orientation',
+						type: "'horizontal' | 'vertical'",
+						optional: true,
+						description:
+							'The visual orientation of the menu.\nControls whether roving focus uses up/down or left/right arrow keys.',
+						defaultValue: "'horizontal'"
 					},
 					{
-						"name": "children",
-						"type": "Snippet<[{ open: boolean; payload: unknown }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'loopFocus',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether highlight wraps at list ends.',
+						defaultValue: 'true'
+					},
+					{
+						name: 'openOnHover',
+						type: 'boolean',
+						optional: true,
+						description: 'Open the menu when the pointer enters the trigger.',
+						defaultValue: '—'
+					},
+					{
+						name: 'delay',
+						type: 'number',
+						optional: true,
+						description: 'Open delay when `openOnHover` is set (ms).',
+						defaultValue: '0'
+					},
+					{
+						name: 'closeDelay',
+						type: 'number',
+						optional: true,
+						description: 'Close delay when leaving trigger/popup under hover (ms).',
+						defaultValue: '0'
+					},
+					{
+						name: 'handle',
+						type: 'MenuHandle | undefined',
+						optional: true,
+						description: 'Imperative handle from .',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ open: boolean; payload: unknown }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					},
+					{
+						name: 'data-orientation',
+						description: 'The orientation of the component.'
 					}
 				]
 			},
 			{
-				"name": "Arrow",
-				"heading": "PreviewCard.Arrow",
-				"description": "Displays an element positioned against the preview card anchor. Renders a `<div>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+				name: 'Arrow',
+				heading: 'Menu.Arrow',
+				description:
+					'Displays an element positioned against the menu anchor. Renders a `<div>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the preview card is closed."
+						name: 'data-closed',
+						description: 'Present when the menu popup is closed.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the preview card is open."
+						name: 'data-open',
+						description: 'Present when the menu popup is open.'
 					}
 				]
 			},
 			{
-				"name": "Backdrop",
-				"heading": "PreviewCard.Backdrop",
-				"description": "A presentational overlay displayed beneath the popup. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Backdrop',
+				heading: 'Menu.Backdrop',
+				description: 'An overlay displayed beneath the menu popup. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'dismissible',
+						type: 'boolean',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the preview card is closed."
+						name: 'data-closed',
+						description: 'Present when the menu is closed.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the preview card is open."
+						name: 'data-open',
+						description: 'Present when the menu is open.'
 					}
 				]
 			},
 			{
-				"name": "Popup",
-				"heading": "PreviewCard.Popup",
-				"description": "A container for the preview card contents. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'CheckboxItem',
+				heading: 'Menu.CheckboxItem',
+				description: 'A menu item that toggles a setting on or off. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'checked',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Controlled checked state.',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'defaultChecked',
+						type: 'boolean',
+						optional: true,
+						description: 'Uncontrolled initial checked state.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'onCheckedChange',
+						type: '((checked: boolean, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the checked state changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ checked: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the preview card is closed."
+						name: 'data-checked',
+						description: 'Present when the menu checkbox item is checked.'
 					},
 					{
-						"name": "data-ending-style",
-						"description": "Present when the preview card is animating out."
+						name: 'data-disabled',
+						description: 'Present when the menu checkbox item is disabled.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the preview card is open."
+						name: 'data-highlighted',
+						description: 'Present when the menu checkbox item is highlighted.'
 					},
 					{
-						"name": "data-starting-style",
-						"description": "Present when the preview card begins animating in."
+						name: 'data-unchecked',
+						description: 'Present when the menu checkbox item is not checked.'
 					}
 				]
 			},
 			{
-				"name": "Portal",
-				"heading": "PreviewCard.Portal",
-				"description": "A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.",
-				"extendsNote": "",
-				"props": [
+				name: 'CheckboxItemIndicator',
+				heading: 'Menu.CheckboxItemIndicator',
+				description: 'Indicates whether the checkbox item is ticked. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "container",
-						"type": "HTMLElement | string | null",
-						"optional": true,
-						"description": "A parent element to render the portal element into.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to keep the portal mounted in the DOM while the popup is hidden.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Positioner",
-				"heading": "PreviewCard.Positioner",
-				"description": "Positions the popup against the trigger. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				dataAttributes: [
 					{
-						"name": "side",
-						"type": "easo",
-						"optional": true,
-						"description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
-						"defaultValue": "'bottom'"
+						name: 'data-checked',
+						description: 'Present when the menu checkbox item is checked.'
 					},
 					{
-						"name": "align",
-						"type": "close",
-						"optional": true,
-						"description": "How to align the popup relative to the specified side.",
-						"defaultValue": "'center'"
+						name: 'data-disabled',
+						description: 'Present when the menu checkbox item is disabled.'
 					},
 					{
-						"name": "sideOffset",
-						"type": ": Open",
-						"optional": true,
-						"description": "Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "alignOffset",
-						"type": "id; c",
-						"optional": true,
-						"description": "Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "collisionPadding",
-						"type": "eadonly triggerId: string; readonly p",
-						"optional": true,
-						"description": "Additional space to maintain from the edge of the collision boundary.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "collisionBoundary",
-						"type": "ly refs: Previe",
-						"optional": true,
-						"description": "An element or a rectangle that delimits the area that the popup is confined to.",
-						"defaultValue": "'clipping-ancestors'"
-					},
-					{
-						"name": "collisionAvoidance",
-						"type": "sence: ReturnType<",
-						"optional": true,
-						"description": "Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "arrowPadding",
-						"type": "nce>;",
-						"optional": true,
-						"description": "Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "sticky",
-						"type": "enDelay",
-						"optional": true,
-						"description": "Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "positionMethod",
-						"type": "pe PreviewCardRoot",
-						"optional": true,
-						"description": "Maps to Floating UI strategy (`absolute` | `fixed`).",
-						"defaultValue": "'absolute'"
-					},
-					{
-						"name": "strategy",
-						"type": "Open?: boolean; o",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "anchor",
-						"type": ") | undefined; onOpenChangeCom",
-						"optional": true,
-						"description": "Override the positioning anchor (element or virtual element).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disableAnchorTracking",
-						"type": "ippet<[",
-						"optional": true,
-						"description": "When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the preview card is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the preview card is open."
+						name: 'data-unchecked',
+						description: 'Present when the menu checkbox item is not checked.'
 					}
 				]
 			},
 			{
-				"name": "Trigger",
-				"heading": "PreviewCard.Trigger",
-				"description": "A link that opens the preview card. Renders an `<a>` element.",
-				"extendsNote": "Extends anchor HTML attributes.",
-				"props": [
+				name: 'Group',
+				heading: 'Menu.Group',
+				description:
+					'Groups related menu items with the corresponding label. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "id",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "handle",
-						"type": "PreviewCardHandle | undefined",
-						"optional": true,
-						"description": "Same handle as Root — enables triggers outside the Root tree.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "payload",
-						"type": "unknown",
-						"optional": true,
-						"description": "Optional payload associated when opening via this trigger.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			},
+			{
+				name: 'GroupLabel',
+				heading: 'Menu.GroupLabel',
+				description:
+					'An accessible label that is automatically associated with its parent group. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Item',
+				heading: 'Menu.Item',
+				description: 'An individual interactive item in the menu. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
+						name: 'onClick',
+						type: '((event: MouseEvent) => void) | undefined',
+						optional: true,
+						description: 'The click handler for the menu item.',
+						defaultValue: '—'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the menu item is disabled.'
+					},
+					{
+						name: 'data-highlighted',
+						description: 'Present when the menu item is highlighted.'
 					}
 				]
 			},
 			{
-				"name": "Viewport",
-				"heading": "PreviewCard.Viewport",
-				"description": "A viewport for displaying content transitions. This component is only required if one popup can be opened by multiple triggers, its content changes based on the trigger, and switching between them is animated. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'LinkItem',
+				heading: 'Menu.LinkItem',
+				description:
+					'A link in the menu that can be used to navigate to a different page or section. Renders an `<a>` element.',
+				extendsNote: 'Extends anchor HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'data-highlighted',
+						description: 'Present when the link is highlighted.'
+					}
+				]
+			},
+			{
+				name: 'Popup',
+				heading: 'Menu.Popup',
+				description: 'A container for the menu items. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the menu is closed.'
+					},
+					{
+						name: 'data-ending-style',
+						description: 'Present when the menu is animating out.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the menu is open.'
+					},
+					{
+						name: 'data-orientation',
+						description: 'The orientation of the component.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the menu begins animating in.'
+					}
+				]
+			},
+			{
+				name: 'Portal',
+				heading: 'Menu.Portal',
+				description:
+					'A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.',
+				extendsNote: '',
+				props: [
+					{
+						name: 'container',
+						type: 'HTMLElement | string | null',
+						optional: true,
+						description: 'A parent element to render the portal element into.',
+						defaultValue: '—'
+					},
+					{
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether to keep the portal mounted in the DOM while the popup is hidden.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Positioner',
+				heading: 'Menu.Positioner',
+				description: 'Positions the menu popup against the trigger. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'side',
+						type: 'rId:',
+						optional: true,
+						description:
+							"Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions. Submenus and vertical menubars default to `'inline-end'`.",
+						defaultValue: "'bottom'"
+					},
+					{
+						name: 'align',
+						type: 'etOpe',
+						optional: true,
+						description:
+							"How to align the popup relative to the specified side. Submenus and menubars default to `'start'`.",
+						defaultValue: "'center'"
+					},
+					{
+						name: 'sideOffset',
+						type: 'n, rea',
+						optional: true,
+						description:
+							'Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'alignOffset',
+						type: 'ason)',
+						optional: true,
+						description:
+							'Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'collisionPadding',
+						type: '=> boolean; }; export type MenuContex',
+						optional: true,
+						description: 'Additional space to maintain from the edge of the collision boundary.',
+						defaultValue: '5'
+					},
+					{
+						name: 'collisionBoundary',
+						type: 'oolean; setOpe',
+						optional: true,
+						description:
+							'An element or a rectangle that delimits the area that the popup is confined to.',
+						defaultValue: "'clipping-ancestors'"
+					},
+					{
+						name: 'collisionAvoidance',
+						type: 'OpenChangeReason)',
+						optional: true,
+						description:
+							"Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
+						defaultValue: '—'
+					},
+					{
+						name: 'arrowPadding',
+						type: 'overDe',
+						optional: true,
+						description:
+							'Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.',
+						defaultValue: '5'
+					},
+					{
+						name: 'sticky',
+						type: 'OpenCha',
+						optional: true,
+						description:
+							'Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'positionMethod',
+						type: 'ver(): void; read',
+						optional: true,
+						description: 'Maps to Floating UI strategy (`absolute` | `fixed`).',
+						defaultValue: "'absolute'"
+					},
+					{
+						name: 'strategy',
+						type: 'ed: boolean; read',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'anchor',
+						type: 'oopFocus: boolean; readonly me',
+						optional: true,
+						description: 'Override the positioning anchor (element or virtual element).',
+						defaultValue: '—'
+					},
+					{
+						name: 'disableAnchorTracking',
+						type: 'n | nul',
+						optional: true,
+						description:
+							'When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the menu popup is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the menu popup is open.'
+					}
+				]
+			},
+			{
+				name: 'RadioGroup',
+				heading: 'Menu.RadioGroup',
+				description: 'Groups related radio items. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'value',
+						type: 'Value | undefined',
+						optional: true,
+						description: 'The selected radio item value. Use when controlled.',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultValue',
+						type: 'Value | undefined',
+						optional: true,
+						description: 'The initially selected value. Use when uncontrolled.',
+						defaultValue: '—'
+					},
+					{
+						name: 'onValueChange',
+						type: '((value: Value, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ value: Value | undefined }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the menu radio group is disabled.'
+					}
+				]
+			},
+			{
+				name: 'RadioItem',
+				heading: 'Menu.RadioItem',
+				description:
+					'A menu item that works like a radio button in a given group. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'value',
+						type: 'Value',
+						optional: false,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ checked: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-checked',
+						description: 'Present when the menu radio item is selected.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the menu radio item is disabled.'
+					},
+					{
+						name: 'data-highlighted',
+						description: 'Present when the menu radio item is highlighted.'
+					},
+					{
+						name: 'data-unchecked',
+						description: 'Present when the menu radio item is not selected.'
+					}
+				]
+			},
+			{
+				name: 'RadioItemIndicator',
+				heading: 'Menu.RadioItemIndicator',
+				description: 'Indicates whether the radio item is selected. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-checked',
+						description: 'Present when the menu radio item is selected.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the menu radio item is disabled.'
+					},
+					{
+						name: 'data-unchecked',
+						description: 'Present when the menu radio item is not selected.'
+					}
+				]
+			},
+			{
+				name: 'Separator',
+				heading: 'Menu.Separator',
+				description: 'A separator element accessible to screen readers. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [],
+				dataAttributes: []
+			},
+			{
+				name: 'SubmenuRoot',
+				heading: 'Menu.SubmenuRoot',
+				description: "Groups all parts of a submenu. Doesn't render its own HTML element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'open',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Whether the component is open (controlled).',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultOpen',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the component is initially open (uncontrolled).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'onOpenChange',
+						type: '((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the open state changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ open: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'SubmenuTrigger',
+				heading: 'Menu.SubmenuTrigger',
+				description: 'A menu item that opens a submenu. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the submenu trigger is disabled.'
+					},
+					{
+						name: 'data-highlighted',
+						description: 'Present when the submenu trigger is highlighted.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Trigger',
+				heading: 'Menu.Trigger',
+				description: 'A button that opens the menu. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'id',
+						type: 'string | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'handle',
+						type: 'MenuHandle | undefined',
+						optional: true,
+						description: 'Same handle as Root — enables triggers outside the Root tree.',
+						defaultValue: '—'
+					},
+					{
+						name: 'payload',
+						type: 'unknown',
+						optional: true,
+						description: 'Optional payload associated when opening via this trigger.',
+						defaultValue: '—'
+					},
+					{
+						name: 'openOnHover',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the menu should also open when the trigger is hovered.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the trigger is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Viewport',
+				heading: 'Menu.Viewport',
+				description:
+					'A viewport for displaying content transitions. This component is only required if one popup can be opened by multiple triggers, its content changes based on the trigger, and switching between them is animated. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			}
+		]
+	},
+	menubar: {
+		slug: 'menubar',
+		exportName: 'Menubar',
+		kind: 'single',
+		parts: [
+			{
+				name: 'Menubar',
+				heading: 'Menubar',
+				description: 'The container for menus.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'orientation',
+						type: 'MenubarOrientation',
+						optional: true,
+						description: 'The orientation of the menubar.',
+						defaultValue: "'horizontal'"
+					},
+					{
+						name: 'openOnHover',
+						type: 'boolean | undefined',
+						optional: true,
+						description:
+							'Force open-on-hover even when no menu is open. When omitted, follows open menu state.',
+						defaultValue: '—'
+					},
+					{
+						name: 'closeDelay',
+						type: 'number',
+						optional: true,
+						description: 'Delay before closing after pointer leaves (ms).',
+						defaultValue: '150'
+					},
+					{
+						name: 'modal',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether menus in this menubar lock document scroll when open.',
+						defaultValue: 'true'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-orientation',
+						description: 'Determines the orientation of the menubar.'
 					}
 				]
 			}
 		]
 	},
-	"progress": {
-		"slug": "progress",
-		"exportName": "Progress",
-		"kind": "compound",
-		"parts": [
+	meter: {
+		slug: 'meter',
+		exportName: 'Meter',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "Progress.Root",
-				"description": "Groups all parts of the progress bar and provides the task completion status to screen readers. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'Meter.Root',
+				description:
+					'Groups all parts of the meter and provides the value for screen readers. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "value",
-						"type": "number | null",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'value',
+						type: 'number',
+						optional: false,
+						description: 'Controlled value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "min",
-						"type": "number",
-						"optional": true,
-						"description": "The minimum value.",
-						"defaultValue": "0"
+						name: 'min',
+						type: 'number',
+						optional: true,
+						description: 'The minimum value',
+						defaultValue: '0'
 					},
 					{
-						"name": "max",
-						"type": "number",
-						"optional": true,
-						"description": "The maximum value.",
-						"defaultValue": "100"
+						name: 'max',
+						type: 'number',
+						optional: true,
+						description: 'The maximum value',
+						defaultValue: '100'
 					},
 					{
-						"name": "format",
-						"type": "Intl.NumberFormatOptions | undefined",
-						"optional": true,
-						"description": "Options to format the value.",
-						"defaultValue": "—"
+						name: 'format',
+						type: 'Intl.NumberFormatOptions | undefined',
+						optional: true,
+						description: 'Options to format the value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "getAriaValueText",
-						"type": "| ((formattedValue: string | null, value: number | null) => string | undefined) | undefined",
-						"optional": true,
-						"description": "Accepts a function which returns a string value that provides a human-readable text alternative for the current value of the progress bar.",
-						"defaultValue": "—"
+						name: 'getAriaValueText',
+						type: '((formattedValue: string, value: number) => string | undefined) | undefined',
+						optional: true,
+						description:
+							'A function that returns a string value that provides a human-readable text alternative for `aria-valuenow`, the current value of the meter.',
+						defaultValue: '—'
 					},
 					{
-						"name": "locale",
-						"type": "Intl.LocalesArgument | undefined",
-						"optional": true,
-						"description": "The locale used by `Intl.NumberFormat` when formatting the value.\nDefaults to the user's runtime locale.",
-						"defaultValue": "—"
+						name: 'locale',
+						type: 'Intl.LocalesArgument | undefined',
+						optional: true,
+						description:
+							"The locale used by `Intl.NumberFormat` when formatting the value.\nDefaults to the user's runtime locale.\nWhen server rendering, `en-US` is used until hydration.",
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-complete",
-						"description": "Present when the progress has completed."
+						name: 'data-complete',
+						description: 'Present on the element when applicable.'
 					},
 					{
-						"name": "data-indeterminate",
-						"description": "Present when the progress is in indeterminate state."
-					},
-					{
-						"name": "data-progressing",
-						"description": "Present while the progress is progressing."
+						name: 'data-progressing',
+						description: 'Present on the element when applicable.'
 					}
 				]
 			},
 			{
-				"name": "Indicator",
-				"heading": "Progress.Indicator",
-				"description": "Visualizes the completion status of the task. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Indicator',
+				heading: 'Meter.Indicator',
+				description:
+					'Visualizes the position of the value along the range. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-complete",
-						"description": "Present when the progress has completed."
+						name: 'data-complete',
+						description: 'Present on the element when applicable.'
 					},
 					{
-						"name": "data-indeterminate",
-						"description": "Present when the progress is in indeterminate state."
-					},
-					{
-						"name": "data-progressing",
-						"description": "Present while the progress is progressing."
+						name: 'data-progressing',
+						description: 'Present on the element when applicable.'
 					}
 				]
 			},
 			{
-				"name": "Label",
-				"heading": "Progress.Label",
-				"description": "An accessible label for the progress bar. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+				name: 'Label',
+				heading: 'Meter.Label',
+				description: 'An accessible label for the meter. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-complete",
-						"description": "Present when the progress has completed."
+						name: 'data-complete',
+						description: 'Present on the element when applicable.'
 					},
 					{
-						"name": "data-indeterminate",
-						"description": "Present when the progress is in indeterminate state."
-					},
-					{
-						"name": "data-progressing",
-						"description": "Present while the progress is progressing."
+						name: 'data-progressing',
+						description: 'Present on the element when applicable.'
 					}
 				]
 			},
 			{
-				"name": "Track",
-				"heading": "Progress.Track",
-				"description": "Contains the progress bar indicator. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Track',
+				heading: 'Meter.Track',
+				description:
+					'Contains the meter indicator and represents the entire range of the meter. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-complete",
-						"description": "Present when the progress has completed."
+						name: 'data-complete',
+						description: 'Present on the element when applicable.'
 					},
 					{
-						"name": "data-indeterminate",
-						"description": "Present when the progress is in indeterminate state."
-					},
-					{
-						"name": "data-progressing",
-						"description": "Present while the progress is progressing."
+						name: 'data-progressing',
+						description: 'Present on the element when applicable.'
 					}
 				]
 			},
 			{
-				"name": "Value",
-				"heading": "Progress.Value",
-				"description": "A text element displaying the current value. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+				name: 'Value',
+				heading: 'Meter.Value',
+				description: 'A text element displaying the current value. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet<[formattedValue: string | null, value: number | null]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet<[formattedValue: string, value: number]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-complete",
-						"description": "Present when the progress has completed."
+						name: 'data-complete',
+						description: 'Present on the element when applicable.'
 					},
 					{
-						"name": "data-indeterminate",
-						"description": "Present when the progress is in indeterminate state."
-					},
-					{
-						"name": "data-progressing",
-						"description": "Present while the progress is progressing."
+						name: 'data-progressing',
+						description: 'Present on the element when applicable.'
 					}
 				]
 			}
 		]
 	},
-	"radio": {
-		"slug": "radio",
-		"exportName": "Radio",
-		"kind": "compound",
-		"parts": [
+	'navigation-menu': {
+		slug: 'navigation-menu',
+		exportName: 'NavigationMenu',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "Radio.Root",
-				"description": "Represents the radio button itself. Renders a `<span>` element and a hidden `<input>` beside.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'NavigationMenu.Root',
+				description:
+					'Groups all parts of the navigation menu. Renders a `<nav>` element at the root, or `<div>` element when nested.',
+				extendsNote: 'Extends HTML element attributes.',
+				props: [
 					{
-						"name": "value",
-						"type": "string",
-						"optional": false,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'value',
+						type: 'string | null | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: 'null'
 					},
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'defaultValue',
+						type: 'string | null',
+						optional: true,
+						description: 'Uncontrolled initial value.',
+						defaultValue: 'null'
 					},
 					{
-						"name": "children",
-						"type": "Snippet<[{ checked: boolean; disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'onValueChange',
+						type: '((value: string | null) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'orientation',
+						type: 'NavigationMenuOrientation',
+						optional: true,
+						description: 'The orientation of the navigation menu.',
+						defaultValue: "'horizontal'"
+					},
+					{
+						name: 'delay',
+						type: 'number',
+						optional: true,
+						description:
+							'How long to wait before opening the navigation popup. Specified in milliseconds.',
+						defaultValue: '50'
+					},
+					{
+						name: 'closeDelay',
+						type: 'number',
+						optional: true,
+						description:
+							'How long to wait before closing the navigation popup. Specified in milliseconds.',
+						defaultValue: '50'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ value: string | null; open: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-checked",
-						"description": "Present when the radio is checked."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the radio is disabled."
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					},
 					{
-						"name": "data-unchecked",
-						"description": "Present when the radio is not checked."
+						name: 'data-orientation',
+						description: 'The orientation of the component.'
 					}
 				]
 			},
 			{
-				"name": "Indicator",
-				"heading": "Radio.Indicator",
-				"description": "Indicates whether the radio button is selected. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+				name: 'Arrow',
+				heading: 'NavigationMenu.Arrow',
+				description:
+					"Displays an element pointing toward the navigation menu's current anchor. Renders a `<div>` element.",
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-checked",
-						"description": "Present when the radio is checked."
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the radio is disabled."
-					},
-					{
-						"name": "data-unchecked",
-						"description": "Present when the radio is not checked."
+						name: 'data-open',
+						description: 'Present when the popup is open.'
 					}
 				]
 			},
 			{
-				"name": "RadioGroup",
-				"heading": "RadioGroup",
-				"description": "",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Backdrop',
+				heading: 'NavigationMenu.Backdrop',
+				description: 'A backdrop for the navigation menu popup. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "value",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultValue",
-						"type": "string",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "onValueChange",
-						"type": "((value: string, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "name",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "required",
-						"type": "boolean",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ value: string; disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					}
-				]
-			}
-		]
-	},
-	"scroll-area": {
-		"slug": "scroll-area",
-		"exportName": "ScrollArea",
-		"kind": "compound",
-		"parts": [
-			{
-				"name": "Root",
-				"heading": "ScrollArea.Root",
-				"description": "Groups all parts of the scroll area. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "overflowEdgeThreshold",
-						"type": "number | { top?: number; right?: number; bottom?: number; left?: number }",
-						"optional": true,
-						"description": "Distance from an edge (px) at which overflow data attributes become active.",
-						"defaultValue": "0"
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-overflow-bottom",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-overflow-left",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-overflow-right",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-overflow-top",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-overflow-x",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-overflow-y",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-scrolling",
-						"description": "Present when the user scrolls inside the scroll area."
+						name: 'data-open',
+						description: 'Present when the popup is open.'
 					}
 				]
 			},
 			{
-				"name": "Content",
-				"heading": "ScrollArea.Content",
-				"description": "A container for the content of the scroll area. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Content',
+				heading: 'NavigationMenu.Content',
+				description:
+					'A container for the content of the navigation menu item that is moved into the popup when the item is active. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			},
+			{
+				name: 'Icon',
+				heading: 'NavigationMenu.Icon',
+				description: 'An icon that indicates that the trigger button opens a menu.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "data-scrolling",
-						"description": "Present when the user scrolls inside the scroll area."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			},
 			{
-				"name": "Corner",
-				"heading": "ScrollArea.Corner",
-				"description": "A small rectangular area that appears at the intersection of horizontal and vertical scrollbars. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Item',
+				heading: 'NavigationMenu.Item',
+				description: 'An individual navigation menu item. Renders a `<li>` element.',
+				extendsNote: 'Extends HTML attributes for the rendered element.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'value',
+						type: 'string',
+						optional: false,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ open: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-scrolling",
-						"description": "Present on the element when applicable."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			},
 			{
-				"name": "Scrollbar",
-				"heading": "ScrollArea.Scrollbar",
-				"description": "A vertical or horizontal scrollbar for the scroll area. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Link',
+				heading: 'NavigationMenu.Link',
+				description:
+					'A link in the navigation menu that can be used to navigate to a different page or section. Renders an `<a>` element.',
+				extendsNote: 'Extends anchor HTML attributes.',
+				props: [
 					{
-						"name": "orientation",
-						"type": "ScrollAreaOrientation",
-						"optional": true,
-						"description": "Whether the scrollbar controls vertical or horizontal scroll.",
-						"defaultValue": "'horizontal'"
-					},
-					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to keep the HTML element in the DOM when the viewport isn't scrollable.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			},
+			{
+				name: 'List',
+				heading: 'NavigationMenu.List',
+				description: 'Contains a list of navigation menu items. Renders a `<ul>` element.',
+				extendsNote: 'Extends HTML attributes for the rendered element.',
+				props: [
 					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the scrollbar."
-					},
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
 					{
-						"name": "data-scrolling",
-						"description": "Present when the user scrolls inside the scroll area."
+						name: 'data-orientation',
+						description: 'The orientation of the component.'
 					}
 				]
 			},
 			{
-				"name": "Thumb",
-				"heading": "ScrollArea.Thumb",
-				"description": "The draggable part of the scrollbar that indicates the current scroll position. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Popup',
+				heading: 'NavigationMenu.Popup',
+				description: 'A container for the navigation menu contents. Renders a `<nav>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the scrollbar."
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
 					},
 					{
-						"name": "data-scrolling",
-						"description": "Present when the user scrolls inside the scroll area."
+						name: 'data-ending-style',
+						description: 'Present when the popup is animating out.'
 					},
 					{
-						"name": "data-slot",
-						"description": "Present on the element when applicable."
+						name: 'data-open',
+						description: 'Present when the popup is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the popup begins animating in.'
 					}
 				]
 			},
 			{
-				"name": "Viewport",
-				"heading": "ScrollArea.Viewport",
-				"description": "The actual scrollable container of the scroll area. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Portal',
+				heading: 'NavigationMenu.Portal',
+				description:
+					'A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.',
+				extendsNote: '',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
-					{
-						"name": "data-scrolling",
-						"description": "Present when the user scrolls inside the scroll area."
-					}
-				]
-			}
-		]
-	},
-	"select": {
-		"slug": "select",
-		"exportName": "Select",
-		"kind": "compound",
-		"parts": [
+				dataAttributes: []
+			},
 			{
-				"name": "Root",
-				"heading": "Select.Root",
-				"description": "Groups all parts of the select. Doesn't render its own HTML element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Positioner',
+				heading: 'NavigationMenu.Positioner',
+				description:
+					'Positions the navigation menu against the currently active trigger. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "value",
-						"type": "SelectValue | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'side',
+						type: 're',
+						optional: true,
+						description:
+							'Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.',
+						defaultValue: "'bottom'"
 					},
 					{
-						"name": "defaultValue",
-						"type": "SelectValue",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "—"
+						name: 'align',
+						type: ': Nav',
+						optional: true,
+						description: 'How to align the popup relative to the specified side.',
+						defaultValue: "'center'"
 					},
 					{
-						"name": "onValueChange",
-						"type": "((value: SelectValue, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
+						name: 'sideOffset',
+						type: 'read',
+						optional: true,
+						description:
+							'Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
 					},
 					{
-						"name": "open",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the component is open (controlled).",
-						"defaultValue": "—"
+						name: 'alignOffset',
+						type: 'ng; r',
+						optional: true,
+						description:
+							'Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
 					},
 					{
-						"name": "defaultOpen",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the component is initially open (uncontrolled).",
-						"defaultValue": "false"
+						name: 'collisionPadding',
+						type: 'g; registerContent(itemValue: string,',
+						optional: true,
+						description: 'Additional space to maintain from the edge of the collision boundary.',
+						defaultValue: '5'
 					},
 					{
-						"name": "onOpenChange",
-						"type": "((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the open state changes.",
-						"defaultValue": "—"
+						name: 'collisionBoundary',
+						type: '=> void; getCo',
+						optional: true,
+						description:
+							'An element or a rectangle that delimits the area that the popup is confined to.',
+						defaultValue: "'clipping-ancestors'"
 					},
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'collisionAvoidance',
+						type: ': Snippet | undefi',
+						optional: true,
+						description:
+							"Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
+						defaultValue: '—'
 					},
 					{
-						"name": "name",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Identifies the field when a form is submitted.",
-						"defaultValue": "—"
+						name: 'arrowPadding',
+						type: 'ger(it',
+						optional: true,
+						description:
+							'Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.',
+						defaultValue: '5'
 					},
 					{
-						"name": "multiple",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether multiple items can be selected.",
-						"defaultValue": "false"
+						name: 'sticky',
+						type: 'ing, el',
+						optional: true,
+						description:
+							'Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "modal",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the select enters a modal state when open. When `true`, document scroll is locked while open.",
-						"defaultValue": "true"
+						name: 'positionMethod',
+						type: 'id; readonly open',
+						optional: true,
+						description: 'Maps to Floating UI strategy (`absolute` | `fixed`).',
+						defaultValue: "'absolute'"
 					},
 					{
-						"name": "onOpenChangeComplete",
-						"type": "((open: boolean) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called after any animations complete when the select popup is opened or closed.",
-						"defaultValue": "—"
+						name: 'strategy',
+						type: 'lay(): void; canc',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "form",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Identifies the form that owns the hidden input.\nUseful when the select is rendered outside the form.",
-						"defaultValue": "—"
+						name: 'anchor',
+						type: 'ring; readonly open: boolean;',
+						optional: true,
+						description: 'Override the positioning anchor (element or virtual element).',
+						defaultValue: '—'
 					},
 					{
-						"name": "readOnly",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the user should be unable to choose a different option. The popup can still open and be browsed; selection and typeahead commits stay blocked.",
-						"defaultValue": "false"
+						name: 'disableAnchorTracking',
+						type: 'e?: str',
+						optional: true,
+						description:
+							'When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).',
+						defaultValue: 'false'
 					},
 					{
-						"name": "required",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the user must choose a value before submitting a form.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "autoComplete",
-						"type": "HTMLInputAttributes['autocomplete']",
-						"optional": true,
-						"description": "Provides a hint to the browser for autofill.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "highlightItemOnHover",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether moving the pointer over items should highlight them.\nDisabling this prop allows CSS `:hover` to be differentiated from the `:focus` (`data-highlighted`) state.",
-						"defaultValue": "true"
-					},
-					{
-						"name": "itemToStringLabel",
-						"type": "((itemValue: string) => string) | undefined",
-						"optional": true,
-						"description": "When the item values are objects (`<Select.Item value={object}>`), this function converts the object value to a string representation for display in the trigger.\nIf the shape of the object is `{ value, label }`, the label will be used automatically without needing to specify this prop.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "itemToStringValue",
-						"type": "((itemValue: string) => string) | undefined",
-						"optional": true,
-						"description": "When the item values are objects (`<Select.Item value={object}>`), this function converts the object value to a string representation for form submission.\nIf the shape of the object is `{ value, label }`, the value will be used automatically without needing to specify this prop.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "isItemEqualToValue",
-						"type": "((itemValue: string, value: string) => boolean) | undefined",
-						"optional": true,
-						"description": "Custom comparison logic used to determine if a select item value matches the current selected value. Useful when item values are objects without matching referentially.\nDefaults to `Object.is` comparison.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "items",
-						"type": "SelectItemsProp | undefined",
-						"optional": true,
-						"description": "Data structure of the items rendered in the select popup.\nWhen specified, `<Select.Value>` renders the label of the selected item instead of the raw value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ value: SelectValue; open: boolean; disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'data-open',
+						description: 'Present when the popup is open.'
 					}
 				]
 			},
 			{
-				"name": "Arrow",
-				"heading": "Select.Arrow",
-				"description": "Displays an element positioned against the select popup anchor. Renders a `<div>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+				name: 'Trigger',
+				heading: 'NavigationMenu.Trigger',
+				description:
+					'Opens the navigation menu popup when hovered or clicked, revealing the associated content. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the select popup is closed."
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the select popup is open."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the trigger is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			},
 			{
-				"name": "Backdrop",
-				"heading": "Select.Backdrop",
-				"description": "An overlay displayed beneath the select popup. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Viewport',
+				heading: 'NavigationMenu.Viewport',
+				description:
+					"The clipping viewport of the navigation menu's current content. Renders a `<div>` element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the select is closed."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the select is open."
-					}
-				]
-			},
-			{
-				"name": "Group",
-				"heading": "Select.Group",
-				"description": "Groups related select items with the corresponding label. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "GroupLabel",
-				"heading": "Select.GroupLabel",
-				"description": "An accessible label that is automatically associated with its parent group. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Icon",
-				"heading": "Select.Icon",
-				"description": "An icon that indicates that the trigger button opens a select popup. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Item",
-				"heading": "Select.Item",
-				"description": "An individual option in the select popup. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "value",
-						"type": "string",
-						"optional": false,
-						"description": "Controlled value.",
-						"defaultValue": "null"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ selected: boolean; highlighted: boolean; disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the select item is disabled."
-					},
-					{
-						"name": "data-highlighted",
-						"description": "Present when the select item is highlighted."
-					},
-					{
-						"name": "data-selected",
-						"description": "Present when the select item is selected."
-					}
-				]
-			},
-			{
-				"name": "ItemIndicator",
-				"heading": "Select.ItemIndicator",
-				"description": "Indicates whether the select item is selected. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					},
-					{
-						"name": "data-selected",
-						"description": "Present when the item is selected."
-					}
-				]
-			},
-			{
-				"name": "ItemText",
-				"heading": "Select.ItemText",
-				"description": "A text label of the select item. Renders a `<div>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-highlighted",
-						"description": "Present when the item is highlighted."
-					},
-					{
-						"name": "data-select-item-text",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-selected",
-						"description": "Present when the item is selected."
-					}
-				]
-			},
-			{
-				"name": "Label",
-				"heading": "Select.Label",
-				"description": "An accessible label that is automatically associated with the select trigger. Renders a `<div>` element.",
-				"extendsNote": "Extends label HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					}
-				]
-			},
-			{
-				"name": "List",
-				"heading": "Select.List",
-				"description": "A container for the select items. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					}
-				]
-			},
-			{
-				"name": "Popup",
-				"heading": "Select.Popup",
-				"description": "A container for the select list. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the select is closed."
-					},
-					{
-						"name": "data-ending-style",
-						"description": "Present when the select is animating out."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the select is open."
-					},
-					{
-						"name": "data-starting-style",
-						"description": "Present when the select begins animating in."
-					}
-				]
-			},
-			{
-				"name": "Portal",
-				"heading": "Select.Portal",
-				"description": "A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.",
-				"extendsNote": "",
-				"props": [
-					{
-						"name": "container",
-						"type": "HTMLElement | string | null",
-						"optional": true,
-						"description": "A parent element to render the portal element into.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Positioner",
-				"heading": "Select.Positioner",
-				"description": "Positions the select popup. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "side",
-						"type": "fs =",
-						"optional": true,
-						"description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
-						"defaultValue": "'bottom'"
-					},
-					{
-						"name": "align",
-						"type": ": HTM",
-						"optional": true,
-						"description": "How to align the popup relative to the specified side.",
-						"defaultValue": "'center'"
-					},
-					{
-						"name": "sideOffset",
-						"type": "popu",
-						"optional": true,
-						"description": "Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "alignOffset",
-						"type": "null;",
-						"optional": true,
-						"description": "Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "collisionPadding",
-						"type": "nt | null; list: HTMLElement | null;",
-						"optional": true,
-						"description": "Additional space to maintain from the edge of the collision boundary.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "collisionBoundary",
-						"type": "ull; }; export",
-						"optional": true,
-						"description": "An element or a rectangle that delimits the area that the popup is confined to.",
-						"defaultValue": "'clipping-ancestors'"
-					},
-					{
-						"name": "collisionAvoidance",
-						"type": "readonly value: S",
-						"optional": true,
-						"description": "Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "arrowPadding",
-						"type": "lue(va",
-						"optional": true,
-						"description": "Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "sticky",
-						"type": "alue, e",
-						"optional": true,
-						"description": "Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "positionMethod",
-						"type": "ChangeReason): voi",
-						"optional": true,
-						"description": "Maps to Floating UI strategy (`absolute` | `fixed`).",
-						"defaultValue": "'absolute'"
-					},
-					{
-						"name": "strategy",
-						"type": ": string, label: s",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "anchor",
-						"type": "| null): void; readonly items:",
-						"optional": true,
-						"description": "Override the positioning anchor (element or virtual element).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disableAnchorTracking",
-						"type": "d(id: s",
-						"optional": true,
-						"description": "When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "alignItemWithTrigger",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the positioner overlaps the trigger so the selected item's text is aligned with the trigger's value text. This only applies to mouse input and is automatically disabled if there is not enough space.",
-						"defaultValue": "true"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the select popup is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the select popup is open."
-					}
-				]
-			},
-			{
-				"name": "ScrollDownArrow",
-				"heading": "Select.ScrollDownArrow",
-				"description": "An element that scrolls the select popup down when hovered. Does not render when using touch input. Renders a `<div>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-direction",
-						"description": "Indicates the direction of the scroll arrow."
-					},
-					{
-						"name": "data-hidden",
-						"description": "Present on the element when applicable."
-					}
-				]
-			},
-			{
-				"name": "ScrollUpArrow",
-				"heading": "Select.ScrollUpArrow",
-				"description": "An element that scrolls the select popup up when hovered. Does not render when using touch input. Renders a `<div>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-direction",
-						"description": "Indicates the direction of the scroll arrow."
-					},
-					{
-						"name": "data-hidden",
-						"description": "Present on the element when applicable."
-					}
-				]
-			},
-			{
-				"name": "Separator",
-				"heading": "Select.Separator",
-				"description": "A visual separator between items or groups. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [],
-				"dataAttributes": []
-			},
-			{
-				"name": "Trigger",
-				"heading": "Select.Trigger",
-				"description": "A button that opens the select popup. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the select is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					},
-					{
-						"name": "data-readonly",
-						"description": "Present when the select is readonly."
-					}
-				]
-			},
-			{
-				"name": "Value",
-				"heading": "Select.Value",
-				"description": "A text label of the currently selected item. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "placeholder",
-						"type": "string",
-						"optional": true,
-						"description": "The placeholder value to display when no value is selected.\nThis is overridden by `children` if specified, or by a null item's label in `items`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[SelectValue]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-placeholder",
-						"description": "Present when the select doesn't have a value."
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			}
 		]
 	},
-	"separator": {
-		"slug": "separator",
-		"exportName": "Separator",
-		"kind": "single",
-		"parts": [
+	'number-field': {
+		slug: 'number-field',
+		exportName: 'NumberField',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Separator",
-				"heading": "Separator",
-				"description": "A separator element accessible to screen readers. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'NumberField.Root',
+				description:
+					'Groups all parts of the number field and manages its state. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "orientation",
-						"type": "SeparatorOrientation",
-						"optional": true,
-						"description": "The orientation of the separator.",
-						"defaultValue": "'horizontal'"
+						name: 'value',
+						type: 'number | null | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultValue',
+						type: 'number | null',
+						optional: true,
+						description: 'Uncontrolled initial value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'onValueChange',
+						type: '((value: number | null, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'onValueCommitted',
+						type: '((value: number | null, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Called when the value is committed (blur, Enter, scrub end).',
+						defaultValue: '—'
+					},
+					{
+						name: 'min',
+						type: 'number | undefined',
+						optional: true,
+						description: 'The minimum value of the input element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'max',
+						type: 'number | undefined',
+						optional: true,
+						description: 'The maximum value of the input element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'step',
+						type: 'number',
+						optional: true,
+						description:
+							'Amount to increment and decrement with the buttons and arrow keys, or to scrub with pointer movement in the scrub area.\nTo always enable step validation on form submission, specify the `min` prop explicitly in conjunction with this prop.\nSpecify `step="any"` to always disable step validation; interactive stepping then uses a base amount of `1`, while the alt and shift keys still step by `smallStep` and `largeStep`.',
+						defaultValue: '1'
+					},
+					{
+						name: 'smallStep',
+						type: 'number',
+						optional: true,
+						description: 'Step used with Alt.',
+						defaultValue: '1'
+					},
+					{
+						name: 'largeStep',
+						type: 'number',
+						optional: true,
+						description: 'Step used with Shift.',
+						defaultValue: '10'
+					},
+					{
+						name: 'allowOutOfRange',
+						type: 'boolean',
+						optional: true,
+						description: 'When true, skip min/max clamping.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'snapOnStep',
+						type: 'boolean',
+						optional: true,
+						description: 'When true, snap to step from min.',
+						defaultValue: 'true'
+					},
+					{
+						name: 'allowWheelScrub',
+						type: 'boolean',
+						optional: true,
+						description: 'When true, focused input responds to mouse wheel.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'locale',
+						type: 'Intl.LocalesArgument | undefined',
+						optional: true,
+						description: "The locale of the input element.\nDefaults to the user's runtime locale.",
+						defaultValue: '—'
+					},
+					{
+						name: 'format',
+						type: 'Intl.NumberFormatOptions | undefined',
+						optional: true,
+						description: 'Options to format the input value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'readOnly',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the user should be unable to change the field value.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'name',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Identifies the field when a form is submitted.',
+						defaultValue: '—'
+					},
+					{
+						name: 'form',
+						type: 'string | undefined',
+						optional: true,
+						description:
+							'Identifies the form that owns the hidden input.\nUseful when the number field is rendered outside the form.',
+						defaultValue: '—'
+					},
+					{
+						name: 'required',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the user must enter a value before submitting a form.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ value: number | null; disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the separator."
+						name: 'data-disabled',
+						description: 'Present when the number field is disabled.'
+					},
+					{
+						name: 'data-readonly',
+						description: 'Present when the number field is readonly.'
+					},
+					{
+						name: 'data-scrubbing',
+						description: 'Present while scrubbing.'
+					}
+				]
+			},
+			{
+				name: 'Decrement',
+				heading: 'NumberField.Decrement',
+				description:
+					'A stepper button that decreases the field value when clicked. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the number field is disabled.'
+					}
+				]
+			},
+			{
+				name: 'Group',
+				heading: 'NumberField.Group',
+				description:
+					'Groups the input with the increment and decrement buttons. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the number field is disabled.'
+					}
+				]
+			},
+			{
+				name: 'Increment',
+				heading: 'NumberField.Increment',
+				description:
+					'A stepper button that increases the field value when clicked. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the number field is disabled.'
+					}
+				]
+			},
+			{
+				name: 'Input',
+				heading: 'NumberField.Input',
+				description: 'The native input control in the number field. Renders an `<input>` element.',
+				extendsNote: 'Extends input HTML attributes.',
+				props: [
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'readOnly',
+						type: 'boolean',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the number field is disabled.'
+					},
+					{
+						name: 'data-readonly',
+						description: 'Present when the number field is readonly.'
+					}
+				]
+			},
+			{
+				name: 'ScrubArea',
+				heading: 'NumberField.ScrubArea',
+				description:
+					'An interactive area where the user can click and drag to change the field value. Renders a `<span>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'pixelSensitivity',
+						type: 'number',
+						optional: true,
+						description:
+							'Determines how many pixels the cursor must move before the value changes.\nA higher value will make scrubbing less sensitive.',
+						defaultValue: '2'
+					},
+					{
+						name: 'direction',
+						type: "'horizontal' | 'vertical'",
+						optional: true,
+						description: 'Cursor movement direction.',
+						defaultValue: "'horizontal'"
+					},
+					{
+						name: 'teleportDistance',
+						type: 'number | undefined',
+						optional: true,
+						description:
+							'Reset scrub origin when pointer travels farther than this distance from the start point.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the number field is disabled.'
+					},
+					{
+						name: 'data-scrubbing',
+						description: 'Present while scrubbing.'
+					}
+				]
+			},
+			{
+				name: 'ScrubAreaCursor',
+				heading: 'NumberField.ScrubAreaCursor',
+				description:
+					'A custom element to display instead of the native cursor while using the scrub area. Renders a `<span>` element. This component uses the [Pointer Lock API](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_Lock_API), which may prompt the browser to display a related notification. It is disabled in Safari to avoid a layout shift that this notification causes there.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-scrubbing',
+						description: 'Present while scrubbing.'
 					}
 				]
 			}
 		]
 	},
-	"slider": {
-		"slug": "slider",
-		"exportName": "Slider",
-		"kind": "compound",
-		"parts": [
+	'otp-field': {
+		slug: 'otp-field',
+		exportName: 'OTPField',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "Slider.Root",
-				"description": "Groups all parts of the slider. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'OTPField.Root',
+				description:
+					'Groups all OTP field parts and manages their state. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "value",
-						"type": "SliderValue | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'length',
+						type: 'number',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultValue",
-						"type": "SliderValue",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "—"
+						name: 'value',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "min",
-						"type": "number",
-						"optional": true,
-						"description": "The minimum allowed value of the slider.\nShould not be equal to max.",
-						"defaultValue": "0"
+						name: 'defaultValue',
+						type: 'string',
+						optional: true,
+						description: 'Uncontrolled initial value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "max",
-						"type": "number",
-						"optional": true,
-						"description": "The maximum allowed value of the slider.\nShould not be equal to min.",
-						"defaultValue": "100"
+						name: 'onValueChange',
+						type: '((value: string, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "step",
-						"type": "number",
-						"optional": true,
-						"description": "The granularity with which the slider can step through values. (A \"discrete\" slider.)\nThe `min` prop serves as the origin for the valid values.\nWe recommend (max - min) to be evenly divisible by the step.",
-						"defaultValue": "1"
+						name: 'onComplete',
+						type: '((value: string) => void) | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "orientation",
-						"type": "SliderOrientation",
-						"optional": true,
-						"description": "The component orientation.",
-						"defaultValue": "'horizontal'"
+						name: 'type',
+						type: "'text' | 'password'",
+						optional: true,
+						description: 'Native control type when rendering a native element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "name",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Identifies the field when a form is submitted.",
-						"defaultValue": "—"
+						name: 'pattern',
+						type: 'string | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "format",
-						"type": "Intl.NumberFormatOptions | undefined",
-						"optional": true,
-						"description": "Options to format the value.",
-						"defaultValue": "—"
+						name: 'autoSubmit',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether to submit the owning form when the OTP becomes complete.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "locale",
-						"type": "Intl.LocalesArgument | undefined",
-						"optional": true,
-						"description": "The locale used by `Intl.NumberFormat` when formatting the value.\nDefaults to the user's runtime locale.",
-						"defaultValue": "—"
+						name: 'mask',
+						type: 'boolean | string',
+						optional: true,
+						description:
+							'When true, inputs use `type="password"`. A string sets a display mask character via CSS hooks.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "onValueChange",
-						"type": "((value: SliderValue, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
+						name: 'validationType',
+						type: "'numeric' | 'alphanumeric' | 'none'",
+						optional: true,
+						description: 'Built-in character validation. Overrides default digit-only when set.',
+						defaultValue: "'numeric'"
 					},
 					{
-						"name": "onValueCommitted",
-						"type": "((value: SliderValue, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Called when the value is committed (pointer up / key up).",
-						"defaultValue": "—"
+						name: 'normalizeValue',
+						type: '((value: string) => string) | undefined',
+						optional: true,
+						description:
+							'Function that normalizes the OTP value after whitespace and `validationType` filtering.\nIt runs whenever OTP Field normalizes a value, including initial/default values, controlled values, and user edits. The returned value is filtered by `validationType` again, then clamped to `length`.\nIt should be idempotent because OTP Field may normalize the same value more than once while handling edits, storing state, and rendering controlled or uncontrolled values. Non-idempotent normalizers can compound across those normalization passes. Characters rejected while normalizing typed or pasted text are reported through `onValueInvalid`.',
+						defaultValue: '—'
 					},
 					{
-						"name": "largeStep",
-						"type": "number",
-						"optional": true,
-						"description": "Step used with Page Up/Down.",
-						"defaultValue": "10"
+						name: 'onValueInvalid',
+						type: "| ((details: { value: string; reason: 'pattern' | 'validation-type' }) => void) | undefined",
+						optional: true,
+						description:
+							'Callback fired when entered text contains characters that are rejected by validation or normalization before the OTP value updates. The `value` argument is the attempted user-entered string before normalization.',
+						defaultValue: '—'
 					},
 					{
-						"name": "minStepsBetweenValues",
-						"type": "number",
-						"optional": true,
-						"description": "Minimum steps between adjacent thumbs in a range.",
-						"defaultValue": "0"
+						name: 'readOnly',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the user should be unable to change the field value.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "thumbAlignment",
-						"type": "'center' | 'edge' | 'edge-client-only'",
-						"optional": true,
-						"description": "How thumbs align to the control edge.",
-						"defaultValue": "'center'"
+						name: 'required',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the user must enter a value before submitting a form.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "thumbCollisionBehavior",
-						"type": "'push' | 'swap' | 'none'",
-						"optional": true,
-						"description": "Behavior when thumbs collide.",
-						"defaultValue": "'none'"
+						name: 'form',
+						type: 'string | undefined',
+						optional: true,
+						description:
+							"A string specifying the `form` element with which the hidden input is associated.\nThis string's value must match the id of a `form` element in the same document.",
+						defaultValue: '—'
 					},
 					{
-						"name": "form",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Identifies the form that owns the slider inputs.\nUseful when the slider is rendered outside the form.",
-						"defaultValue": "—"
+						name: 'autoFocus',
+						type: 'boolean',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'name',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Identifies the field when a form is submitted.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ value: string; disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the slider is disabled."
-					},
-					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the slider."
-					},
-					{
-						"name": "data-thumb-alignment",
-						"description": "Present on the element when applicable."
+						name: 'data-disabled',
+						description: 'Present when the OTP field is disabled.'
 					}
 				]
 			},
 			{
-				"name": "Control",
-				"heading": "Slider.Control",
-				"description": "The clickable, interactive part of the slider. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Input',
+				heading: 'OTPField.Input',
+				description: 'An individual OTP character input. Renders an `<input>` element.',
+				extendsNote: 'Extends input HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the slider is disabled."
+						name: 'index',
+						type: 'number | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the slider."
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the OTP field is disabled.'
+					},
+					{
+						name: 'data-index',
+						description: 'Index of the item within a collection.'
+					},
+					{
+						name: 'data-mask',
+						description: 'Present on the element when applicable.'
+					},
+					{
+						name: 'data-readonly',
+						description: 'Present when the OTP field is readonly.'
 					}
 				]
 			},
 			{
-				"name": "Indicator",
-				"heading": "Slider.Indicator",
-				"description": "Visualizes the current value of the slider. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Separator',
+				heading: 'OTPField.Separator',
+				description: 'A separator element accessible to screen readers. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'orientation',
+						type: "'horizontal' | 'vertical'",
+						optional: true,
+						description: 'The orientation of the separator.',
+						defaultValue: "'horizontal'"
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the slider is disabled."
-					},
-					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the slider."
-					}
-				]
-			},
-			{
-				"name": "Label",
-				"heading": "Slider.Label",
-				"description": "An accessible label that is automatically associated with the slider thumbs. Renders a `<div>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					}
-				]
-			},
-			{
-				"name": "Thumb",
-				"heading": "Slider.Thumb",
-				"description": "The draggable part of the slider at the tip of the indicator. Renders a `<div>` element and a nested `<input type=\"range\">`.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "index",
-						"type": "number | undefined",
-						"optional": true,
-						"description": "Index into the value array for range sliders (recommended for SSR).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "getAriaLabel",
-						"type": "((index: number) => string) | undefined",
-						"optional": true,
-						"description": "A function which returns a string value for the [`aria-label`](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-label) attribute of the `input`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "getAriaValueText",
-						"type": "((formattedValue: string, value: number, index: number) => string) | undefined",
-						"optional": true,
-						"description": "A function which returns a string value for the [`aria-valuetext`](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-valuetext) attribute of the `input`.\nThis is important for screen reader users.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the slider is disabled."
-					},
-					{
-						"name": "data-index",
-						"description": "Indicates the index of the thumb in range sliders."
-					},
-					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the slider."
-					}
-				]
-			},
-			{
-				"name": "Track",
-				"heading": "Slider.Track",
-				"description": "Contains the slider indicator and represents the entire range of the slider. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the slider is disabled."
-					},
-					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the slider."
-					}
-				]
-			},
-			{
-				"name": "Value",
-				"heading": "Slider.Value",
-				"description": "Displays the current value of the slider as text. Renders an `<output>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet<[formattedValue: string, value: SliderValue]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the slider is disabled."
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the separator.'
 					}
 				]
 			}
 		]
 	},
-	"switch": {
-		"slug": "switch",
-		"exportName": "Switch",
-		"kind": "compound",
-		"parts": [
+	popover: {
+		slug: 'popover',
+		exportName: 'Popover',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "Switch.Root",
-				"description": "Represents the switch itself. Renders a `<span>` element and a hidden `<input>` beside.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'Popover.Root',
+				description: "Groups all parts of the popover. Doesn't render its own HTML element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "checked",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Controlled checked state.",
-						"defaultValue": "—"
+						name: 'open',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Whether the component is open (controlled).',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultChecked",
-						"type": "boolean",
-						"optional": true,
-						"description": "Uncontrolled initial checked state.",
-						"defaultValue": "false"
+						name: 'defaultOpen',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the component is initially open (uncontrolled).',
+						defaultValue: 'false'
 					},
 					{
-						"name": "onCheckedChange",
-						"type": "((checked: boolean, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the checked state changes.",
-						"defaultValue": "—"
+						name: 'onOpenChange',
+						type: '((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the open state changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'onOpenChangeComplete',
+						type: '((open: boolean) => void) | undefined',
+						optional: true,
+						description:
+							'Event handler called after any animations complete when the popover is opened or closed.',
+						defaultValue: '—'
 					},
 					{
-						"name": "required",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the user must activate the switch before submitting a form.",
-						"defaultValue": "false"
+						name: 'openOnHover',
+						type: 'boolean',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "name",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Identifies the field when a form is submitted.",
-						"defaultValue": "—"
+						name: 'delay',
+						type: 'number',
+						optional: true,
+						description: 'Open delay when `openOnHover` is set (ms).',
+						defaultValue: '0'
 					},
 					{
-						"name": "value",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'closeDelay',
+						type: 'number',
+						optional: true,
+						description: 'Close delay when leaving under hover (ms).',
+						defaultValue: '0'
 					},
 					{
-						"name": "children",
-						"type": "Snippet<[{ checked: boolean; disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'modal',
+						type: 'PopoverModal',
+						optional: true,
+						description:
+							"Whether the popover enters a modal state when open. - `true`: document scroll locked (except hover-open), outside interaction limited - `false`: no scroll lock - `'trap-focus'`: focus trap without scroll lock",
+						defaultValue: 'false'
+					},
+					{
+						name: 'handle',
+						type: 'PopoverHandle | undefined',
+						optional: true,
+						description: 'Imperative handle from .',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ open: boolean; payload: unknown }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-checked",
-						"description": "Present when the switch is checked."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the switch is disabled."
-					},
-					{
-						"name": "data-unchecked",
-						"description": "Present when the switch is not checked."
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			},
 			{
-				"name": "Thumb",
-				"heading": "Switch.Thumb",
-				"description": "The movable part of the switch that indicates whether the switch is on or off. Renders a `<span>`.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+				name: 'Arrow',
+				heading: 'Popover.Arrow',
+				description:
+					'Displays an element positioned against the popover anchor. Renders a `<div>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-checked",
-						"description": "Present when the switch is checked."
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
 					},
 					{
-						"name": "data-disabled",
-						"description": "Present when the switch is disabled."
-					},
-					{
-						"name": "data-unchecked",
-						"description": "Present when the switch is not checked."
-					}
-				]
-			}
-		]
-	},
-	"tabs": {
-		"slug": "tabs",
-		"exportName": "Tabs",
-		"kind": "compound",
-		"parts": [
-			{
-				"name": "Root",
-				"heading": "Tabs.Root",
-				"description": "Groups the tabs and the corresponding panels. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "value",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "defaultValue",
-						"type": "string",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "onValueChange",
-						"type": "((value: string) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "orientation",
-						"type": "TabsOrientation",
-						"optional": true,
-						"description": "The component orientation (layout flow direction).",
-						"defaultValue": "'horizontal'"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ value: string; orientation: TabsOrientation }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the tabs."
+						name: 'data-open',
+						description: 'Present when the popup is open.'
 					}
 				]
 			},
 			{
-				"name": "Indicator",
-				"heading": "Tabs.Indicator",
-				"description": "A visual indicator that can be styled to match the position of the currently active tab. Renders a `<span>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+				name: 'Backdrop',
+				heading: 'Popover.Backdrop',
+				description: 'An overlay displayed beneath the popover. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the tabs."
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
+					},
+					{
+						name: 'data-ending-style',
+						description: 'Present when the popup is animating out.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the popup is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the popup begins animating in.'
 					}
 				]
 			},
 			{
-				"name": "List",
-				"heading": "Tabs.List",
-				"description": "Groups the individual tab buttons. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Close',
+				heading: 'Popover.Close',
+				description: 'A button that closes the popover. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
 					{
-						"name": "activateOnFocus",
-						"type": "boolean",
-						"optional": true,
-						"description": "Activate the focused tab.",
-						"defaultValue": "false"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "loopFocus",
-						"type": "boolean",
-						"optional": true,
-						"description": "Loop arrow-key focus at the ends.",
-						"defaultValue": "true"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			},
+			{
+				name: 'Description',
+				heading: 'Popover.Description',
+				description:
+					'A paragraph with additional information about the popover. Renders a `<p>` element.',
+				extendsNote: 'Extends paragraph HTML attributes.',
+				props: [
 					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the tabs."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Popup',
+				heading: 'Popover.Popup',
+				description: 'A container for the popover contents. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'initialFocus',
+						type: 'FocusTarget',
+						optional: true,
+						description:
+							'Determines the element to focus when the popover is opened.\nBy default, focus moves to the first tabbable element inside the popup, except when the popover is opened by touch — then the popup itself is focused to avoid opening the virtual keyboard. `false`: Do not move focus.`true`: Move focus based on the default behavior (first tabbable element or popup).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, `null` to fall back to the default behavior, or `false`/`undefined` to do nothing.',
+						defaultValue: '—'
+					},
+					{
+						name: 'finalFocus',
+						type: 'FocusTarget',
+						optional: true,
+						description:
+							'Determines the element to focus when the popover is closed. `false`: Do not move focus.`true`: Move focus based on the default behavior (trigger or previously focused element).`RefObject`: Move focus to the ref element.`function`: Called with the interaction type (`mouse`, `touch`, `pen`, or `keyboard`).\nReturn an element to focus, `true` to use the default behavior, `null` to fall back to the default behavior, or `false`/`undefined` to do nothing.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
+					},
+					{
+						name: 'data-ending-style',
+						description: 'Present when the popup is animating out.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the popup is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the popup begins animating in.'
 					}
 				]
 			},
 			{
-				"name": "Panel",
-				"heading": "Tabs.Panel",
-				"description": "A panel displayed when the corresponding tab is active. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Portal',
+				heading: 'Popover.Portal',
+				description:
+					'A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.',
+				extendsNote: '',
+				props: [
 					{
-						"name": "value",
-						"type": "string",
-						"optional": false,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'container',
+						type: 'HTMLElement | string | null',
+						optional: true,
+						description: 'A parent element to render the portal element into.',
+						defaultValue: '—'
 					},
 					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "Keep the panel in the DOM when inactive.",
-						"defaultValue": "false"
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether to keep the portal mounted in the DOM while the popup is hidden.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: []
+			},
+			{
+				name: 'Positioner',
+				heading: 'Popover.Positioner',
+				description: 'Positions the popover against the trigger. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the tabs."
+						name: 'side',
+						type: 'ly o',
+						optional: true,
+						description:
+							'Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.',
+						defaultValue: "'bottom'"
 					},
 					{
-						"name": "data-selected",
-						"description": "Present when the item is selected."
+						name: 'align',
+						type: 'n; s',
+						optional: true,
+						description: 'How to align the popup relative to the specified side.',
+						defaultValue: "'center'"
+					},
+					{
+						name: 'sideOffset',
+						type: 'lean,',
+						optional: true,
+						description:
+							'Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'alignOffset',
+						type: 'eReaso',
+						optional: true,
+						description:
+							'Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'collisionPadding',
+						type: 'erDelay(reason: OpenChangeReason): voi',
+						optional: true,
+						description: 'Additional space to maintain from the edge of the collision boundary.',
+						defaultValue: '5'
+					},
+					{
+						name: 'collisionBoundary',
+						type: '(reason: OpenCh',
+						optional: true,
+						description:
+							'An element or a rectangle that delimits the area that the popup is confined to.',
+						defaultValue: "'clipping-ancestors'"
+					},
+					{
+						name: 'collisionAvoidance',
+						type: 'elHover(): void;',
+						optional: true,
+						description:
+							"Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
+						defaultValue: '—'
+					},
+					{
+						name: 'arrowPadding',
+						type: 'er: bo',
+						optional: true,
+						description:
+							'Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.',
+						defaultValue: '5'
+					},
+					{
+						name: 'sticky',
+						type: 'only de',
+						optional: true,
+						description:
+							'Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'positionMethod',
+						type: 'ly lastOpenChangeR',
+						optional: true,
+						description: 'Maps to Floating UI strategy (`absolute` | `fixed`).',
+						defaultValue: "'absolute'"
+					},
+					{
+						name: 'strategy',
+						type: 'descriptionId: str',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'anchor',
+						type: 'eturnType<typeof createPresence',
+						optional: true,
+						description: 'Override the positioning anchor (element or virtual element).',
+						defaultValue: '—'
+					},
+					{
+						name: 'disableAnchorTracking',
+						type: 'olean,',
+						optional: true,
+						description:
+							'When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the popup is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the popup is open.'
 					}
 				]
 			},
 			{
-				"name": "Tab",
-				"heading": "Tabs.Tab",
-				"description": "An individual interactive tab button that toggles the corresponding panel. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
+				name: 'Title',
+				heading: 'Popover.Title',
+				description: 'A heading that labels the popover. Renders an `<h2>` element.',
+				extendsNote: 'Extends heading HTML attributes.',
+				props: [
 					{
-						"name": "value",
-						"type": "string",
-						"optional": false,
-						"description": "Controlled value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ selected: boolean; disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
-					{
-						"name": "data-disabled",
-						"description": "Present when the tab is disabled."
-					},
-					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the tabs."
-					},
-					{
-						"name": "data-selected",
-						"description": "Present when the item is selected."
-					}
-				]
-			}
-		]
-	},
-	"toast": {
-		"slug": "toast",
-		"exportName": "Toast",
-		"kind": "compound",
-		"parts": [
+				dataAttributes: []
+			},
 			{
-				"name": "Root",
-				"heading": "Toast.Root",
-				"description": "Groups all parts of an individual toast. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Trigger',
+				heading: 'Popover.Trigger',
+				description: 'A button that opens the popover. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
 					{
-						"name": "toast",
-						"type": "ToastData",
-						"optional": false,
-						"description": "",
-						"defaultValue": "—"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "swipeDirection",
-						"type": "ToastSwipeDirection | ToastSwipeDirection[] | undefined",
-						"optional": true,
-						"description": "Direction(s) in which the toast can be swiped to dismiss.",
-						"defaultValue": "['down', 'right']"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'id',
+						type: 'string | undefined',
+						optional: true,
+						description:
+							'ID of the trigger. In addition to being forwarded to the rendered element, it is also used to specify the active trigger for the popover in controlled mode (with the Popover.Root `triggerId` prop).',
+						defaultValue: '—'
+					},
+					{
+						name: 'handle',
+						type: 'PopoverHandle | undefined',
+						optional: true,
+						description: 'Same handle as Root — enables triggers outside the Root tree.',
+						defaultValue: '—'
+					},
+					{
+						name: 'payload',
+						type: 'unknown',
+						optional: true,
+						description: 'Optional payload associated when opening via this trigger.',
+						defaultValue: '—'
+					},
+					{
+						name: 'openOnHover',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the popover should also open when the trigger is hovered.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-ending-style",
-						"description": "Present when the toast is animating out."
+						name: 'data-disabled',
+						description: 'Present when the trigger is disabled.'
 					},
 					{
-						"name": "data-expanded",
-						"description": "Present when the toast is expanded in the viewport."
-					},
-					{
-						"name": "data-limited",
-						"description": "Present when the toast was limited because the toast limit was exceeded."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
-					},
-					{
-						"name": "data-starting-style",
-						"description": "Present when the toast begins animating in."
-					},
-					{
-						"name": "data-swipe-direction",
-						"description": "The direction the toast was swiped."
-					},
-					{
-						"name": "data-swiping",
-						"description": "Present when the toast is being swiped."
-					},
-					{
-						"name": "data-type",
-						"description": "The type of the toast."
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			},
 			{
-				"name": "Provider",
-				"heading": "Toast.Provider",
-				"description": "Provides a context for creating and managing toasts.",
-				"extendsNote": "",
-				"props": [
+				name: 'Viewport',
+				heading: 'Popover.Viewport',
+				description:
+					'A viewport for displaying content transitions. This component is only required if one popup can be opened by multiple triggers, its content changes based on the trigger, and switching between them is animated. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "toaster",
-						"type": "ToastManager | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
 					},
 					{
-						"name": "timeout",
-						"type": "number | undefined",
-						"optional": true,
-						"description": "The default amount of time (in ms) before a toast is auto dismissed.\nA value of `0` will prevent the toast from being dismissed automatically.",
-						"defaultValue": "5000"
-					},
-					{
-						"name": "limit",
-						"type": "number | undefined",
-						"optional": true,
-						"description": "The maximum number of toasts that can be displayed at once.\nWhen the limit is exceeded, the oldest toasts are marked as `limited` (via the `data-limited`\nattribute) rather than removed, so they can be hidden or animated out.",
-						"defaultValue": "3"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Action",
-				"heading": "Toast.Action",
-				"description": "Performs an action when clicked. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
+				dataAttributes: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Arrow",
-				"heading": "Toast.Arrow",
-				"description": "Displays an element positioned against the toast anchor. Renders a `<div>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-anchored",
-						"description": "Present on the element when applicable."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-side",
-						"description": "Indicates which side the toast is positioned relative to the anchor."
-					}
-				]
-			},
-			{
-				"name": "Close",
-				"heading": "Toast.Close",
-				"description": "Closes the toast when clicked. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Content",
-				"heading": "Toast.Content",
-				"description": "A container for the contents of a toast. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-behind",
-						"description": "Present when the toast is behind the frontmost toast in the stack."
-					},
-					{
-						"name": "data-expanded",
-						"description": "Present when the toast viewport is expanded."
-					}
-				]
-			},
-			{
-				"name": "Description",
-				"heading": "Toast.Description",
-				"description": "A description that describes the toast. Can be used as the default message for the toast when no title is provided. Renders a `<p>` element.",
-				"extendsNote": "Extends paragraph HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-type",
-						"description": "The type of the toast."
-					}
-				]
-			},
-			{
-				"name": "Portal",
-				"heading": "Toast.Portal",
-				"description": "A portal element that moves the viewport to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.",
-				"extendsNote": "",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Positioner",
-				"heading": "Toast.Positioner",
-				"description": "Positions the toast against the anchor. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "side",
-						"type": "t<HT",
-						"optional": true,
-						"description": "Which side of the anchor element to align the toast against.\nMay automatically change to avoid collisions.",
-						"defaultValue": "'top'"
-					},
-					{
-						"name": "align",
-						"type": "s<HTM",
-						"optional": true,
-						"description": "How to align the popup relative to the specified side.",
-						"defaultValue": "'center'"
-					},
-					{
-						"name": "sideOffset",
-						"type": "hildre",
-						"optional": true,
-						"description": "Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "alignOffset",
-						"type": "?: Sni",
-						"optional": true,
-						"description": "Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "collisionPadding",
-						"type": "ToastSwipeDirection = 'up' | 'down' |",
-						"optional": true,
-						"description": "Additional space to maintain from the edge of the collision boundary.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "collisionBoundary",
-						"type": "rt type ToastRo",
-						"optional": true,
-						"description": "An element or a rectangle that delimits the area that the popup is confined to.",
-						"defaultValue": "'clipping-ancestors'"
-					},
-					{
-						"name": "collisionAvoidance",
-						"type": "butes<HTMLDivEleme",
-						"optional": true,
-						"description": "Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "arrowPadding",
-						"type": "{ to",
-						"optional": true,
-						"description": "Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "sticky",
-						"type": "ta; sw",
-						"optional": true,
-						"description": "Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "positionMethod",
-						"type": "?: Snippet; }; ex",
-						"optional": true,
-						"description": "Maps to Floating UI strategy (`absolute` | `fixed`).",
-						"defaultValue": "'absolute'"
-					},
-					{
-						"name": "strategy",
-						"type": "ppet; }; export t",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "anchor",
-						"type": "ildren?: Snippet; }; export ty",
-						"optional": true,
-						"description": "Override the positioning anchor (element or virtual element).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disableAnchorTracking",
-						"type": "ippet;",
-						"optional": true,
-						"description": "When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-anchored",
-						"description": "Present on the element when applicable."
-					},
-					{
-						"name": "data-side",
-						"description": "Indicates which side the toast is positioned relative to the trigger."
-					}
-				]
-			},
-			{
-				"name": "Title",
-				"heading": "Toast.Title",
-				"description": "A title that labels the toast. Renders an `<h2>` element.",
-				"extendsNote": "Extends heading HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-type",
-						"description": "The type of the toast."
-					}
-				]
-			},
-			{
-				"name": "Viewport",
-				"heading": "Toast.Viewport",
-				"description": "A container viewport for toasts. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-expanded",
-						"description": "Indicates toasts are expanded in the viewport."
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			}
 		]
 	},
-	"toggle": {
-		"slug": "toggle",
-		"exportName": "Toggle",
-		"kind": "single",
-		"parts": [
+	'preview-card': {
+		slug: 'preview-card',
+		exportName: 'PreviewCard',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Toggle",
-				"heading": "Toggle",
-				"description": "A two-state button that can be on or off. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'PreviewCard.Root',
+				description: "Groups all parts of the preview card. Doesn't render its own HTML element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "pressed",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Controlled pressed state.",
-						"defaultValue": "—"
+						name: 'open',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Whether the component is open (controlled).',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultPressed",
-						"type": "boolean",
-						"optional": true,
-						"description": "Uncontrolled initial pressed state.",
-						"defaultValue": "false"
+						name: 'defaultOpen',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the component is initially open (uncontrolled).',
+						defaultValue: 'false'
 					},
 					{
-						"name": "onPressedChange",
-						"type": "((pressed: boolean, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the pressed state changes.",
-						"defaultValue": "—"
+						name: 'onOpenChange',
+						type: '((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the open state changes.',
+						defaultValue: '—'
 					},
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'onOpenChangeComplete',
+						type: '((open: boolean) => void) | undefined',
+						optional: true,
+						description:
+							'Event handler called after any animations complete when the preview card is opened or closed.',
+						defaultValue: '—'
 					},
 					{
-						"name": "value",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
+						name: 'openDelay',
+						type: 'number',
+						optional: true,
+						description: '',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet<[{ pressed: boolean; disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'closeDelay',
+						type: 'number',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'handle',
+						type: 'PreviewCardHandle | undefined',
+						optional: true,
+						description: 'Imperative handle from .',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ open: boolean; payload: unknown }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the toggle button is disabled."
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
 					},
 					{
-						"name": "data-pressed",
-						"description": "Present when the toggle button is pressed."
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			},
 			{
-				"name": "ToggleGroup",
-				"heading": "ToggleGroup",
-				"description": "",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Arrow',
+				heading: 'PreviewCard.Arrow',
+				description:
+					'Displays an element positioned against the preview card anchor. Renders a `<div>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "value",
-						"type": "string[] | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "defaultValue",
-						"type": "string[]",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "onValueChange",
-						"type": "((value: string[], event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "multiple",
-						"type": "boolean",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "orientation",
-						"type": "ToggleGroupOrientation",
-						"optional": true,
-						"description": "",
-						"defaultValue": "'horizontal'"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ value: string[]; disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
+						name: 'data-closed',
+						description: 'Present when the preview card is closed.'
 					},
 					{
-						"name": "data-orientation",
-						"description": "The orientation of the component."
+						name: 'data-open',
+						description: 'Present when the preview card is open.'
+					}
+				]
+			},
+			{
+				name: 'Backdrop',
+				heading: 'PreviewCard.Backdrop',
+				description:
+					'A presentational overlay displayed beneath the popup. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the preview card is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the preview card is open.'
+					}
+				]
+			},
+			{
+				name: 'Popup',
+				heading: 'PreviewCard.Popup',
+				description: 'A container for the preview card contents. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the preview card is closed.'
+					},
+					{
+						name: 'data-ending-style',
+						description: 'Present when the preview card is animating out.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the preview card is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the preview card begins animating in.'
+					}
+				]
+			},
+			{
+				name: 'Portal',
+				heading: 'PreviewCard.Portal',
+				description:
+					'A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.',
+				extendsNote: '',
+				props: [
+					{
+						name: 'container',
+						type: 'HTMLElement | string | null',
+						optional: true,
+						description: 'A parent element to render the portal element into.',
+						defaultValue: '—'
+					},
+					{
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether to keep the portal mounted in the DOM while the popup is hidden.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Positioner',
+				heading: 'PreviewCard.Positioner',
+				description: 'Positions the popup against the trigger. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'side',
+						type: 'easo',
+						optional: true,
+						description:
+							'Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.',
+						defaultValue: "'bottom'"
+					},
+					{
+						name: 'align',
+						type: 'close',
+						optional: true,
+						description: 'How to align the popup relative to the specified side.',
+						defaultValue: "'center'"
+					},
+					{
+						name: 'sideOffset',
+						type: ': Open',
+						optional: true,
+						description:
+							'Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'alignOffset',
+						type: 'id; c',
+						optional: true,
+						description:
+							'Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'collisionPadding',
+						type: 'eadonly triggerId: string; readonly p',
+						optional: true,
+						description: 'Additional space to maintain from the edge of the collision boundary.',
+						defaultValue: '5'
+					},
+					{
+						name: 'collisionBoundary',
+						type: 'ly refs: Previe',
+						optional: true,
+						description:
+							'An element or a rectangle that delimits the area that the popup is confined to.',
+						defaultValue: "'clipping-ancestors'"
+					},
+					{
+						name: 'collisionAvoidance',
+						type: 'sence: ReturnType<',
+						optional: true,
+						description:
+							"Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
+						defaultValue: '—'
+					},
+					{
+						name: 'arrowPadding',
+						type: 'nce>;',
+						optional: true,
+						description:
+							'Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.',
+						defaultValue: '5'
+					},
+					{
+						name: 'sticky',
+						type: 'enDelay',
+						optional: true,
+						description:
+							'Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'positionMethod',
+						type: 'pe PreviewCardRoot',
+						optional: true,
+						description: 'Maps to Floating UI strategy (`absolute` | `fixed`).',
+						defaultValue: "'absolute'"
+					},
+					{
+						name: 'strategy',
+						type: 'Open?: boolean; o',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'anchor',
+						type: ') | undefined; onOpenChangeCom',
+						optional: true,
+						description: 'Override the positioning anchor (element or virtual element).',
+						defaultValue: '—'
+					},
+					{
+						name: 'disableAnchorTracking',
+						type: 'ippet<[',
+						optional: true,
+						description:
+							'When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the preview card is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the preview card is open.'
+					}
+				]
+			},
+			{
+				name: 'Trigger',
+				heading: 'PreviewCard.Trigger',
+				description: 'A link that opens the preview card. Renders an `<a>` element.',
+				extendsNote: 'Extends anchor HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'id',
+						type: 'string | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'handle',
+						type: 'PreviewCardHandle | undefined',
+						optional: true,
+						description: 'Same handle as Root — enables triggers outside the Root tree.',
+						defaultValue: '—'
+					},
+					{
+						name: 'payload',
+						type: 'unknown',
+						optional: true,
+						description: 'Optional payload associated when opening via this trigger.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Viewport',
+				heading: 'PreviewCard.Viewport',
+				description:
+					'A viewport for displaying content transitions. This component is only required if one popup can be opened by multiple triggers, its content changes based on the trigger, and switching between them is animated. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			}
 		]
 	},
-	"toolbar": {
-		"slug": "toolbar",
-		"exportName": "Toolbar",
-		"kind": "compound",
-		"parts": [
+	progress: {
+		slug: 'progress',
+		exportName: 'Progress',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "Toolbar.Root",
-				"description": "A container for grouping a set of controls, such as buttons, toggle groups, or menus. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'Progress.Root',
+				description:
+					'Groups all parts of the progress bar and provides the task completion status to screen readers. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "orientation",
-						"type": "ToolbarOrientation",
-						"optional": true,
-						"description": "The orientation of the toolbar.",
-						"defaultValue": "'horizontal'"
+						name: 'value',
+						type: 'number | null',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "loopFocus",
-						"type": "boolean",
-						"optional": true,
-						"description": "Loop arrow-key focus at the ends.",
-						"defaultValue": "true"
+						name: 'min',
+						type: 'number',
+						optional: true,
+						description: 'The minimum value.',
+						defaultValue: '0'
 					},
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
+						name: 'max',
+						type: 'number',
+						optional: true,
+						description: 'The maximum value.',
+						defaultValue: '100'
 					},
 					{
-						"name": "children",
-						"type": "Snippet<[{ orientation: ToolbarOrientation }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'format',
+						type: 'Intl.NumberFormatOptions | undefined',
+						optional: true,
+						description: 'Options to format the value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'getAriaValueText',
+						type: '| ((formattedValue: string | null, value: number | null) => string | undefined) | undefined',
+						optional: true,
+						description:
+							'Accepts a function which returns a string value that provides a human-readable text alternative for the current value of the progress bar.',
+						defaultValue: '—'
+					},
+					{
+						name: 'locale',
+						type: 'Intl.LocalesArgument | undefined',
+						optional: true,
+						description:
+							"The locale used by `Intl.NumberFormat` when formatting the value.\nDefaults to the user's runtime locale.\nWhen server rendering, `en-US` is used until hydration.",
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the toolbar is disabled."
+						name: 'data-complete',
+						description: 'Present when the progress has completed.'
 					},
 					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the toolbar."
+						name: 'data-indeterminate',
+						description: 'Present when the progress is in indeterminate state.'
+					},
+					{
+						name: 'data-progressing',
+						description: 'Present while the progress is progressing.'
 					}
 				]
 			},
 			{
-				"name": "Button",
-				"heading": "Toolbar.Button",
-				"description": "A button that can be used as-is or as a trigger for other components. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
+				name: 'Indicator',
+				heading: 'Progress.Indicator',
+				description: 'Visualizes the completion status of the task. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "focusableWhenDisabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control remains focusable when disabled.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "type",
-						"type": "'button' | 'submit' | 'reset' | undefined",
-						"optional": true,
-						"description": "Native control type when rendering a native element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ disabled: boolean }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the button is disabled."
+						name: 'data-complete',
+						description: 'Present when the progress has completed.'
 					},
 					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the toolbar."
+						name: 'data-indeterminate',
+						description: 'Present when the progress is in indeterminate state.'
+					},
+					{
+						name: 'data-progressing',
+						description: 'Present while the progress is progressing.'
 					}
 				]
 			},
 			{
-				"name": "Group",
-				"heading": "Toolbar.Group",
-				"description": "Groups several toolbar items or toggles. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Label',
+				heading: 'Progress.Label',
+				description: 'An accessible label for the progress bar. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the toolbar."
+						name: 'data-complete',
+						description: 'Present when the progress has completed.'
+					},
+					{
+						name: 'data-indeterminate',
+						description: 'Present when the progress is in indeterminate state.'
+					},
+					{
+						name: 'data-progressing',
+						description: 'Present while the progress is progressing.'
 					}
 				]
 			},
 			{
-				"name": "Input",
-				"heading": "Toolbar.Input",
-				"description": "A native input element that integrates with Toolbar keyboard navigation. Renders an `<input>` element.",
-				"extendsNote": "Extends input HTML attributes.",
-				"props": [
+				name: 'Track',
+				heading: 'Progress.Track',
+				description: 'Contains the progress bar indicator. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "focusableWhenDisabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control remains focusable when disabled.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "value",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "Controlled value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "defaultValue",
-						"type": "string",
-						"optional": true,
-						"description": "Uncontrolled initial value.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "onValueChange",
-						"type": "((value: string, event: Event) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the value changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-disabled",
-						"description": "Present when the input is disabled."
+						name: 'data-complete',
+						description: 'Present when the progress has completed.'
 					},
 					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the toolbar."
+						name: 'data-indeterminate',
+						description: 'Present when the progress is in indeterminate state.'
+					},
+					{
+						name: 'data-progressing',
+						description: 'Present while the progress is progressing.'
 					}
 				]
 			},
 			{
-				"name": "Link",
-				"heading": "Toolbar.Link",
-				"description": "A link component. Renders an `<a>` element.",
-				"extendsNote": "Extends anchor HTML attributes.",
-				"props": [
+				name: 'Value',
+				heading: 'Progress.Value',
+				description: 'A text element displaying the current value. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet<[formattedValue: string | null, value: number | null]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the toolbar."
-					}
-				]
-			},
-			{
-				"name": "Separator",
-				"heading": "Toolbar.Separator",
-				"description": "A separator element accessible to screen readers. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+						name: 'data-complete',
+						description: 'Present when the progress has completed.'
+					},
 					{
-						"name": "orientation",
-						"type": "ToolbarOrientation | undefined",
-						"optional": true,
-						"description": "The orientation of the separator. Defaults to the opposite of the toolbar's orientation, so a horizontal toolbar renders vertical separators.",
-						"defaultValue": "'horizontal'"
-					}
-				],
-				"dataAttributes": [
+						name: 'data-indeterminate',
+						description: 'Present when the progress is in indeterminate state.'
+					},
 					{
-						"name": "data-orientation",
-						"description": "Indicates the orientation of the separator, which is perpendicular to the toolbar."
+						name: 'data-progressing',
+						description: 'Present while the progress is progressing.'
 					}
 				]
 			}
 		]
 	},
-	"tooltip": {
-		"slug": "tooltip",
-		"exportName": "Tooltip",
-		"kind": "compound",
-		"parts": [
+	radio: {
+		slug: 'radio',
+		exportName: 'Radio',
+		kind: 'compound',
+		parts: [
 			{
-				"name": "Root",
-				"heading": "Tooltip.Root",
-				"description": "Groups all parts of the tooltip. Doesn't render its own HTML element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Root',
+				heading: 'Radio.Root',
+				description:
+					'Represents the radio button itself. Renders a `<span>` element and a hidden `<input>` beside.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
 					{
-						"name": "open",
-						"type": "boolean | undefined",
-						"optional": true,
-						"description": "Whether the component is open (controlled).",
-						"defaultValue": "—"
+						name: 'value',
+						type: 'string',
+						optional: false,
+						description: 'Controlled value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "defaultOpen",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the component is initially open (uncontrolled).",
-						"defaultValue": "false"
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
 					},
 					{
-						"name": "onOpenChange",
-						"type": "((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called when the open state changes.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "onOpenChangeComplete",
-						"type": "((open: boolean) => void) | undefined",
-						"optional": true,
-						"description": "Event handler called after any animations complete when the tooltip is opened or closed.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "delay",
-						"type": "number",
-						"optional": true,
-						"description": "Alias for `openDelay` (Base UI name).",
-						"defaultValue": "600"
-					},
-					{
-						"name": "openDelay",
-						"type": "number",
-						"optional": true,
-						"description": "How long to wait before opening on hover (ms).",
-						"defaultValue": "600"
-					},
-					{
-						"name": "closeDelay",
-						"type": "number",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "handle",
-						"type": "TooltipHandle | undefined",
-						"optional": true,
-						"description": "Imperative handle from .",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet<[{ open: boolean; payload: unknown }]>",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet<[{ checked: boolean; disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'data-checked',
+						description: 'Present when the radio is checked.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'data-disabled',
+						description: 'Present when the radio is disabled.'
+					},
+					{
+						name: 'data-unchecked',
+						description: 'Present when the radio is not checked.'
 					}
 				]
 			},
 			{
-				"name": "Provider",
-				"heading": "Tooltip.Provider",
-				"description": "Provides a shared delay for multiple tooltips. The grouping logic ensures that once a tooltip becomes visible, the adjacent tooltips will be shown instantly.",
-				"extendsNote": "",
-				"props": [
+				name: 'Indicator',
+				heading: 'Radio.Indicator',
+				description: 'Indicates whether the radio button is selected. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
 					{
-						"name": "delay",
-						"type": "number",
-						"optional": true,
-						"description": "Shared open delay for nested tooltips (ms).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "closeDelay",
-						"type": "number",
-						"optional": true,
-						"description": "Shared close delay for nested tooltips (ms).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "timeout",
-						"type": "number",
-						"optional": true,
-						"description": "Another tooltip opens instantly if the previous one closed within this window (ms).",
-						"defaultValue": "400"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Arrow",
-				"heading": "Tooltip.Arrow",
-				"description": "Displays an element positioned against the tooltip anchor. Renders a `<div>` element.",
-				"extendsNote": "Extends span HTML attributes.",
-				"props": [
+				dataAttributes: [
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the tooltip is closed."
+						name: 'data-checked',
+						description: 'Present when the radio is checked.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the tooltip is open."
+						name: 'data-disabled',
+						description: 'Present when the radio is disabled.'
+					},
+					{
+						name: 'data-unchecked',
+						description: 'Present when the radio is not checked.'
 					}
 				]
 			},
 			{
-				"name": "Popup",
-				"heading": "Tooltip.Popup",
-				"description": "A container for the tooltip contents. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'RadioGroup',
+				heading: 'RadioGroup',
+				description: '',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'value',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'defaultValue',
+						type: 'string',
+						optional: true,
+						description: 'Uncontrolled initial value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'onValueChange',
+						type: '((value: string, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'name',
+						type: 'string | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'required',
+						type: 'boolean',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ value: string; disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the tooltip is closed."
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					}
+				]
+			}
+		]
+	},
+	'scroll-area': {
+		slug: 'scroll-area',
+		exportName: 'ScrollArea',
+		kind: 'compound',
+		parts: [
+			{
+				name: 'Root',
+				heading: 'ScrollArea.Root',
+				description: 'Groups all parts of the scroll area. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'overflowEdgeThreshold',
+						type: 'number | { top?: number; right?: number; bottom?: number; left?: number }',
+						optional: true,
+						description:
+							'Distance from an edge (px) at which overflow data attributes become active.',
+						defaultValue: '0'
 					},
 					{
-						"name": "data-ending-style",
-						"description": "Present when the tooltip is animating out."
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-overflow-bottom',
+						description: 'Present on the element when applicable.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the tooltip is open."
+						name: 'data-overflow-left',
+						description: 'Present on the element when applicable.'
 					},
 					{
-						"name": "data-starting-style",
-						"description": "Present when the tooltip begins animating in."
+						name: 'data-overflow-right',
+						description: 'Present on the element when applicable.'
+					},
+					{
+						name: 'data-overflow-top',
+						description: 'Present on the element when applicable.'
+					},
+					{
+						name: 'data-overflow-x',
+						description: 'Present on the element when applicable.'
+					},
+					{
+						name: 'data-overflow-y',
+						description: 'Present on the element when applicable.'
+					},
+					{
+						name: 'data-scrolling',
+						description: 'Present when the user scrolls inside the scroll area.'
 					}
 				]
 			},
 			{
-				"name": "Portal",
-				"heading": "Tooltip.Portal",
-				"description": "A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.",
-				"extendsNote": "",
-				"props": [
+				name: 'Content',
+				heading: 'ScrollArea.Content',
+				description: 'A container for the content of the scroll area. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "container",
-						"type": "HTMLElement | string | null",
-						"optional": true,
-						"description": "A parent element to render the portal element into.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "keepMounted",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether to keep the portal mounted in the DOM while the popup is hidden.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": []
-			},
-			{
-				"name": "Positioner",
-				"heading": "Tooltip.Positioner",
-				"description": "Positions the tooltip against the trigger. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				dataAttributes: [
 					{
-						"name": "side",
-						"type": "voi",
-						"optional": true,
-						"description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
-						"defaultValue": "'top'"
-					},
-					{
-						"name": "align",
-						"type": "penIn",
-						"optional": true,
-						"description": "How to align the popup relative to the specified side.",
-						"defaultValue": "'center'"
-					},
-					{
-						"name": "sideOffset",
-						"type": "an; };",
-						"optional": true,
-						"description": "Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "alignOffset",
-						"type": "ltipCo",
-						"optional": true,
-						"description": "Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.",
-						"defaultValue": "0"
-					},
-					{
-						"name": "collisionPadding",
-						"type": "en: boolean; setOpen(open: boolean, r",
-						"optional": true,
-						"description": "Additional space to maintain from the edge of the collision boundary.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "collisionBoundary",
-						"type": "): void; openW",
-						"optional": true,
-						"description": "An element or a rectangle that delimits the area that the popup is confined to.",
-						"defaultValue": "'clipping-ancestors'"
-					},
-					{
-						"name": "collisionAvoidance",
-						"type": "ngeReason): void;",
-						"optional": true,
-						"description": "Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "arrowPadding",
-						"type": "ason:",
-						"optional": true,
-						"description": "Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.",
-						"defaultValue": "5"
-					},
-					{
-						"name": "sticky",
-						"type": "ason):",
-						"optional": true,
-						"description": "Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "positionMethod",
-						"type": "g; readonly refs:",
-						"optional": true,
-						"description": "Maps to Floating UI strategy (`absolute` | `fixed`).",
-						"defaultValue": "'absolute'"
-					},
-					{
-						"name": "strategy",
-						"type": "readonly closeDel",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "anchor",
-						"type": "/** Shared open delay for neste",
-						"optional": true,
-						"description": "Override the positioning anchor (element or virtual element).",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disableAnchorTracking",
-						"type": "(ms).",
-						"optional": true,
-						"description": "When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).",
-						"defaultValue": "false"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
-					}
-				],
-				"dataAttributes": [
-					{
-						"name": "data-closed",
-						"description": "Present when the tooltip is closed."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the tooltip is open."
-					},
-					{
-						"name": "data-side",
-						"description": "Indicates which side the popup is positioned relative to the trigger."
+						name: 'data-scrolling',
+						description: 'Present when the user scrolls inside the scroll area.'
 					}
 				]
 			},
 			{
-				"name": "Trigger",
-				"heading": "Tooltip.Trigger",
-				"description": "An element to attach the tooltip to. Renders a `<button>` element.",
-				"extendsNote": "Extends button HTML attributes.",
-				"props": [
+				name: 'Corner',
+				heading: 'ScrollArea.Corner',
+				description:
+					'A small rectangular area that appears at the intersection of horizontal and vertical scrollbars. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "disabled",
-						"type": "boolean",
-						"optional": true,
-						"description": "Whether the control ignores user interaction.",
-						"defaultValue": "false"
-					},
-					{
-						"name": "id",
-						"type": "string | undefined",
-						"optional": true,
-						"description": "",
-						"defaultValue": "—"
-					},
-					{
-						"name": "handle",
-						"type": "TooltipHandle | undefined",
-						"optional": true,
-						"description": "Same handle as Root — enables triggers outside the Root tree.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "payload",
-						"type": "unknown",
-						"optional": true,
-						"description": "Optional payload associated when opening via this trigger.",
-						"defaultValue": "—"
-					},
-					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
-					},
-					{
-						"name": "data-disabled",
-						"description": "Present when the part is disabled."
-					},
-					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'data-scrolling',
+						description: 'Present on the element when applicable.'
 					}
 				]
 			},
 			{
-				"name": "Viewport",
-				"heading": "Tooltip.Viewport",
-				"description": "A viewport for displaying content transitions. This component is only required if one popup can be opened by multiple triggers, its content changes based on the trigger, and switching between them is animated. Renders a `<div>` element.",
-				"extendsNote": "Extends div HTML attributes.",
-				"props": [
+				name: 'Scrollbar',
+				heading: 'ScrollArea.Scrollbar',
+				description:
+					'A vertical or horizontal scrollbar for the scroll area. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
 					{
-						"name": "render",
-						"type": "string",
-						"optional": true,
-						"description": "HTML element tag to render instead of the default host element.",
-						"defaultValue": "—"
+						name: 'orientation',
+						type: 'ScrollAreaOrientation',
+						optional: true,
+						description: 'Whether the scrollbar controls vertical or horizontal scroll.',
+						defaultValue: "'horizontal'"
 					},
 					{
-						"name": "children",
-						"type": "Snippet",
-						"optional": true,
-						"description": "Content rendered inside the part.",
-						"defaultValue": "—"
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description:
+							"Whether to keep the HTML element in the DOM when the viewport isn't scrollable.",
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
 					}
 				],
-				"dataAttributes": [
+				dataAttributes: [
 					{
-						"name": "data-closed",
-						"description": "Present when the part is closed."
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the scrollbar.'
 					},
 					{
-						"name": "data-open",
-						"description": "Present when the part is open."
+						name: 'data-scrolling',
+						description: 'Present when the user scrolls inside the scroll area.'
+					}
+				]
+			},
+			{
+				name: 'Thumb',
+				heading: 'ScrollArea.Thumb',
+				description:
+					'The draggable part of the scrollbar that indicates the current scroll position. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the scrollbar.'
+					},
+					{
+						name: 'data-scrolling',
+						description: 'Present when the user scrolls inside the scroll area.'
+					},
+					{
+						name: 'data-slot',
+						description: 'Present on the element when applicable.'
+					}
+				]
+			},
+			{
+				name: 'Viewport',
+				heading: 'ScrollArea.Viewport',
+				description:
+					'The actual scrollable container of the scroll area. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-scrolling',
+						description: 'Present when the user scrolls inside the scroll area.'
+					}
+				]
+			}
+		]
+	},
+	select: {
+		slug: 'select',
+		exportName: 'Select',
+		kind: 'compound',
+		parts: [
+			{
+				name: 'Root',
+				heading: 'Select.Root',
+				description: "Groups all parts of the select. Doesn't render its own HTML element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'value',
+						type: 'SelectValue | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultValue',
+						type: 'SelectValue',
+						optional: true,
+						description: 'Uncontrolled initial value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'onValueChange',
+						type: '((value: SelectValue, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'open',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Whether the component is open (controlled).',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultOpen',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the component is initially open (uncontrolled).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'onOpenChange',
+						type: '((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the open state changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'name',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Identifies the field when a form is submitted.',
+						defaultValue: '—'
+					},
+					{
+						name: 'multiple',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether multiple items can be selected.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'modal',
+						type: 'boolean',
+						optional: true,
+						description:
+							'Whether the select enters a modal state when open. When `true`, document scroll is locked while open.',
+						defaultValue: 'true'
+					},
+					{
+						name: 'onOpenChangeComplete',
+						type: '((open: boolean) => void) | undefined',
+						optional: true,
+						description:
+							'Event handler called after any animations complete when the select popup is opened or closed.',
+						defaultValue: '—'
+					},
+					{
+						name: 'form',
+						type: 'string | undefined',
+						optional: true,
+						description:
+							'Identifies the form that owns the hidden input.\nUseful when the select is rendered outside the form.',
+						defaultValue: '—'
+					},
+					{
+						name: 'readOnly',
+						type: 'boolean',
+						optional: true,
+						description:
+							'Whether the user should be unable to choose a different option. The popup can still open and be browsed; selection and typeahead commits stay blocked.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'required',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the user must choose a value before submitting a form.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'autoComplete',
+						type: "HTMLInputAttributes['autocomplete']",
+						optional: true,
+						description: 'Provides a hint to the browser for autofill.',
+						defaultValue: '—'
+					},
+					{
+						name: 'highlightItemOnHover',
+						type: 'boolean',
+						optional: true,
+						description:
+							'Whether moving the pointer over items should highlight them.\nDisabling this prop allows CSS `:hover` to be differentiated from the `:focus` (`data-highlighted`) state.',
+						defaultValue: 'true'
+					},
+					{
+						name: 'itemToStringLabel',
+						type: '((itemValue: string) => string) | undefined',
+						optional: true,
+						description:
+							'When the item values are objects (`<Select.Item value={object}>`), this function converts the object value to a string representation for display in the trigger.\nIf the shape of the object is `{ value, label }`, the label will be used automatically without needing to specify this prop.',
+						defaultValue: '—'
+					},
+					{
+						name: 'itemToStringValue',
+						type: '((itemValue: string) => string) | undefined',
+						optional: true,
+						description:
+							'When the item values are objects (`<Select.Item value={object}>`), this function converts the object value to a string representation for form submission.\nIf the shape of the object is `{ value, label }`, the value will be used automatically without needing to specify this prop.',
+						defaultValue: '—'
+					},
+					{
+						name: 'isItemEqualToValue',
+						type: '((itemValue: string, value: string) => boolean) | undefined',
+						optional: true,
+						description:
+							'Custom comparison logic used to determine if a select item value matches the current selected value. Useful when item values are objects without matching referentially.\nDefaults to `Object.is` comparison.',
+						defaultValue: '—'
+					},
+					{
+						name: 'items',
+						type: 'SelectItemsProp | undefined',
+						optional: true,
+						description:
+							'Data structure of the items rendered in the select popup.\nWhen specified, `<Select.Value>` renders the label of the selected item instead of the raw value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'onItemHighlighted',
+						type: '| ((value: string | null, eventDetails: { reason: SelectHighlightReason }) => void) | undefined',
+						optional: true,
+						description: 'Called when the highlighted item changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ value: SelectValue; open: boolean; disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Arrow',
+				heading: 'Select.Arrow',
+				description:
+					'Displays an element positioned against the select popup anchor. Renders a `<div>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the select popup is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the select popup is open.'
+					}
+				]
+			},
+			{
+				name: 'Backdrop',
+				heading: 'Select.Backdrop',
+				description: 'An overlay displayed beneath the select popup. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the select is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the select is open.'
+					}
+				]
+			},
+			{
+				name: 'Clear',
+				heading: 'Select.Clear',
+				description:
+					"A button that clears the input text, not the selected value. It's hidden from assistive technology and isn't focusable. Requires the select to be wrapped in `Select.FilterProvider`. Renders a `<button>` element when the input has text.",
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the button is disabled.'
+					}
+				]
+			},
+			{
+				name: 'Empty',
+				heading: 'Select.Empty',
+				description:
+					'A message shown when the select has no matching items. Requires the select to be wrapped in `Select.FilterProvider`. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-empty',
+						description: 'Present on the element when applicable.'
+					}
+				]
+			},
+			{
+				name: 'FilterProvider',
+				heading: 'Select.FilterProvider',
+				description:
+					"Enables filtering for the select it wraps. Add `Select.Input` to the popup and place its items in `Select.List`. Doesn't render its own HTML element.",
+				extendsNote: '',
+				props: [
+					{
+						name: 'filter',
+						type: '((text: string, query: string) => boolean) | null | undefined',
+						optional: true,
+						description:
+							"Matches items against the query. Receives each item's label and the trimmed query. Defaults to a case-, accent- and punctuation-insensitive `contains`. Pass `null` when rendering filtered items yourself.",
+						defaultValue: '—'
+					},
+					{
+						name: 'autoHighlight',
+						type: "boolean | 'always' | undefined",
+						optional: true,
+						description:
+							"Whether filtering highlights the first matching item automatically. - `true`: while the query is not empty. - `'always'`: even when the query is empty.",
+						defaultValue: 'false'
+					},
+					{
+						name: 'locale',
+						type: 'Intl.LocalesArgument | undefined',
+						optional: true,
+						description: 'Locale the default `filter` uses. Defaults to the runtime locale.',
+						defaultValue: '—'
+					},
+					{
+						name: 'value',
+						type: 'string | undefined',
+						optional: true,
+						description: 'The filter query (not the selected value). Use when controlled.',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultValue',
+						type: 'string | undefined',
+						optional: true,
+						description: 'The initial filter query. Use when uncontrolled.',
+						defaultValue: "''"
+					},
+					{
+						name: 'onValueChange',
+						type: '| ((value: string, eventDetails: SelectFilterChangeEventDetails) => void) | undefined',
+						optional: true,
+						description: 'Called when the filter query changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'The `Select.Root` to make filterable.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Group',
+				heading: 'Select.Group',
+				description:
+					'Groups related select items with the corresponding label. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'GroupLabel',
+				heading: 'Select.GroupLabel',
+				description:
+					'An accessible label that is automatically associated with its parent group. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Icon',
+				heading: 'Select.Icon',
+				description:
+					'An icon that indicates that the trigger button opens a select popup. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Input',
+				heading: 'Select.Input',
+				description:
+					'A search field that filters the select items. Requires the select to be wrapped in `Select.FilterProvider`. Renders an `<input>` element.',
+				extendsNote: 'Extends input HTML attributes.',
+				props: [],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					}
+				]
+			},
+			{
+				name: 'Item',
+				heading: 'Select.Item',
+				description: 'An individual option in the select popup. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'value',
+						type: 'string',
+						optional: false,
+						description: 'Controlled value.',
+						defaultValue: 'null'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ selected: boolean; highlighted: boolean; disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the select item is disabled.'
+					},
+					{
+						name: 'data-hidden',
+						description: 'Present on the element when applicable.'
+					},
+					{
+						name: 'data-highlighted',
+						description: 'Present when the select item is highlighted.'
+					},
+					{
+						name: 'data-selected',
+						description: 'Present when the select item is selected.'
+					}
+				]
+			},
+			{
+				name: 'ItemIndicator',
+				heading: 'Select.ItemIndicator',
+				description: 'Indicates whether the select item is selected. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					},
+					{
+						name: 'data-selected',
+						description: 'Present when the select item is selected.'
+					}
+				]
+			},
+			{
+				name: 'ItemText',
+				heading: 'Select.ItemText',
+				description: 'A text label of the select item. Renders a `<div>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-highlighted',
+						description: 'Present when the item is highlighted.'
+					},
+					{
+						name: 'data-select-item-text',
+						description: 'Present on the element when applicable.'
+					},
+					{
+						name: 'data-selected',
+						description: 'Present when the item is selected.'
+					}
+				]
+			},
+			{
+				name: 'Label',
+				heading: 'Select.Label',
+				description:
+					'An accessible label that is automatically associated with the select trigger. Renders a `<div>` element.',
+				extendsNote: 'Extends label HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					}
+				]
+			},
+			{
+				name: 'List',
+				heading: 'Select.List',
+				description: 'A container for the select items. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Popup',
+				heading: 'Select.Popup',
+				description: 'A container for the select list. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the select is closed.'
+					},
+					{
+						name: 'data-ending-style',
+						description: 'Present when the select is animating out.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the select is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the select begins animating in.'
+					}
+				]
+			},
+			{
+				name: 'Portal',
+				heading: 'Select.Portal',
+				description:
+					'A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.',
+				extendsNote: '',
+				props: [
+					{
+						name: 'container',
+						type: 'HTMLElement | string | null',
+						optional: true,
+						description: 'A parent element to render the portal element into.',
+						defaultValue: '—'
+					},
+					{
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Positioner',
+				heading: 'Select.Positioner',
+				description: 'Positions the select popup. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'side',
+						type: 'fs =',
+						optional: true,
+						description:
+							'Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.',
+						defaultValue: "'bottom'"
+					},
+					{
+						name: 'align',
+						type: ': HTM',
+						optional: true,
+						description: 'How to align the popup relative to the specified side.',
+						defaultValue: "'center'"
+					},
+					{
+						name: 'sideOffset',
+						type: 'popu',
+						optional: true,
+						description:
+							'Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'alignOffset',
+						type: 'null;',
+						optional: true,
+						description:
+							'Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'collisionPadding',
+						type: 'nt | null; list: HTMLElement | null;',
+						optional: true,
+						description: 'Additional space to maintain from the edge of the collision boundary.',
+						defaultValue: '5'
+					},
+					{
+						name: 'collisionBoundary',
+						type: 'ull; }; export',
+						optional: true,
+						description:
+							'An element or a rectangle that delimits the area that the popup is confined to.',
+						defaultValue: "'clipping-ancestors'"
+					},
+					{
+						name: 'collisionAvoidance',
+						type: 'readonly value: S',
+						optional: true,
+						description:
+							"Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
+						defaultValue: '—'
+					},
+					{
+						name: 'arrowPadding',
+						type: 'lue(va',
+						optional: true,
+						description:
+							'Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.',
+						defaultValue: '5'
+					},
+					{
+						name: 'sticky',
+						type: 'alue, e',
+						optional: true,
+						description:
+							'Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'positionMethod',
+						type: '`highlight` picks',
+						optional: true,
+						description: 'Maps to Floating UI strategy (`absolute` | `fixed`).',
+						defaultValue: "'absolute'"
+					},
+					{
+						name: 'strategy',
+						type: 'en: boolean, reaso',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'anchor',
+						type: ', value: string, element: HTMLE',
+						optional: true,
+						description: 'Override the positioning anchor (element or virtual element).',
+						defaultValue: '—'
+					},
+					{
+						name: 'disableAnchorTracking',
+						type: 'tems: S',
+						optional: true,
+						description:
+							'When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'alignItemWithTrigger',
+						type: 'boolean',
+						optional: true,
+						description:
+							"Whether the positioner overlaps the trigger so the selected item's text is aligned with the trigger's value text. This only applies to mouse input and is automatically disabled if there is not enough space.\nIgnored in a filterable select.",
+						defaultValue: 'true'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the select popup is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the select popup is open.'
+					}
+				]
+			},
+			{
+				name: 'ScrollDownArrow',
+				heading: 'Select.ScrollDownArrow',
+				description:
+					'An element that scrolls the select popup down when hovered. Does not render when using touch input. Renders a `<div>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-direction',
+						description: 'Indicates the direction of the scroll arrow.'
+					},
+					{
+						name: 'data-hidden',
+						description: 'Present on the element when applicable.'
+					}
+				]
+			},
+			{
+				name: 'ScrollUpArrow',
+				heading: 'Select.ScrollUpArrow',
+				description:
+					'An element that scrolls the select popup up when hovered. Does not render when using touch input. Renders a `<div>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-direction',
+						description: 'Indicates the direction of the scroll arrow.'
+					},
+					{
+						name: 'data-hidden',
+						description: 'Present on the element when applicable.'
+					}
+				]
+			},
+			{
+				name: 'Separator',
+				heading: 'Select.Separator',
+				description: 'A visual separator between items or groups. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [],
+				dataAttributes: []
+			},
+			{
+				name: 'Trigger',
+				heading: 'Select.Trigger',
+				description: 'A button that opens the select popup. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the select is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					},
+					{
+						name: 'data-readonly',
+						description: 'Present when the select is readonly.'
+					}
+				]
+			},
+			{
+				name: 'Value',
+				heading: 'Select.Value',
+				description: 'A text label of the currently selected item. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'placeholder',
+						type: 'string',
+						optional: true,
+						description:
+							"The placeholder value to display when no value is selected.\nThis is overridden by `children` if specified, or by a null item's label in `items`.",
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[SelectValue]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-placeholder',
+						description: "Present when the select doesn't have a value."
+					}
+				]
+			}
+		]
+	},
+	separator: {
+		slug: 'separator',
+		exportName: 'Separator',
+		kind: 'single',
+		parts: [
+			{
+				name: 'Separator',
+				heading: 'Separator',
+				description: 'A separator element accessible to screen readers. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'orientation',
+						type: 'SeparatorOrientation',
+						optional: true,
+						description: 'The orientation of the separator.',
+						defaultValue: "'horizontal'"
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the separator.'
+					}
+				]
+			}
+		]
+	},
+	slider: {
+		slug: 'slider',
+		exportName: 'Slider',
+		kind: 'compound',
+		parts: [
+			{
+				name: 'Root',
+				heading: 'Slider.Root',
+				description: 'Groups all parts of the slider. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'value',
+						type: 'SliderValue | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultValue',
+						type: 'SliderValue',
+						optional: true,
+						description: 'Uncontrolled initial value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'min',
+						type: 'number',
+						optional: true,
+						description: 'The minimum allowed value of the slider.\nShould not be equal to max.',
+						defaultValue: '0'
+					},
+					{
+						name: 'max',
+						type: 'number',
+						optional: true,
+						description: 'The maximum allowed value of the slider.\nShould not be equal to min.',
+						defaultValue: '100'
+					},
+					{
+						name: 'step',
+						type: 'number',
+						optional: true,
+						description:
+							'The granularity with which the slider can step through values. (A "discrete" slider.)\nThe `min` prop serves as the origin for the valid values.\nWe recommend (max - min) to be evenly divisible by the step.',
+						defaultValue: '1'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'orientation',
+						type: 'SliderOrientation',
+						optional: true,
+						description: 'The component orientation.',
+						defaultValue: "'horizontal'"
+					},
+					{
+						name: 'name',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Identifies the field when a form is submitted.',
+						defaultValue: '—'
+					},
+					{
+						name: 'format',
+						type: 'Intl.NumberFormatOptions | undefined',
+						optional: true,
+						description: 'Options to format the value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'locale',
+						type: 'Intl.LocalesArgument | undefined',
+						optional: true,
+						description:
+							"The locale used by `Intl.NumberFormat` when formatting the value.\nDefaults to the user's runtime locale.\nWhen server rendering, `en-US` is used until hydration.",
+						defaultValue: '—'
+					},
+					{
+						name: 'onValueChange',
+						type: '((value: SliderValue, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'onValueCommitted',
+						type: '((value: SliderValue, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Called when the value is committed (pointer up / key up).',
+						defaultValue: '—'
+					},
+					{
+						name: 'largeStep',
+						type: 'number',
+						optional: true,
+						description: 'Step used with Page Up/Down.',
+						defaultValue: '10'
+					},
+					{
+						name: 'minStepsBetweenValues',
+						type: 'number',
+						optional: true,
+						description: 'Minimum steps between adjacent thumbs in a range.',
+						defaultValue: '0'
+					},
+					{
+						name: 'thumbAlignment',
+						type: "'center' | 'edge' | 'edge-client-only'",
+						optional: true,
+						description: 'How thumbs align to the control edge.',
+						defaultValue: "'center'"
+					},
+					{
+						name: 'thumbCollisionBehavior',
+						type: "'push' | 'swap' | 'none'",
+						optional: true,
+						description: 'Behavior when thumbs collide.',
+						defaultValue: "'none'"
+					},
+					{
+						name: 'form',
+						type: 'string | undefined',
+						optional: true,
+						description:
+							'Identifies the form that owns the slider inputs.\nUseful when the slider is rendered outside the form.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the slider is disabled.'
+					},
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the slider.'
+					},
+					{
+						name: 'data-thumb-alignment',
+						description: 'Present on the element when applicable.'
+					}
+				]
+			},
+			{
+				name: 'Control',
+				heading: 'Slider.Control',
+				description: 'The clickable, interactive part of the slider. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the slider is disabled.'
+					},
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the slider.'
+					}
+				]
+			},
+			{
+				name: 'Indicator',
+				heading: 'Slider.Indicator',
+				description: 'Visualizes the current value of the slider. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the slider is disabled.'
+					},
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the slider.'
+					}
+				]
+			},
+			{
+				name: 'Label',
+				heading: 'Slider.Label',
+				description:
+					'An accessible label that is automatically associated with the slider thumbs. Renders a `<div>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					}
+				]
+			},
+			{
+				name: 'Thumb',
+				heading: 'Slider.Thumb',
+				description:
+					'The draggable part of the slider at the tip of the indicator. Renders a `<div>` element and a nested `<input type="range">`.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'index',
+						type: 'number | undefined',
+						optional: true,
+						description: 'Index into the value array for range sliders (recommended for SSR).',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: "Disables this thumb; combined with the slider's `disabled`.",
+						defaultValue: 'false'
+					},
+					{
+						name: 'getAriaLabel',
+						type: '((index: number) => string) | undefined',
+						optional: true,
+						description:
+							'A function which returns a string value for the [`aria-label`](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-label) attribute of the `input`.',
+						defaultValue: '—'
+					},
+					{
+						name: 'getAriaValueText',
+						type: '((formattedValue: string, value: number, index: number) => string) | undefined',
+						optional: true,
+						description:
+							'A function which returns a string value for the [`aria-valuetext`](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-valuetext) attribute of the `input`.\nThis is important for screen reader users.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the thumb or the slider is disabled.'
+					},
+					{
+						name: 'data-index',
+						description: 'Indicates the index of the thumb in range sliders.'
+					},
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the slider.'
+					}
+				]
+			},
+			{
+				name: 'Track',
+				heading: 'Slider.Track',
+				description:
+					'Contains the slider indicator and represents the entire range of the slider. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the slider is disabled.'
+					},
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the slider.'
+					}
+				]
+			},
+			{
+				name: 'Value',
+				heading: 'Slider.Value',
+				description:
+					'Displays the current value of the slider as text. Renders an `<output>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet<[formattedValue: string, value: SliderValue]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the slider is disabled.'
+					}
+				]
+			}
+		]
+	},
+	switch: {
+		slug: 'switch',
+		exportName: 'Switch',
+		kind: 'compound',
+		parts: [
+			{
+				name: 'Root',
+				heading: 'Switch.Root',
+				description:
+					'Represents the switch itself. Renders a `<span>` element and a hidden `<input>` beside.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'checked',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Controlled checked state.',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultChecked',
+						type: 'boolean',
+						optional: true,
+						description: 'Uncontrolled initial checked state.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'onCheckedChange',
+						type: '((checked: boolean, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the checked state changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'required',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the user must activate the switch before submitting a form.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'name',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Identifies the field when a form is submitted.',
+						defaultValue: '—'
+					},
+					{
+						name: 'value',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ checked: boolean; disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-checked',
+						description: 'Present when the switch is checked.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the switch is disabled.'
+					},
+					{
+						name: 'data-unchecked',
+						description: 'Present when the switch is not checked.'
+					}
+				]
+			},
+			{
+				name: 'Thumb',
+				heading: 'Switch.Thumb',
+				description:
+					'The movable part of the switch that indicates whether the switch is on or off. Renders a `<span>`.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-checked',
+						description: 'Present when the switch is checked.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the switch is disabled.'
+					},
+					{
+						name: 'data-unchecked',
+						description: 'Present when the switch is not checked.'
+					}
+				]
+			}
+		]
+	},
+	tabs: {
+		slug: 'tabs',
+		exportName: 'Tabs',
+		kind: 'compound',
+		parts: [
+			{
+				name: 'Root',
+				heading: 'Tabs.Root',
+				description: 'Groups the tabs and the corresponding panels. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'value',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultValue',
+						type: 'string',
+						optional: true,
+						description: 'Uncontrolled initial value.',
+						defaultValue: '0'
+					},
+					{
+						name: 'onValueChange',
+						type: '((value: string) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'orientation',
+						type: 'TabsOrientation',
+						optional: true,
+						description: 'The component orientation (layout flow direction).',
+						defaultValue: "'horizontal'"
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ value: string; orientation: TabsOrientation }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the tabs.'
+					}
+				]
+			},
+			{
+				name: 'Indicator',
+				heading: 'Tabs.Indicator',
+				description:
+					'A visual indicator that can be styled to match the position of the currently active tab. Renders a `<span>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the tabs.'
+					}
+				]
+			},
+			{
+				name: 'List',
+				heading: 'Tabs.List',
+				description: 'Groups the individual tab buttons. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'activateOnFocus',
+						type: 'boolean',
+						optional: true,
+						description: 'Activate the focused tab.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'loopFocus',
+						type: 'boolean',
+						optional: true,
+						description: 'Loop arrow-key focus at the ends.',
+						defaultValue: 'true'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the tabs.'
+					}
+				]
+			},
+			{
+				name: 'Panel',
+				heading: 'Tabs.Panel',
+				description:
+					'A panel displayed when the corresponding tab is active. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'value',
+						type: 'string',
+						optional: false,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description: 'Keep the panel in the DOM when inactive.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the tabs.'
+					},
+					{
+						name: 'data-selected',
+						description: 'Present when the item is selected.'
+					}
+				]
+			},
+			{
+				name: 'Tab',
+				heading: 'Tabs.Tab',
+				description:
+					'An individual interactive tab button that toggles the corresponding panel. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'value',
+						type: 'string',
+						optional: false,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ selected: boolean; disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the tab is disabled.'
+					},
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the tabs.'
+					},
+					{
+						name: 'data-selected',
+						description: 'Present when the item is selected.'
+					}
+				]
+			}
+		]
+	},
+	toast: {
+		slug: 'toast',
+		exportName: 'Toast',
+		kind: 'compound',
+		parts: [
+			{
+				name: 'Root',
+				heading: 'Toast.Root',
+				description: 'Groups all parts of an individual toast. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'toast',
+						type: 'ToastData',
+						optional: false,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'swipeDirection',
+						type: 'ToastSwipeDirection | ToastSwipeDirection[] | undefined',
+						optional: true,
+						description: 'Direction(s) in which the toast can be swiped to dismiss.',
+						defaultValue: "['down', 'right']"
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-ending-style',
+						description: 'Present when the toast is animating out.'
+					},
+					{
+						name: 'data-expanded',
+						description: 'Present when the toast is expanded in the viewport.'
+					},
+					{
+						name: 'data-limited',
+						description: 'Present when the toast was limited because the toast limit was exceeded.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the toast begins animating in.'
+					},
+					{
+						name: 'data-swipe-direction',
+						description: 'The direction the toast was swiped.'
+					},
+					{
+						name: 'data-swiping',
+						description: 'Present when the toast is being swiped.'
+					},
+					{
+						name: 'data-type',
+						description: 'The type of the toast.'
+					}
+				]
+			},
+			{
+				name: 'Provider',
+				heading: 'Toast.Provider',
+				description: 'Provides a context for creating and managing toasts.',
+				extendsNote: '',
+				props: [
+					{
+						name: 'toaster',
+						type: 'ToastManager | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'timeout',
+						type: 'number | undefined',
+						optional: true,
+						description:
+							'The default amount of time (in ms) before a toast is auto dismissed.\nA value of `0` will prevent the toast from being dismissed automatically.',
+						defaultValue: '5000'
+					},
+					{
+						name: 'limit',
+						type: 'number | undefined',
+						optional: true,
+						description:
+							'The maximum number of toasts that can be displayed at once.\nWhen the limit is exceeded, the oldest toasts are marked as `limited` (via the `data-limited`\nattribute) rather than removed, so they can be hidden or animated out.',
+						defaultValue: '3'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Action',
+				heading: 'Toast.Action',
+				description: 'Performs an action when clicked. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Arrow',
+				heading: 'Toast.Arrow',
+				description:
+					'Displays an element positioned against the toast anchor. Renders a `<div>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-anchored',
+						description: 'Present on the element when applicable.'
+					},
+					{
+						name: 'data-side',
+						description: 'Indicates which side the toast is positioned relative to the anchor.'
+					}
+				]
+			},
+			{
+				name: 'Close',
+				heading: 'Toast.Close',
+				description: 'Closes the toast when clicked. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Content',
+				heading: 'Toast.Content',
+				description: 'A container for the contents of a toast. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-behind',
+						description: 'Present when the toast is behind the frontmost toast in the stack.'
+					},
+					{
+						name: 'data-expanded',
+						description: 'Present when the toast viewport is expanded.'
+					}
+				]
+			},
+			{
+				name: 'Description',
+				heading: 'Toast.Description',
+				description:
+					'A description that describes the toast. Can be used as the default message for the toast when no title is provided. Renders a `<p>` element.',
+				extendsNote: 'Extends paragraph HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-type',
+						description: 'The type of the toast.'
+					}
+				]
+			},
+			{
+				name: 'Portal',
+				heading: 'Toast.Portal',
+				description:
+					'A portal element that moves the viewport to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.',
+				extendsNote: '',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Positioner',
+				heading: 'Toast.Positioner',
+				description: 'Positions the toast against the anchor. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'side',
+						type: 't<HT',
+						optional: true,
+						description:
+							'Which side of the anchor element to align the toast against.\nMay automatically change to avoid collisions.',
+						defaultValue: "'top'"
+					},
+					{
+						name: 'align',
+						type: 's<HTM',
+						optional: true,
+						description: 'How to align the popup relative to the specified side.',
+						defaultValue: "'center'"
+					},
+					{
+						name: 'sideOffset',
+						type: 'hildre',
+						optional: true,
+						description:
+							'Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'alignOffset',
+						type: '?: Sni',
+						optional: true,
+						description:
+							'Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'collisionPadding',
+						type: "ToastSwipeDirection = 'up' | 'down' |",
+						optional: true,
+						description: 'Additional space to maintain from the edge of the collision boundary.',
+						defaultValue: '5'
+					},
+					{
+						name: 'collisionBoundary',
+						type: 'rt type ToastRo',
+						optional: true,
+						description:
+							'An element or a rectangle that delimits the area that the popup is confined to.',
+						defaultValue: "'clipping-ancestors'"
+					},
+					{
+						name: 'collisionAvoidance',
+						type: 'butes<HTMLDivEleme',
+						optional: true,
+						description:
+							"Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
+						defaultValue: '—'
+					},
+					{
+						name: 'arrowPadding',
+						type: '{ to',
+						optional: true,
+						description:
+							'Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.',
+						defaultValue: '5'
+					},
+					{
+						name: 'sticky',
+						type: 'ta; sw',
+						optional: true,
+						description:
+							'Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'positionMethod',
+						type: '?: Snippet; }; ex',
+						optional: true,
+						description: 'Maps to Floating UI strategy (`absolute` | `fixed`).',
+						defaultValue: "'absolute'"
+					},
+					{
+						name: 'strategy',
+						type: 'ppet; }; export t',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'anchor',
+						type: 'ildren?: Snippet; }; export ty',
+						optional: true,
+						description: 'Override the positioning anchor (element or virtual element).',
+						defaultValue: '—'
+					},
+					{
+						name: 'disableAnchorTracking',
+						type: 'ippet;',
+						optional: true,
+						description:
+							'When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-anchored',
+						description: 'Present on the element when applicable.'
+					},
+					{
+						name: 'data-side',
+						description: 'Indicates which side the toast is positioned relative to the trigger.'
+					}
+				]
+			},
+			{
+				name: 'Title',
+				heading: 'Toast.Title',
+				description: 'A title that labels the toast. Renders an `<h2>` element.',
+				extendsNote: 'Extends heading HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-type',
+						description: 'The type of the toast.'
+					}
+				]
+			},
+			{
+				name: 'Viewport',
+				heading: 'Toast.Viewport',
+				description: 'A container viewport for toasts. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-expanded',
+						description: 'Indicates toasts are expanded in the viewport.'
+					}
+				]
+			}
+		]
+	},
+	toggle: {
+		slug: 'toggle',
+		exportName: 'Toggle',
+		kind: 'single',
+		parts: [
+			{
+				name: 'Toggle',
+				heading: 'Toggle',
+				description: 'A two-state button that can be on or off. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'pressed',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Controlled pressed state.',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultPressed',
+						type: 'boolean',
+						optional: true,
+						description: 'Uncontrolled initial pressed state.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'onPressedChange',
+						type: '((pressed: boolean, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the pressed state changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'value',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ pressed: boolean; disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the toggle button is disabled.'
+					},
+					{
+						name: 'data-pressed',
+						description: 'Present when the toggle button is pressed.'
+					}
+				]
+			},
+			{
+				name: 'ToggleGroup',
+				heading: 'ToggleGroup',
+				description: '',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'value',
+						type: 'string[] | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultValue',
+						type: 'string[]',
+						optional: true,
+						description: 'Uncontrolled initial value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'onValueChange',
+						type: '((value: string[], event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'multiple',
+						type: 'boolean',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'orientation',
+						type: 'ToggleGroupOrientation',
+						optional: true,
+						description: '',
+						defaultValue: "'horizontal'"
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ value: string[]; disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					},
+					{
+						name: 'data-orientation',
+						description: 'The orientation of the component.'
+					}
+				]
+			}
+		]
+	},
+	toolbar: {
+		slug: 'toolbar',
+		exportName: 'Toolbar',
+		kind: 'compound',
+		parts: [
+			{
+				name: 'Root',
+				heading: 'Toolbar.Root',
+				description:
+					'A container for grouping a set of controls, such as buttons, toggle groups, or menus. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'orientation',
+						type: 'ToolbarOrientation',
+						optional: true,
+						description: 'The orientation of the toolbar.',
+						defaultValue: "'horizontal'"
+					},
+					{
+						name: 'loopFocus',
+						type: 'boolean',
+						optional: true,
+						description: 'Loop arrow-key focus at the ends.',
+						defaultValue: 'true'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ orientation: ToolbarOrientation }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the toolbar is disabled.'
+					},
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the toolbar.'
+					}
+				]
+			},
+			{
+				name: 'Button',
+				heading: 'Toolbar.Button',
+				description:
+					'A button that can be used as-is or as a trigger for other components. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'focusableWhenDisabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control remains focusable when disabled.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'type',
+						type: "'button' | 'submit' | 'reset' | undefined",
+						optional: true,
+						description: 'Native control type when rendering a native element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ disabled: boolean }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the button is disabled.'
+					},
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the toolbar.'
+					}
+				]
+			},
+			{
+				name: 'Group',
+				heading: 'Toolbar.Group',
+				description: 'Groups several toolbar items or toggles. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the toolbar.'
+					}
+				]
+			},
+			{
+				name: 'Input',
+				heading: 'Toolbar.Input',
+				description:
+					'A native input element that integrates with Toolbar keyboard navigation. Renders an `<input>` element.',
+				extendsNote: 'Extends input HTML attributes.',
+				props: [
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'focusableWhenDisabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control remains focusable when disabled.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'value',
+						type: 'string | undefined',
+						optional: true,
+						description: 'Controlled value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultValue',
+						type: 'string',
+						optional: true,
+						description: 'Uncontrolled initial value.',
+						defaultValue: '—'
+					},
+					{
+						name: 'onValueChange',
+						type: '((value: string, event: Event) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the value changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-disabled',
+						description: 'Present when the input is disabled.'
+					},
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the toolbar.'
+					}
+				]
+			},
+			{
+				name: 'Link',
+				heading: 'Toolbar.Link',
+				description: 'A link component. Renders an `<a>` element.',
+				extendsNote: 'Extends anchor HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-orientation',
+						description: 'Indicates the orientation of the toolbar.'
+					}
+				]
+			},
+			{
+				name: 'Separator',
+				heading: 'Toolbar.Separator',
+				description: 'A separator element accessible to screen readers. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'orientation',
+						type: 'ToolbarOrientation | undefined',
+						optional: true,
+						description:
+							"The orientation of the separator. Defaults to the opposite of the toolbar's orientation, so a horizontal toolbar renders vertical separators.",
+						defaultValue: "'horizontal'"
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-orientation',
+						description:
+							'Indicates the orientation of the separator, which is perpendicular to the toolbar.'
+					}
+				]
+			}
+		]
+	},
+	tooltip: {
+		slug: 'tooltip',
+		exportName: 'Tooltip',
+		kind: 'compound',
+		parts: [
+			{
+				name: 'Root',
+				heading: 'Tooltip.Root',
+				description: "Groups all parts of the tooltip. Doesn't render its own HTML element.",
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'open',
+						type: 'boolean | undefined',
+						optional: true,
+						description: 'Whether the component is open (controlled).',
+						defaultValue: '—'
+					},
+					{
+						name: 'defaultOpen',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the component is initially open (uncontrolled).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'onOpenChange',
+						type: '((open: boolean, eventDetails: { reason: OpenChangeReason }) => void) | undefined',
+						optional: true,
+						description: 'Event handler called when the open state changes.',
+						defaultValue: '—'
+					},
+					{
+						name: 'onOpenChangeComplete',
+						type: '((open: boolean) => void) | undefined',
+						optional: true,
+						description:
+							'Event handler called after any animations complete when the tooltip is opened or closed.',
+						defaultValue: '—'
+					},
+					{
+						name: 'delay',
+						type: 'number',
+						optional: true,
+						description: 'Alias for `openDelay` (Base UI name).',
+						defaultValue: '600'
+					},
+					{
+						name: 'openDelay',
+						type: 'number',
+						optional: true,
+						description: 'How long to wait before opening on hover (ms).',
+						defaultValue: '600'
+					},
+					{
+						name: 'closeDelay',
+						type: 'number',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'handle',
+						type: 'TooltipHandle | undefined',
+						optional: true,
+						description: 'Imperative handle from .',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description:
+							"Whether the tooltip is disabled. Triggers can't re-enable it with their own `disabled={false}`.",
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet<[{ open: boolean; payload: unknown }]>',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Provider',
+				heading: 'Tooltip.Provider',
+				description:
+					'Provides a shared delay for multiple tooltips. The grouping logic ensures that once a tooltip becomes visible, the adjacent tooltips will be shown instantly.',
+				extendsNote: '',
+				props: [
+					{
+						name: 'delay',
+						type: 'number',
+						optional: true,
+						description: 'Shared open delay for nested tooltips (ms).',
+						defaultValue: '—'
+					},
+					{
+						name: 'closeDelay',
+						type: 'number',
+						optional: true,
+						description: 'Shared close delay for nested tooltips (ms).',
+						defaultValue: '—'
+					},
+					{
+						name: 'timeout',
+						type: 'number',
+						optional: true,
+						description:
+							'Another tooltip opens instantly if the previous one closed within this window (ms).',
+						defaultValue: '400'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Arrow',
+				heading: 'Tooltip.Arrow',
+				description:
+					'Displays an element positioned against the tooltip anchor. Renders a `<div>` element.',
+				extendsNote: 'Extends span HTML attributes.',
+				props: [
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the tooltip is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the tooltip is open.'
+					}
+				]
+			},
+			{
+				name: 'Popup',
+				heading: 'Tooltip.Popup',
+				description: 'A container for the tooltip contents. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the tooltip is closed.'
+					},
+					{
+						name: 'data-ending-style',
+						description: 'Present when the tooltip is animating out.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the tooltip is open.'
+					},
+					{
+						name: 'data-starting-style',
+						description: 'Present when the tooltip begins animating in.'
+					}
+				]
+			},
+			{
+				name: 'Portal',
+				heading: 'Tooltip.Portal',
+				description:
+					'A portal element that moves the popup to a different part of the DOM. By default, the portal element is appended to `<body>`. Renders a `<div>` element.',
+				extendsNote: '',
+				props: [
+					{
+						name: 'container',
+						type: 'HTMLElement | string | null',
+						optional: true,
+						description: 'A parent element to render the portal element into.',
+						defaultValue: '—'
+					},
+					{
+						name: 'keepMounted',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether to keep the portal mounted in the DOM while the popup is hidden.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: []
+			},
+			{
+				name: 'Positioner',
+				heading: 'Tooltip.Positioner',
+				description: 'Positions the tooltip against the trigger. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'side',
+						type: 'voi',
+						optional: true,
+						description:
+							'Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.',
+						defaultValue: "'top'"
+					},
+					{
+						name: 'align',
+						type: 'penIn',
+						optional: true,
+						description: 'How to align the popup relative to the specified side.',
+						defaultValue: "'center'"
+					},
+					{
+						name: 'sideOffset',
+						type: 'an; };',
+						optional: true,
+						description:
+							'Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'alignOffset',
+						type: 'ltipCo',
+						optional: true,
+						description:
+							'Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor and positioner elements, along with its side and alignment. The function takes a `data` object parameter with the following properties: `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.`data.positioner`: the dimensions of the positioner element with properties `width` and `height`.`data.side`: which side of the anchor element the positioner is aligned against.`data.align`: how the positioner is aligned relative to the specified side.',
+						defaultValue: '0'
+					},
+					{
+						name: 'collisionPadding',
+						type: 'en: boolean; setOpen(open: boolean, r',
+						optional: true,
+						description: 'Additional space to maintain from the edge of the collision boundary.',
+						defaultValue: '5'
+					},
+					{
+						name: 'collisionBoundary',
+						type: '): void; openW',
+						optional: true,
+						description:
+							'An element or a rectangle that delimits the area that the popup is confined to.',
+						defaultValue: "'clipping-ancestors'"
+					},
+					{
+						name: 'collisionAvoidance',
+						type: 'ngeReason): void;',
+						optional: true,
+						description:
+							"Determines how to handle collisions when positioning the popup. `side` controls overflow on the preferred placement axis (`top`/`bottom` or `left`/`right`): `'flip'`: keep the requested side when it fits; otherwise try the opposite side\n(`top` and `bottom`, or `left` and `right`).\n- `'shift'`: never change side; keep the requested side and move the popup within the clipping boundary so it stays visible.\n- `'none'`: do not correct side-axis overflow. `align` controls overflow on the alignment axis (`start`/`center`/`end`): `'flip'`: keep side, but swap `start` and `end` when the requested alignment overflows.\n- `'shift'`: keep side and requested alignment, then nudge the popup along the alignment axis to fit.\n- `'none'`: do not correct alignment-axis overflow. `fallbackAxisSide` controls fallback behavior on the perpendicular axis when the preferred axis cannot fit: `'start'`: allow perpendicular fallback and try the logical start side first\n(`top` before `bottom`, or `left` before `right` in LTR).\n- `'end'`: allow perpendicular fallback and try the logical end side first\n(`bottom` before `top`, or `right` before `left` in LTR).\n- `'none'`: do not fallback to the perpendicular axis. When `side` is `'shift'`, explicitly setting `align` only supports `'shift'` or `'none'`.\nIf `align` is omitted, it defaults to `'flip'`.",
+						defaultValue: '—'
+					},
+					{
+						name: 'arrowPadding',
+						type: 'ason:',
+						optional: true,
+						description:
+							'Minimum distance to maintain between the arrow and the edges of the popup. Use it to prevent the arrow element from hanging out of the rounded corners of a popup.',
+						defaultValue: '5'
+					},
+					{
+						name: 'sticky',
+						type: 'ason):',
+						optional: true,
+						description:
+							'Whether to maintain the popup in the viewport after the anchor element was scrolled out of view.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'positionMethod',
+						type: 'g; readonly refs:',
+						optional: true,
+						description: 'Maps to Floating UI strategy (`absolute` | `fixed`).',
+						defaultValue: "'absolute'"
+					},
+					{
+						name: 'strategy',
+						type: 'readonly closeDel',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'anchor',
+						type: 'e root. */ readonly disabled:',
+						optional: true,
+						description: 'Override the positioning anchor (element or virtual element).',
+						defaultValue: '—'
+					},
+					{
+						name: 'disableAnchorTracking',
+						type: '* An',
+						optional: true,
+						description:
+							'When `true`, skip continuous layout tracking of the anchor (position once; no resize/scroll auto-updates beyond the initial compute).',
+						defaultValue: 'false'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the tooltip is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the tooltip is open.'
+					},
+					{
+						name: 'data-side',
+						description: 'Indicates which side the popup is positioned relative to the trigger.'
+					}
+				]
+			},
+			{
+				name: 'Trigger',
+				heading: 'Tooltip.Trigger',
+				description: 'An element to attach the tooltip to. Renders a `<button>` element.',
+				extendsNote: 'Extends button HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'disabled',
+						type: 'boolean',
+						optional: true,
+						description: 'Whether the control ignores user interaction.',
+						defaultValue: 'false'
+					},
+					{
+						name: 'id',
+						type: 'string | undefined',
+						optional: true,
+						description: '',
+						defaultValue: '—'
+					},
+					{
+						name: 'handle',
+						type: 'TooltipHandle | undefined',
+						optional: true,
+						description: 'Same handle as Root — enables triggers outside the Root tree.',
+						defaultValue: '—'
+					},
+					{
+						name: 'payload',
+						type: 'unknown',
+						optional: true,
+						description: 'Optional payload associated when opening via this trigger.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-disabled',
+						description: 'Present when the part is disabled.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
+					}
+				]
+			},
+			{
+				name: 'Viewport',
+				heading: 'Tooltip.Viewport',
+				description:
+					'A viewport for displaying content transitions. This component is only required if one popup can be opened by multiple triggers, its content changes based on the trigger, and switching between them is animated. Renders a `<div>` element.',
+				extendsNote: 'Extends div HTML attributes.',
+				props: [
+					{
+						name: 'render',
+						type: 'string',
+						optional: true,
+						description: 'HTML element tag to render instead of the default host element.',
+						defaultValue: '—'
+					},
+					{
+						name: 'children',
+						type: 'Snippet',
+						optional: true,
+						description: 'Content rendered inside the part.',
+						defaultValue: '—'
+					}
+				],
+				dataAttributes: [
+					{
+						name: 'data-closed',
+						description: 'Present when the part is closed.'
+					},
+					{
+						name: 'data-open',
+						description: 'Present when the part is open.'
 					}
 				]
 			}

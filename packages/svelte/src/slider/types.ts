@@ -86,6 +86,8 @@ export type SliderIndicatorProps = Omit<HTMLAttributes<HTMLDivElement>, 'childre
 export type SliderThumbProps = Omit<HTMLAttributes<HTMLSpanElement>, 'children'> & {
 	/** Index into the value array for range sliders (recommended for SSR). */
 	index?: number | undefined;
+	/** Disables this thumb; combined with the slider's `disabled`. @default false */
+	disabled?: boolean;
 	getAriaLabel?: ((index: number) => string) | undefined;
 	getAriaValueText?: ((formattedValue: string, value: number, index: number) => string) | undefined;
 	children?: Snippet;

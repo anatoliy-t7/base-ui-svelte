@@ -1,7 +1,7 @@
 import type { Snippet } from 'svelte';
 import type { HTMLAnchorAttributes, HTMLAttributes, HTMLButtonAttributes } from 'svelte/elements';
 import type { OpenChangeReason } from '../internal/controllable.svelte.js';
-import type { Align, SharedPositionerProps, Side } from '../internal/floating.svelte.js';
+import type { SharedPositionerProps } from '../internal/floating.svelte.js';
 import type { PopupHandle } from '../internal/popup-handle.js';
 import type { createPresence } from '../internal/presence.svelte.js';
 
@@ -73,9 +73,9 @@ export type MenuCheckboxItemContext = {
 };
 
 export type MenuRadioGroupContext = {
-	readonly value: string;
+	readonly value: unknown;
 	readonly disabled: boolean;
-	setValue(value: string, event: Event): void;
+	setValue(value: unknown, event: Event): void;
 };
 
 export type MenuRadioItemContext = {
@@ -189,16 +189,24 @@ export type MenuCheckboxItemIndicatorProps = Omit<HTMLAttributes<HTMLSpanElement
 	children?: Snippet;
 };
 
-export type MenuRadioGroupProps = Omit<HTMLAttributes<HTMLDivElement>, 'children'> & {
-	value?: string | undefined;
-	defaultValue?: string;
-	onValueChange?: ((value: string, event: Event) => void) | undefined;
+export type MenuRadioGroupProps<Value = string> = Omit<
+	HTMLAttributes<HTMLDivElement>,
+	'children'
+> & {
+	/** The selected radio item value. Use when controlled. */
+	value?: Value | undefined;
+	/** The initially selected value. Use when uncontrolled. */
+	defaultValue?: Value | undefined;
+	onValueChange?: ((value: Value, event: Event) => void) | undefined;
 	disabled?: boolean;
-	children?: Snippet<[{ value: string }]>;
+	children?: Snippet<[{ value: Value | undefined }]>;
 };
 
-export type MenuRadioItemProps = Omit<HTMLAttributes<HTMLDivElement>, 'children' | 'disabled'> & {
-	value: string;
+export type MenuRadioItemProps<Value = string> = Omit<
+	HTMLAttributes<HTMLDivElement>,
+	'children' | 'disabled'
+> & {
+	value: Value;
 	disabled?: boolean;
 	children?: Snippet<[{ checked: boolean }]>;
 };

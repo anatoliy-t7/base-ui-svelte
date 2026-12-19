@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { getContext, hasContext, setContext } from 'svelte';
+	import { getContext, hasContext, setContext, untrack } from 'svelte';
 	import {
 		createControllableOpen,
 		useId,
@@ -25,6 +25,7 @@
 		openDelay,
 		closeDelay,
 		handle,
+		disabled = false,
 		class: className,
 		style,
 		id = useId('tooltip'),
@@ -101,13 +102,29 @@
 	const triggerId = useId('tooltip-trigger');
 	const popupId = useId('tooltip-popup');
 
+	function setOpen(next: boolean, reason: OpenChangeReason): void {
+		if (next && disabled) return;
+		state.setOpen(next, reason);
+	}
+
+	// Close when the root becomes disabled while open.
+	$effect(() => {
+		if (disabled && untrack(() => state.open)) {
+			untrack(() => {
+				hover.cancel();
+				state.setOpen(false, 'disabled');
+			});
+		}
+	});
+
 	function openWithDelay(reason: OpenChangeReason): void {
+		if (disabled) return;
 		if (state.open) {
 			hover.cancel();
 			return;
 		}
 		hover.openWithDelay(() => {
-			state.setOpen(true, reason);
+			setOpen(true, reason);
 		});
 	}
 
@@ -124,7 +141,7 @@
 	$effect(() => {
 		if (!handle) return;
 		return handle.attach({
-			setOpen: state.setOpen,
+			setOpen,
 			getOpen: () => state.open,
 		});
 	});
@@ -139,7 +156,7 @@
 		get open() {
 			return state.open;
 		},
-		setOpen: state.setOpen,
+		setOpen,
 		openWithDelay,
 		closeWithDelay,
 		cancelClose,
@@ -156,6 +173,9 @@
 		get payload() {
 			return handle?.payload;
 		},
+		get disabled() {
+			return disabled;
+		},
 	} satisfies TooltipContext);
 
 	const rootProps: Record<string, unknown> = $derived(
@@ -165,6 +185,7 @@
 			style,
 			'data-open': state.open ? '' : undefined,
 			'data-closed': !state.open ? '' : undefined,
+			'data-disabled': disabled ? '' : undefined,
 		}),
 	);
 </script>

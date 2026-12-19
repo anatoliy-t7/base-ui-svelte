@@ -1,4 +1,4 @@
-<script lang="ts">
+<script lang="ts" generics="Value = string">
 	import { getContext, setContext } from 'svelte';
 	import { useId } from '../internal/controllable.svelte.js';
 	import {
@@ -22,7 +22,7 @@
 		id: idProp,
 		children,
 		...rest
-	}: MenuRadioItemProps = $props();
+	}: MenuRadioItemProps<Value> = $props();
 
 	const fallbackId = useId('menu-radio-item');
 	const id = $derived(idProp ?? fallbackId);
@@ -31,7 +31,7 @@
 	const group = getContext<MenuRadioGroupContext>(MENU_RADIO_GROUP_CONTEXT);
 
 	const isDisabled = $derived(Boolean(disabled || group.disabled));
-	const isChecked = $derived(group.value === value);
+	const isChecked = $derived(Object.is(group.value, value));
 
 	let itemEl = $state<HTMLElement | null>(null);
 

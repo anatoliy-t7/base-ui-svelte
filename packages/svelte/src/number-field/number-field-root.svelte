@@ -5,6 +5,7 @@
 	import { formatNumber } from '../internal/format-number.js';
 	import { mergeProps } from '../internal/merge-props.js';
 	import { parseNumber } from './utils/parse.js';
+	import { addDecimal, snapToStep } from './utils/decimal.js';
 	import type { NumberFieldContext, NumberFieldRootProps } from './types.js';
 
 	let {
@@ -58,8 +59,7 @@
 			if (max !== undefined) result = Math.min(max, result);
 		}
 		if (snapOnStep && step > 0 && min !== undefined) {
-			const stepped = Math.round((result - min) / step) * step + min;
-			result = Number(stepped.toFixed(10));
+			result = snapToStep(result, min, step);
 			if (!allowOutOfRange) {
 				if (min !== undefined) result = Math.max(min, result);
 				if (max !== undefined) result = Math.min(max, result);
@@ -133,14 +133,14 @@
 		if (disabled || readOnly) return;
 		const amount = resolveStepAmount(event);
 		const base = currentValue ?? (min !== undefined ? min - amount : 0);
-		writeValue(clamp(base + amount), event, true);
+		writeValue(clamp(addDecimal(base, amount)), event, true);
 	}
 
 	function decrement(event: Event): void {
 		if (disabled || readOnly) return;
 		const amount = resolveStepAmount(event);
 		const base = currentValue ?? (max !== undefined ? max + amount : 0);
-		writeValue(clamp(base - amount), event, true);
+		writeValue(clamp(addDecimal(base, -amount)), event, true);
 	}
 
 	function setInputFocused(focused: boolean): void {
@@ -184,7 +184,7 @@
 		const delta = scrubDirection === 'vertical' ? scrubStartY - clientY : clientX - scrubStartX;
 		const steps = Math.trunc(delta / scrubPixelSensitivity);
 		const base = scrubStartValue ?? (min !== undefined ? min : 0);
-		writeValue(clamp(base + steps * step), event, true);
+		writeValue(clamp(addDecimal(base, steps * step)), event, true);
 	}
 
 	function endScrub(event?: Event): void {

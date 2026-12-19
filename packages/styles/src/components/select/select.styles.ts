@@ -12,6 +12,10 @@ export const selectVariants = tv({
 		groupLabel: 'select-group-label',
 		scrollUp: 'select-scroll-up',
 		scrollDown: 'select-scroll-down',
+		inputGroup: 'select-input-group',
+		input: 'select-input',
+		clear: 'select-clear',
+		empty: 'select-empty',
 	},
 });
 

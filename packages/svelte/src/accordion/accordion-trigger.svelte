@@ -4,10 +4,18 @@
 	import { mergeProps } from '../internal/merge-props.js';
 	import type { AccordionContext, AccordionItemContext, AccordionTriggerProps } from './types.js';
 
-	let { class: className, style, children, ...rest }: AccordionTriggerProps = $props();
+	let {
+		disabled = false,
+		class: className,
+		style,
+		children,
+		...rest
+	}: AccordionTriggerProps = $props();
 
 	const root = getContext<AccordionContext>(ACCORDION_CONTEXT);
 	const item = getContext<AccordionItemContext>(ACCORDION_ITEM_CONTEXT);
+
+	const isDisabled = $derived(disabled || item.disabled);
 
 	const mergedProps: Record<string, unknown> = $derived(
 		mergeProps(rest, {
@@ -15,13 +23,13 @@
 			type: 'button',
 			class: className,
 			style,
-			disabled: item.disabled || undefined,
+			disabled: isDisabled || undefined,
 			'aria-expanded': item.open,
 			'aria-controls': item.panelId,
 			'data-panel-open': item.open ? '' : undefined,
-			'data-disabled': item.disabled ? '' : undefined,
+			'data-disabled': isDisabled ? '' : undefined,
 			onclick: () => {
-				if (item.disabled) return;
+				if (isDisabled) return;
 				root.toggle(item.value);
 			},
 		}),
