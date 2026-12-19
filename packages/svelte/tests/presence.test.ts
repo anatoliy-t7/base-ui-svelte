@@ -3,6 +3,17 @@ import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import PresenceTest from './presence.test.svelte';
 
+const originalGetAnimations = HTMLElement.prototype.getAnimations;
+
+/** Simulate an environment without `getAnimations` (exit falls back to events / timeout). */
+function removeGetAnimations(): void {
+	Reflect.defineProperty(HTMLElement.prototype, 'getAnimations', {
+		configurable: true,
+		writable: true,
+		value: undefined,
+	});
+}
+
 describe('createPresence', () => {
 	beforeEach(() => {
 		vi.useFakeTimers({ shouldAdvanceTime: true });
@@ -11,9 +22,11 @@ describe('createPresence', () => {
 	afterEach(() => {
 		vi.useRealTimers();
 		vi.restoreAllMocks();
+		HTMLElement.prototype.getAnimations = originalGetAnimations;
 	});
 
 	it('unmounts on transitionend before the fallback timeout', async () => {
+		removeGetAnimations();
 		const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
 		render(PresenceTest, { props: { fallbackMs: 5000 } });
 
@@ -33,6 +46,7 @@ describe('createPresence', () => {
 	});
 
 	it('falls back to timeout when no transition fires', async () => {
+		removeGetAnimations();
 		const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
 		render(PresenceTest, { props: { fallbackMs: 200 } });
 
